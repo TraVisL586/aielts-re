@@ -1,0 +1,132 @@
+.summary {
+  display: grid;
+  gap: var(--sp-4);
+  max-width: var(--reading-max);
+  margin-inline: auto;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.headerText {
+  display: grid;
+  gap: var(--sp-1);
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.headerText h2 {
+  margin: 0;
+  font-size: var(--fs-h2);
+}
+
+.headerText p {
+  margin: 0;
+  color: var(--color-text-body);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: var(--sp-3);
+}
+
+.statCard {
+  display: grid;
+  gap: var(--sp-1);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+}
+
+.statCard strong {
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  color: var(--color-text);
+}
+
+.statCard span {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.unfinished {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.breakdown {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nextReview {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  font-size: var(--fs-body);
+  color: var(--color-text);
+}
+
+.resultList {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.resultRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+}
+
+.resultMain {
+  display: grid;
+  gap: var(--sp-1);
+  min-width: 0;
+}
+
+.resultMain small {
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.resultDue {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.muted {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}

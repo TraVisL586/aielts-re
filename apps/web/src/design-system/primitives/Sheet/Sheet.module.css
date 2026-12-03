@@ -1,0 +1,127 @@
+.sheet {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  max-width: none;
+  max-height: none;
+  background: transparent;
+  z-index: var(--z-sheet);
+}
+
+.sheet::backdrop {
+  background: rgba(15, 23, 42, 0.28);
+}
+
+.sheet[data-side="right"] {
+  inset: 0 0 0 auto;
+  width: min(440px, 100vw);
+  height: 100dvh;
+}
+
+.sheet[data-side="bottom"] {
+  inset: auto 0 0 0;
+  width: 100vw;
+  max-height: 85dvh;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-3);
+}
+
+.sheet[data-side="bottom"] .inner {
+  border-radius: var(--r-xl) var(--r-xl) 0 0;
+  max-height: 85dvh;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-4) var(--sp-5);
+}
+
+.title {
+  font-size: var(--fs-h3);
+}
+
+.description {
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.content {
+  flex: 1;
+  overflow: auto;
+  padding: var(--sp-5);
+}
+
+@media (max-width: 600px) {
+  .sheet[data-side="right"] {
+    inset: auto 0 0 0;
+    width: 100vw;
+    height: auto;
+    max-height: 85dvh;
+  }
+  .sheet[data-side="right"] .inner {
+    border-radius: var(--r-xl) var(--r-xl) 0 0;
+    max-height: 85dvh;
+  }
+}
+
+/* T2: sheet trượt vào từ cạnh, backdrop mờ dần; đóng nhanh hơn mở. */
+.sheet,
+.sheet::backdrop {
+  transition:
+    opacity var(--dur-exit) var(--ease-exit),
+    transform var(--dur-exit) var(--ease-exit),
+    overlay var(--dur-exit) allow-discrete,
+    display var(--dur-exit) allow-discrete;
+}
+
+.sheet:not([open])::backdrop {
+  opacity: 0;
+}
+
+.sheet[data-side="right"]:not([open]) {
+  transform: translateX(100%);
+}
+
+.sheet[data-side="bottom"]:not([open]) {
+  transform: translateY(100%);
+}
+
+.sheet[open],
+.sheet[open]::backdrop {
+  opacity: 1;
+  transform: none;
+  transition-duration: var(--dur-enter);
+  transition-timing-function: var(--ease-enter);
+}
+
+@starting-style {
+  .sheet[data-side="right"][open] {
+    transform: translateX(100%);
+  }
+  .sheet[data-side="bottom"][open] {
+    transform: translateY(100%);
+  }
+  .sheet[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .sheet[data-side="right"]:not([open]) {
+    transform: translateY(100%);
+  }
+  @starting-style {
+    .sheet[data-side="right"][open] {
+      transform: translateY(100%);
+    }
+  }
+}

@@ -1,0 +1,264 @@
+/* Sân khấu Hub: canvas 3D (hoặc lite) phủ kín khung, lớp DOM chồng lên theo anchor chiếu (port từ prototype). */
+.viewport {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+/* ---------- Bản lite: ACE 2D trên bệ ---------- */
+.liteCenter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.litePedestal {
+  width: clamp(150px, 16vw, 196px);
+  height: 26px;
+  margin-top: calc(-1 * var(--sp-3));
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--color-surface) 0%, var(--color-border-soft) 100%);
+  box-shadow: var(--shadow-2);
+}
+
+/* ---------- HUD câu nhắc trên đầu ACE ---------- */
+.hud {
+  position: absolute;
+  top: var(--sp-1);
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+/* ---------- Lớp nút, nhãn, tooltip ---------- */
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+}
+
+.slot {
+  display: contents;
+}
+
+.aceButton {
+  position: absolute;
+  width: clamp(140px, 16vw, 220px);
+  transform: translateX(-50%);
+  border: 0;
+  border-radius: var(--r-xl);
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+/* Bản 3D: chuột tương tác thẳng với mô hình (raycast); nút này chỉ để Tab tới được ACE. */
+.aceButton[data-pointer="keyboard"] {
+  pointer-events: none;
+}
+
+.hotspot {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  pointer-events: auto;
+  transition: opacity var(--dur-base) var(--ease-standard);
+}
+
+.hotspot::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle, var(--color-surface) 0%, transparent 72%);
+  opacity: 0;
+  transition: opacity var(--dur-base) var(--ease-standard);
+}
+
+.viewport[data-mode="3d"] .hotspot[data-hovered="true"]::before {
+  opacity: 0.28;
+}
+
+.hotspot:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+/* Orb của bản lite (không có mô hình 3D). */
+.orb {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--r-lg);
+  border: 1.5px solid var(--lg-tooltip-border);
+  background: var(--lg-tooltip-bg);
+  box-shadow: var(--shadow-2);
+  transition:
+    transform var(--dur-base) var(--ease-spring),
+    border-color var(--dur-base) var(--ease-standard);
+}
+
+.slot[data-station="vocabulary"] .orb {
+  color: var(--color-module-vocabulary);
+}
+.slot[data-station="writing"] .orb {
+  color: var(--color-module-writing);
+}
+.slot[data-station="speaking"] .orb {
+  color: var(--color-module-speaking);
+}
+.slot[data-station="study"] .orb {
+  color: var(--color-module-study);
+}
+
+.orb[data-hovered="true"] {
+  transform: translateY(-3px) scale(1.06);
+  border-color: var(--color-border-strong);
+}
+
+.orb[data-priority="true"] {
+  border-color: var(--color-priority);
+}
+
+/* Nhãn nhỏ dưới mỗi mô hình. */
+.label {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: var(--r-pill);
+  background: var(--lg-tooltip-bg);
+  box-shadow: var(--shadow-1);
+  font-family: var(--font-display);
+  font-size: var(--fs-control);
+  font-weight: 700;
+  color: var(--color-text);
+  white-space: nowrap;
+  transform: translate(-50%, 0);
+  pointer-events: none;
+  transition: transform var(--dur-base) var(--ease-spring);
+}
+
+.label[data-hovered="true"] {
+  transform: translate(-50%, -2px);
+}
+
+.priorityDot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-priority);
+  animation: priority-pulse calc(var(--dur-caret) * 2.2) var(--ease-standard) infinite;
+}
+
+@keyframes priority-pulse {
+  50% {
+    transform: scale(1.3);
+    opacity: 0.7;
+  }
+}
+
+/* Tooltip kính phản quang (không blur) cạnh trạm hoặc bám con trỏ; neo tại chỗ khi mờ dần. */
+.tooltip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  display: grid;
+  gap: var(--sp-1);
+  width: min(244px, calc(100vw - 24px));
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform-origin: center center;
+  transform: translate3d(var(--tip-x, 0px), calc(var(--tip-y, 0px) + 6px), 0) scale(0.96);
+  transition:
+    opacity var(--dur-base) var(--ease-standard),
+    transform var(--dur-base) var(--ease-spring),
+    visibility 0s linear var(--dur-base);
+  will-change: transform, opacity;
+}
+
+.tooltip[data-vertical="above"] {
+  transform: translate3d(var(--tip-x, 0px), calc(var(--tip-y, 0px) - 6px), 0) scale(0.96);
+}
+
+.tooltip[data-visible="true"] {
+  opacity: 1;
+  visibility: visible;
+  transform: translate3d(var(--tip-x, 0px), var(--tip-y, 0px), 0);
+  transition:
+    opacity var(--dur-base) var(--ease-standard),
+    transform var(--dur-base) var(--ease-spring),
+    visibility 0s;
+}
+
+.tooltip[data-visible="true"][data-follow-cursor="true"] {
+  transition:
+    opacity var(--dur-base) var(--ease-standard),
+    transform 0s,
+    visibility 0s;
+}
+
+.tooltip[data-priority="true"] {
+  border-color: var(--color-priority);
+}
+
+.tooltipTitle {
+  font-family: var(--font-display);
+  font-size: var(--fs-body);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.tooltipDesc {
+  font-size: var(--fs-sm);
+  line-height: var(--lh-snug);
+  color: var(--color-text-body);
+}
+
+.tooltipCta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--color-text-accent);
+}
+
+.tooltipPriority {
+  padding: 2px var(--sp-2);
+  border-radius: var(--r-pill);
+  background: var(--color-warning-bg);
+  color: var(--color-warning-fg);
+}
+
+@media (max-width: 600px) {
+  .orb {
+    width: 54px;
+    height: 54px;
+  }
+  .label {
+    font-size: var(--fs-sm);
+    padding: 2px var(--sp-2);
+  }
+}

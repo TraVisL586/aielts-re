@@ -1,0 +1,105 @@
+.coach {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.grow {
+  flex: 1 1 240px;
+  min-width: 0;
+  display: grid;
+  gap: var(--sp-1);
+}
+
+.grow p {
+  margin: 0;
+  color: var(--color-text-body);
+  font-size: var(--fs-sm);
+}
+
+.privacy {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.privacy summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.proposals {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.proposal {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  cursor: pointer;
+}
+
+.proposal input[type="checkbox"] {
+  margin-top: 3px;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-accent);
+  flex: none;
+}
+
+.proposalBody {
+  display: grid;
+  gap: var(--sp-1);
+  min-width: 0;
+}
+
+.proposalBody small {
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.muted {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r-sm);
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  color: var(--color-success-fg);
+  font-size: var(--fs-sm);
+}
+
+.error {
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r-sm);
+  background: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  color: var(--color-danger-fg);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}

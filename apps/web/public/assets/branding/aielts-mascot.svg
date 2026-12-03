@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 460" fill="none">
+  <defs>
+    <!-- Body Pearlescent White -> Vibrant Azure -> Royal Cobalt Gradient (Logo-Exact) -->
+    <radialGradient id="bodyBaseGrad" cx="50%" cy="28%" r="72%" fx="50%" fy="24%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="32%" stop-color="#F1F7FF" />
+      <stop offset="60%" stop-color="#48A7FF" />
+      <stop offset="85%" stop-color="#0E7CF8" />
+      <stop offset="100%" stop-color="#0348E2" />
+    </radialGradient>
+    <linearGradient id="bodyLeftRim" x1="0%" y1="35%" x2="45%" y2="80%">
+      <stop offset="0%" stop-color="#5FD5FF" stop-opacity="0.85" />
+      <stop offset="60%" stop-color="#1AAEFF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0348E2" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="bodyStroke" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#B9D4FF" />
+      <stop offset="50%" stop-color="#1E88FE" />
+      <stop offset="100%" stop-color="#023CC9" />
+    </linearGradient>
+
+    <!-- Helmet Pearlescent White + Soft Sky Blue Bottom Rim -->
+    <radialGradient id="helmetGrad" cx="48%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#F5F9FF" />
+      <stop offset="90%" stop-color="#D7E6FE" />
+      <stop offset="100%" stop-color="#A6C4FC" />
+    </radialGradient>
+
+    <!-- Dark Sapphire Visor -->
+    <radialGradient id="visorGrad" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#0E3474" />
+      <stop offset="65%" stop-color="#092356" />
+      <stop offset="100%" stop-color="#06193E" />
+    </radialGradient>
+
+    <!-- Ear Pod & Antenna Blue Gloss -->
+    <linearGradient id="earBlueGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#5CE1FF" />
+      <stop offset="28%" stop-color="#148DFF" />
+      <stop offset="78%" stop-color="#0556EA" />
+      <stop offset="100%" stop-color="#0236BC" />
+    </linearGradient>
+    <radialGradient id="antennaOrbCore" cx="38%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#8BF5FF" />
+      <stop offset="48%" stop-color="#18DCFF" />
+      <stop offset="100%" stop-color="#0577F4" />
+    </radialGradient>
+    <filter id="cyanEyeGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Soft Drop Shadow -->
+  <ellipse cx="220" cy="436" rx="145" ry="14" fill="#0F2D5B" opacity="0.12" />
+
+  <!-- Antenna Stem + Large Dual-Layer Cyan/Royal-Blue Orb -->
+  <path
+    d="M220 112 V82"
+    stroke="#0A54E3"
+    stroke-width="11"
+    stroke-linecap="round"
+  />
+  <circle
+    cx="220"
+    cy="56"
+    r="31"
+    fill="url(#antennaOrbCore)"
+    stroke="#074AD9"
+    stroke-width="8"
+  />
+  <ellipse cx="209" cy="43" rx="8" ry="4.5" transform="rotate(-28 209 43)" fill="#FFFFFF" opacity="0.82" />
+
+  <!-- Left & Right Contoured Ear Pods -->
+  <path
+    d="M101 160 C72 162 56 184 56 208 C56 232 72 252 101 254 C107 254 111 249 111 242 V172 C111 165 107 160 101 160 Z"
+    fill="url(#earBlueGrad)"
+    stroke="#083CC2"
+    stroke-width="3"
+  />
+  <path d="M72 181 C78 172 88 168 97 169" stroke="#C5F7FF" stroke-width="5" stroke-linecap="round" opacity="0.88" />
+
+  <path
+    d="M339 160 C368 162 384 184 384 208 C384 232 368 252 339 254 C333 254 329 249 329 242 V172 C329 165 333 160 339 160 Z"
+    fill="url(#earBlueGrad)"
+    stroke="#083CC2"
+    stroke-width="3"
+  />
+  <path d="M368 181 C362 172 352 168 343 169" stroke="#C5F7FF" stroke-width="5" stroke-linecap="round" opacity="0.88" />
+
+  <!-- One-Piece Sculpted 'A' Body & Rounded Legs -->
+  <path
+    d="M138 265
+       Q220 249 302 265
+       Q336 273 356 309
+       L399 384
+       Q417 416 392 431
+       Q378 439 348 439
+       H308
+       Q284 439 272 417
+       L256 388
+       Q242 364 220 364
+       Q198 364 184 388
+       L168 417
+       Q156 439 132 439
+       H92
+       Q62 439 48 431
+       Q23 416 41 384
+       L84 309
+       Q104 273 138 265 Z"
+    fill="url(#bodyBaseGrad)"
+    stroke="url(#bodyStroke)"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <!-- Left Azure Rim Specular Sheen -->
+  <path
+    d="M138 265 Q104 273 84 309 L41 384 Q23 416 48 431 Q62 439 92 439 H132 Q156 439 168 417 L184 388 Q198 364 220 364 Q242 364 256 388 L272 417 Q284 439 308 439 H348 Q378 439 392 431 Q417 416 399 384 L356 309 Q336 273 302 265 Z"
+    fill="url(#bodyLeftRim)"
+  />
+
+  <!-- Inner Arch Cobalt Accent Shadow -->
+  <path
+    d="M167 415 L184 385 Q199 359 220 359 Q241 359 256 385 L273 415"
+    stroke="#042FBF"
+    stroke-width="6"
+    stroke-linecap="round"
+    opacity="0.7"
+  />
+
+  <!-- Iconic Rounded Royal-Blue '^' Chest Chevron -->
+  <path
+    d="M196 318 L220 288 L244 318"
+    stroke="#0C47D6"
+    stroke-width="11"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Plump Stadium Helmet -->
+  <rect
+    x="94"
+    y="108"
+    width="252"
+    height="168"
+    rx="84"
+    fill="url(#helmetGrad)"
+    stroke="#9CC0FB"
+    stroke-width="4"
+  />
+  <!-- Top Helmet Specular Highlight -->
+  <ellipse cx="220" cy="126" rx="74" ry="12" fill="#FFFFFF" opacity="0.85" />
+
+  <!-- Recessed Dark Sapphire-Navy Stadium Visor -->
+  <rect
+    x="120"
+    y="133"
+    width="200"
+    height="112"
+    rx="56"
+    fill="url(#visorGrad)"
+    stroke="#2563EB"
+    stroke-width="3.5"
+  />
+  <!-- Subtle Top Visor Glass Glare -->
+  <path
+    d="M152 146 H288"
+    stroke="#60A5FA"
+    stroke-width="3"
+    stroke-linecap="round"
+    opacity="0.35"
+  />
+
+  <!-- Glowing Cyan Happy Arc Eyes -->
+  <g filter="url(#cyanEyeGlow)" stroke="#1BE1FF" stroke-width="12" stroke-linecap="round">
+    <path d="M155 192 Q176 164 197 192" />
+    <path d="M243 192 Q264 164 285 192" />
+  </g>
+</svg>

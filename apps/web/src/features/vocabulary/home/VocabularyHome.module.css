@@ -1,0 +1,473 @@
+.guestStack,
+.learnerStack {
+  display: grid;
+  gap: var(--sp-5);
+  min-width: 0;
+}
+
+.guestHero,
+.practiceCard,
+.duePanel,
+.forecastSection {
+  display: grid;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.heroBody {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.heroCopy {
+  flex: 1 1 260px;
+  min-width: 0;
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-text-accent);
+}
+
+.heroCopy h2,
+.practiceBody h2 {
+  margin: 0;
+  font-size: var(--fs-h2);
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+
+.heroCopy p,
+.practiceBody p {
+  margin: 0;
+  color: var(--color-text-body);
+  line-height: 1.55;
+}
+
+.heroMascot,
+.practiceMascot {
+  flex: none;
+}
+
+.lookupForm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.lookupField {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+
+.lookupSubmit {
+  flex: none;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+.guestFeatures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--sp-3);
+}
+
+.featureCard {
+  display: grid;
+  gap: var(--sp-2);
+  align-content: start;
+}
+
+.featureCard h3 {
+  margin: 0;
+  font-size: var(--fs-h3);
+  color: var(--color-text);
+}
+
+.featureCard p {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+  line-height: 1.55;
+}
+
+.practiceMain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.practiceBody {
+  flex: 1 1 220px;
+  min-width: 0;
+  display: grid;
+  gap: var(--sp-1);
+}
+
+.practiceActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.practiceOptions {
+  position: relative;
+}
+
+.practiceOptions summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+  padding: 0 var(--sp-3);
+  border-radius: var(--r-pill);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.practiceOptionsBody {
+  margin-top: var(--sp-2);
+  padding: var(--sp-3);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  display: grid;
+  gap: var(--sp-3);
+  min-width: min(260px, 100%);
+}
+
+.aiHint {
+  color: var(--color-text-muted);
+  font-size: var(--fs-xs);
+}
+
+.statsStrip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr));
+  gap: var(--sp-3);
+  margin: 0;
+  padding-top: var(--sp-3);
+  border-top: 1px solid var(--color-border-soft);
+}
+
+.statCell {
+  display: grid;
+  gap: 2px;
+}
+
+.statCell dt {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.statCell dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.complianceNote {
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.firstSteps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: var(--sp-3);
+}
+
+.firstSteps li {
+  display: grid;
+  gap: var(--sp-1);
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface);
+}
+
+.firstSteps span {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--color-text-accent);
+}
+
+.firstSteps strong {
+  color: var(--color-text);
+}
+
+.firstSteps p {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+}
+
+.todayGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: var(--sp-4);
+  align-items: start;
+  min-width: 0;
+}
+
+.sideColumn {
+  display: grid;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.sectionHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.sectionHeading h2 {
+  margin: 0;
+  font-size: var(--fs-h3);
+  color: var(--color-text);
+}
+
+.dueScroll {
+  max-height: 400px;
+}
+
+.dueList {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  width: 100%;
+  min-height: 44px;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.row:hover {
+  border-color: var(--color-accent);
+}
+
+.wordIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-md);
+  background: var(--color-surface-soft);
+  color: var(--color-text-accent);
+  flex: none;
+}
+
+.grow {
+  flex: 1 1 140px;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.grow strong {
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+
+.grow span {
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+  overflow-wrap: anywhere;
+}
+
+.rowBadges {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-shrink: 0;
+}
+
+.forecastHead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  font-size: var(--fs-sm);
+}
+
+.forecastHead span {
+  color: var(--color-text-muted);
+}
+
+.forecastBars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: var(--sp-2);
+  align-items: end;
+}
+
+.forecastItem {
+  display: grid;
+  justify-items: center;
+  gap: var(--sp-1);
+}
+
+.forecastDayCount {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-text-body);
+}
+
+.forecastBarTrack {
+  width: 100%;
+  max-width: 24px;
+  height: 48px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-radius: var(--r-sm);
+  background: var(--color-surface-soft);
+}
+
+.forecastBarFill {
+  width: 100%;
+  border-radius: var(--r-sm);
+  background: var(--color-accent);
+}
+
+.forecastBarFill[data-high="true"] {
+  background: var(--color-warning-fg);
+}
+
+.forecastDayLabel {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.forecastAlert {
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--color-warning-fg);
+  font-weight: 600;
+}
+
+.progressPanel,
+.dataSettings {
+  border-radius: var(--r-xl);
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface);
+  padding: var(--sp-4);
+}
+
+.progressPanel summary,
+.dataSettings summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-text);
+  min-height: 44px;
+}
+
+.progressBody,
+.privacy {
+  display: grid;
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+}
+
+.progressBody h3 {
+  margin: 0;
+  font-size: var(--fs-h3);
+}
+
+.compactStats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-2);
+  margin: 0;
+}
+
+.compactStats dt {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.compactStats dd {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.privacy p,
+.muted {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 820px) {
+  .todayGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .row {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .rowBadges {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .compactStats {
+    grid-template-columns: 1fr;
+  }
+}

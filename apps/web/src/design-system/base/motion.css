@@ -1,0 +1,148 @@
+/*
+ * CHUYỂN ĐỘNG DÙNG CHUNG (docs/design-system/motion.md).
+ *  - Chuyển trang: View Transitions API, do app/ bật cho mọi điều hướng đổi pathname.
+ *  - Tiện ích: .ds-enter (một khối hiện ra) và .ds-stagger (danh sách hiện so le, tối đa 6 phần tử).
+ *  - Giảm chuyển động: theo hệ điều hành HOẶC lựa chọn trong app (MotionProvider gắn data-motion="reduce" lên <html>).
+ *    Khi giảm: chuyển động đổi thành mờ dần ngắn, không trượt, không phóng to.
+ * Chỉ animate transform và opacity để chạy trên compositor.
+ */
+
+/* ---------- Chuyển trang ---------- */
+::view-transition-old(root) {
+  animation: ds-page-out var(--dur-exit) var(--ease-exit) both;
+}
+
+::view-transition-new(root) {
+  animation: ds-page-in var(--dur-enter) var(--ease-enter) both;
+}
+
+/* Thanh điều hướng (nav, FocusBar) mang tên chung để trình duyệt nối hai thanh với nhau thay vì mờ cả trang. */
+::view-transition-group(ds-chrome) {
+  animation-duration: var(--dur-enter);
+  animation-timing-function: var(--ease-enter);
+}
+
+::view-transition-old(ds-chrome),
+::view-transition-new(ds-chrome) {
+  height: 100%;
+}
+
+/* Chuyển phần tử chung từ thẻ danh sách vào phòng làm bài (tiêu đề / biểu đồ). */
+::view-transition-group(writing-room-title),
+::view-transition-group(writing-room-chart) {
+  animation-duration: var(--dur-enter);
+  animation-timing-function: var(--ease-enter);
+}
+
+@keyframes ds-page-out {
+  to {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes ds-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+/* ---------- Tiện ích ---------- */
+.ds-enter {
+  animation: ds-rise-in var(--dur-enter) var(--ease-enter) both;
+}
+
+.ds-stagger > * {
+  animation: ds-rise-in var(--dur-enter) var(--ease-enter) both;
+}
+
+.ds-stagger > :nth-child(2) {
+  animation-delay: calc(var(--stagger) * 1);
+}
+.ds-stagger > :nth-child(3) {
+  animation-delay: calc(var(--stagger) * 2);
+}
+.ds-stagger > :nth-child(4) {
+  animation-delay: calc(var(--stagger) * 3);
+}
+.ds-stagger > :nth-child(5) {
+  animation-delay: calc(var(--stagger) * 4);
+}
+.ds-stagger > :nth-child(n + 6) {
+  animation-delay: calc(var(--stagger) * 5);
+}
+
+/* Hé lộ lần lượt từng tiêu chí kết quả chấm (T3, mỗi cái cách nhau --stagger * 3). */
+.ds-reveal-criteria > * {
+  animation: ds-rise-in var(--dur-emphasis) var(--ease-enter) both;
+}
+
+.ds-reveal-criteria > :nth-child(2) {
+  animation-delay: calc(var(--stagger) * 3);
+}
+.ds-reveal-criteria > :nth-child(3) {
+  animation-delay: calc(var(--stagger) * 6);
+}
+.ds-reveal-criteria > :nth-child(n + 4) {
+  animation-delay: calc(var(--stagger) * 9);
+}
+
+@keyframes ds-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes ds-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ---------- Giảm chuyển động ---------- */
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"])::view-transition-old(root),
+  :root:not([data-motion="full"])::view-transition-new(root),
+  :root:not([data-motion="full"])::view-transition-group(ds-chrome),
+  :root:not([data-motion="full"])::view-transition-group(writing-room-title),
+  :root:not([data-motion="full"])::view-transition-group(writing-room-chart) {
+    animation: ds-fade-in 120ms linear both;
+  }
+  :root:not([data-motion="full"])::view-transition-old(root) {
+    animation-direction: reverse;
+  }
+  :root:not([data-motion="full"]) .ds-enter,
+  :root:not([data-motion="full"]) .ds-stagger > *,
+  :root:not([data-motion="full"]) .ds-reveal-criteria > * {
+    animation: none;
+  }
+}
+
+:root[data-motion="reduce"]::view-transition-old(root),
+:root[data-motion="reduce"]::view-transition-new(root),
+:root[data-motion="reduce"]::view-transition-group(ds-chrome),
+:root[data-motion="reduce"]::view-transition-group(writing-room-title),
+:root[data-motion="reduce"]::view-transition-group(writing-room-chart) {
+  animation: ds-fade-in 120ms linear both;
+}
+
+:root[data-motion="reduce"]::view-transition-old(root) {
+  animation-direction: reverse;
+}
+
+:root[data-motion="reduce"] .ds-enter,
+:root[data-motion="reduce"] .ds-stagger > *,
+:root[data-motion="reduce"] .ds-reveal-criteria > * {
+  animation: none;
+}
+
+:root[data-motion="reduce"] *,
+:root[data-motion="reduce"] *::before,
+:root[data-motion="reduce"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

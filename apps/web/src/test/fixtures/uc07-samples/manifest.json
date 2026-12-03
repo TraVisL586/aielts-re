@@ -1,0 +1,34 @@
+{
+  "contract_version": "uc07-writing-panel-v1",
+  "extensions": [
+    "uc07-reuse-a-v1"
+  ],
+  "scripted": true,
+  "base_commit": "bc8a69c400362039c8b8037910d7d8bfe77d93b7",
+  "uncommitted_worktree": true,
+  "script_sha256": "91129e6d036f82262ff5153bc145ad7e40b7f1f5db2aaa3d733015e2abbd80cb",
+  "harness_sha256": "314e73c4e199ca9d635cd9dec6731890178058dc1250c1f4ead41d9289647897",
+  "contract_sha256": "324c6765714154ba7fbcbd3adaf29b02bef021fae008a231f580a9636d2c3920",
+  "generation_command": "python -m scripts.generate_uc07_samples",
+  "samples": {
+    "mean_task1": "e799501c02eeedbd272916747a91dcd9487b87c0b101d3a130e3639bddffdf4b",
+    "mean_task2": "2b05c1364bcd402d898d16a9b041d3a74b7e86816ea576d009a9d7e312081579",
+    "moderator_resolve": "1b8412f964643cbe7edbbbdeace97483b48c32cc9a3858be737819d9780b62fd",
+    "wait_candidate": "c272a2d8183c84481f3575fd256f4f1a655e081a2844220c5ed257b22851d967",
+    "wait_no_candidate": "d3d9459faf7a97d68f00956f6dcecb124a414aab4382c0ce047e693b0173b69a",
+    "approved": "8074bc87ba81420163bb96f850d7b08d5635944b80a7d928f31d6f890998f4fc",
+    "adjusted": "f875e26bb3224819a499c291a17a2e63d26902f2975ce31bc3d8599f88447604",
+    "rejected": "69fca8374e4f58c9800a780153d8b34deeba30cb0f9ca2b585b9cd8bb64457d6",
+    "retry_exhausted": "7acaa98eed989d4a75d4a9fad22705ab00da4544f18d5d92c86f8c670adf2049",
+    "interrupted": "0e0d41f4d3a2824126d25113e0989348f678cca195d7593dab82007172228f20",
+    "expired": "6e0c5fca153a7c7b904e9519f86264607b4a73cbdfa1407d5fe7447a651842e5",
+    "forbidden": "f488e4d62ee71b230764084f78cab1b26f9b762933f2caeb157f77f92331b81f",
+    "reuse_mean_task1": "e49f7ae326840a1dd1e5b8b836f22cb95d8a83f1df2414c332eed3c0d832277e",
+    "reuse_mean_task2": "b3b92e34e7dde13a65f917aabff5e483814fd70f9817b3092d48c18d650202fb",
+    "reuse_wait": "4a07afc95da71f7aa861055ad551024430f0940a08a959a2e95b464cfe3dfddf"
+  },
+  "limitations": [
+    "G1/G2 open; no paid calls, no production auth/UC10, no browser or band accuracy evidence.",
+    "Requests omit credentials; host must supply real verified identity when G2 is closed."
+  ]
+}

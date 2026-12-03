@@ -1,0 +1,983 @@
+{
+  "scripted": true,
+  "normalization": "Opaque IDs/hashes, timestamps and durations normalized after real HTTP capture.",
+  "request": {
+    "method": "POST",
+    "url": "/api/v1/writing/panel/runs/from-single",
+    "headers": {
+      "Idempotency-Key": "upgrade-reuse_mean_task2"
+    },
+    "encoding": "application/json",
+    "json": {
+      "source_run_id": "c58d7a0d270959cb85ff82ce5b9d15ba"
+    }
+  },
+  "accepted": {
+    "status_code": 202,
+    "body": {
+      "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+      "processing_status": "running",
+      "publication_status": "withheld",
+      "poll_url": "/api/v1/writing/panel/runs/6440f5c8986c57b7b4ffb0fb3bf15a46",
+      "result_url": "/api/v1/writing/panel/runs/6440f5c8986c57b7b4ffb0fb3bf15a46/result"
+    }
+  },
+  "poll": [
+    {
+      "status_code": 200,
+      "body": {
+        "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+        "reused_source_run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+        "processing_status": "completed",
+        "publication_status": "published_ai",
+        "requires_teacher_approval": false,
+        "moderator_called": false,
+        "events": [
+          {
+            "role": "prepare",
+            "stage": "prepare",
+            "node": "prepare",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 1
+          },
+          {
+            "role": "prepare",
+            "stage": "prepare",
+            "node": "prepare",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 2
+          },
+          {
+            "role": "A",
+            "stage": "verification",
+            "node": "reuse_a",
+            "status": "started",
+            "operation": "source_reuse",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 0
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 3
+          },
+          {
+            "role": "A",
+            "stage": "verification",
+            "node": "reuse_a",
+            "status": "completed",
+            "operation": "source_reuse",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 0
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 4
+          },
+          {
+            "role": "B",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 5
+          },
+          {
+            "role": "B",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 6
+          },
+          {
+            "role": "B",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 7
+          },
+          {
+            "role": "B",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 8
+          },
+          {
+            "role": "B",
+            "stage": "generation",
+            "node": "llm",
+            "status": "started",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 9
+          },
+          {
+            "role": "B",
+            "stage": "generation",
+            "node": "llm",
+            "status": "completed",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 10
+          },
+          {
+            "role": "B",
+            "stage": "verification",
+            "node": "verify",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 4
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 11
+          },
+          {
+            "role": "B",
+            "stage": "verification",
+            "node": "verify",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 4
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 12
+          },
+          {
+            "role": "B",
+            "stage": "finalization",
+            "node": "package",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 5
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 13
+          },
+          {
+            "role": "B",
+            "stage": "finalization",
+            "node": "package",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 5
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 14
+          },
+          {
+            "role": "panel",
+            "stage": "comparison",
+            "node": "compare",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 15
+          },
+          {
+            "role": "panel",
+            "stage": "comparison",
+            "node": "compare",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 16
+          },
+          {
+            "role": "panel",
+            "stage": "finalization",
+            "node": "finalize",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 17
+          },
+          {
+            "role": "panel",
+            "stage": "finalization",
+            "node": "finalize",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 18
+          },
+          {
+            "role": "panel",
+            "stage": "finalization",
+            "node": "finalize",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+            "seq": 19
+          }
+        ],
+        "next_seq": 19,
+        "has_more": false,
+        "result_url": "/api/v1/writing/panel/runs/6440f5c8986c57b7b4ffb0fb3bf15a46/result",
+        "error": null
+      }
+    }
+  ],
+  "result": {
+    "status_code": 200,
+    "body": {
+      "run_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+      "reused_source_run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+      "snapshot_id": "9dcf3a1524ce56698a6a2cc6591a4599",
+      "task_type": "task2",
+      "contract_version": "uc07-writing-panel-v1",
+      "policy_version": "uc07-merge-quarter-v1",
+      "processing_status": "completed",
+      "publication_status": "published_ai",
+      "source": "mean",
+      "requires_teacher_approval": false,
+      "moderator_called": false,
+      "final_score": {
+        "criteria": [
+          {
+            "criterion": "Task Response",
+            "band": 6.25
+          },
+          {
+            "criterion": "Coherence and Cohesion",
+            "band": 6.25
+          },
+          {
+            "criterion": "Lexical Resource",
+            "band": 6.25
+          },
+          {
+            "criterion": "Grammatical Range and Accuracy",
+            "band": 6.25
+          }
+        ],
+        "overall_band": 6.5
+      },
+      "examiner_assessments": {
+        "A": {
+          "task_type": "task2",
+          "overall_band": 6.0,
+          "criteria": [
+            {
+              "criterion": "Task Response",
+              "band": 6.0,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Students learn useful skills through community service and education.",
+                  "rationale": "TR: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 69
+                }
+              ],
+              "descriptor_refs": [
+                "T2_TR_B60_POS_01"
+              ],
+              "strengths": [
+                "TR: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "TR: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "TR: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Coherence and Cohesion",
+              "band": 6.0,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Students learn useful skills through community service and education.",
+                  "rationale": "CC: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 69
+                }
+              ],
+              "descriptor_refs": [
+                "T2_CC_B60_ORG_01"
+              ],
+              "strengths": [
+                "CC: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "CC: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "CC: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Lexical Resource",
+              "band": 6.0,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Students learn useful skills through community service and education.",
+                  "rationale": "LR: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 69
+                }
+              ],
+              "descriptor_refs": [
+                "T2_LR_B50_SPL_01"
+              ],
+              "strengths": [
+                "LR: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "LR: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "LR: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Grammatical Range and Accuracy",
+              "band": 6.0,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Students learn useful skills through community service and education.",
+                  "rationale": "GRA: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 69
+                }
+              ],
+              "descriptor_refs": [
+                "T2_GRA_B60_VAR_01"
+              ],
+              "strengths": [
+                "GRA: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "GRA: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "GRA: hành động sửa bài giả lập."
+              ]
+            }
+          ],
+          "corrections": []
+        },
+        "B": {
+          "task_type": "task2",
+          "overall_band": 6.5,
+          "criteria": [
+            {
+              "criterion": "Task Response",
+              "band": 6.5,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Students learn useful skills through community service and education.",
+                  "rationale": "TR: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 69
+                }
+              ],
+              "descriptor_refs": [
+                "T2_TR_B60_POS_01"
+              ],
+              "strengths": [
+                "TR: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "TR: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "TR: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Coherence and Cohesion",
+              "band": 6.5,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Students learn useful skills through community service and education.",
+                  "rationale": "CC: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 69
+                }
+              ],
+              "descriptor_refs": [
+                "T2_CC_B60_ORG_01"
+              ],
+              "strengths": [
+                "CC: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "CC: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "CC: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Lexical Resource",
+              "band": 6.5,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Students learn useful skills through community service and education.",
+                  "rationale": "LR: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 69
+                }
+              ],
+              "descriptor_refs": [
+                "T2_LR_B50_SPL_01"
+              ],
+              "strengths": [
+                "LR: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "LR: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "LR: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Grammatical Range and Accuracy",
+              "band": 6.5,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Students learn useful skills through community service and education.",
+                  "rationale": "GRA: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 69
+                }
+              ],
+              "descriptor_refs": [
+                "T2_GRA_B60_VAR_01"
+              ],
+              "strengths": [
+                "GRA: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "GRA: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "GRA: hành động sửa bài giả lập."
+              ]
+            }
+          ],
+          "corrections": []
+        }
+      },
+      "delta": {
+        "overall": 0.5,
+        "criteria": {
+          "TR": 0.5,
+          "CC": 0.5,
+          "LR": 0.5,
+          "GRA": 0.5
+        }
+      },
+      "moderator_decision": null,
+      "teacher_decision_summary": null,
+      "visual_context": null,
+      "pacing": null,
+      "disclaimer": "Điểm ước lượng do AI chấm, chỉ dùng để luyện tập, không thay thế điểm thi chính thức."
+    }
+  },
+  "single_request": {
+    "method": "POST",
+    "url": "/api/v1/writing/panel/single/runs",
+    "headers": {
+      "Idempotency-Key": "sample-reuse_mean_task2"
+    },
+    "encoding": "application/json",
+    "json": {
+      "task_type": "task2",
+      "prompt": "Discuss community service and education.",
+      "essay": "Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education.\n\nStudents learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education.\n\nStudents learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education.\n\nStudents learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education.",
+      "time_spent_seconds": null,
+      "context_id": null,
+      "context_revision": null
+    }
+  },
+  "single_accepted": {
+    "status_code": 202,
+    "body": {
+      "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+      "processing_status": "running",
+      "publication_status": "withheld",
+      "poll_url": "/api/v1/writing/panel/single/runs/c58d7a0d270959cb85ff82ce5b9d15ba",
+      "result_url": "/api/v1/writing/panel/single/runs/c58d7a0d270959cb85ff82ce5b9d15ba/result"
+    }
+  },
+  "single_poll": {
+    "status_code": 200,
+    "body": {
+      "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+      "reused_source_run_id": null,
+      "processing_status": "completed",
+      "publication_status": "published_ai",
+      "requires_teacher_approval": false,
+      "moderator_called": false,
+      "events": [
+        {
+          "role": "prepare",
+          "stage": "prepare",
+          "node": "prepare",
+          "status": "started",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 1,
+            "used": 1
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 1
+        },
+        {
+          "role": "prepare",
+          "stage": "prepare",
+          "node": "prepare",
+          "status": "completed",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 1,
+            "used": 1
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 2
+        },
+        {
+          "role": "A",
+          "stage": "metrics",
+          "node": "tools",
+          "status": "started",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 1
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 3
+        },
+        {
+          "role": "A",
+          "stage": "metrics",
+          "node": "tools",
+          "status": "completed",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 1
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 4
+        },
+        {
+          "role": "A",
+          "stage": "retrieval",
+          "node": "rag",
+          "status": "started",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 2
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 5
+        },
+        {
+          "role": "A",
+          "stage": "retrieval",
+          "node": "rag",
+          "status": "completed",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 2
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 6
+        },
+        {
+          "role": "A",
+          "stage": "generation",
+          "node": "llm",
+          "status": "started",
+          "operation": "assessment",
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 3
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 7
+        },
+        {
+          "role": "A",
+          "stage": "generation",
+          "node": "llm",
+          "status": "completed",
+          "operation": "assessment",
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 3
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 8
+        },
+        {
+          "role": "A",
+          "stage": "verification",
+          "node": "verify",
+          "status": "started",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 4
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 9
+        },
+        {
+          "role": "A",
+          "stage": "verification",
+          "node": "verify",
+          "status": "completed",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 4
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 10
+        },
+        {
+          "role": "A",
+          "stage": "finalization",
+          "node": "package",
+          "status": "started",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 5
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 11
+        },
+        {
+          "role": "A",
+          "stage": "finalization",
+          "node": "package",
+          "status": "completed",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 12,
+            "used": 5
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 12
+        },
+        {
+          "role": "panel",
+          "stage": "finalization",
+          "node": "finalize",
+          "status": "completed",
+          "operation": null,
+          "attempt": 1,
+          "step_budget": {
+            "limit": 1,
+            "used": 1
+          },
+          "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+          "seq": 13
+        }
+      ],
+      "next_seq": 13,
+      "has_more": false,
+      "result_url": "/api/v1/writing/panel/single/runs/c58d7a0d270959cb85ff82ce5b9d15ba/result",
+      "error": null
+    }
+  },
+  "single_result": {
+    "status_code": 200,
+    "body": {
+      "status": "success",
+      "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+      "task_type": "task2",
+      "word_count": 288,
+      "overall_band": 6.0,
+      "criteria": [
+        {
+          "criterion": "Task Response",
+          "band": 6.0,
+          "comment": "Nhận xét kiểm thử.",
+          "evidence": [
+            {
+              "quote": "Students learn useful skills through community service and education.",
+              "rationale": "TR: lý giải giả lập cho test hợp đồng.",
+              "start_char": 0,
+              "end_char": 69
+            }
+          ],
+          "descriptor_refs": [
+            "T2_TR_B60_POS_01"
+          ],
+          "strengths": [
+            "TR: điểm mạnh giả lập."
+          ],
+          "weaknesses": [
+            "TR: hạn chế giả lập."
+          ],
+          "how_to_improve": [
+            "TR: hành động sửa bài giả lập."
+          ]
+        },
+        {
+          "criterion": "Coherence and Cohesion",
+          "band": 6.0,
+          "comment": "Nhận xét kiểm thử.",
+          "evidence": [
+            {
+              "quote": "Students learn useful skills through community service and education.",
+              "rationale": "CC: lý giải giả lập cho test hợp đồng.",
+              "start_char": 0,
+              "end_char": 69
+            }
+          ],
+          "descriptor_refs": [
+            "T2_CC_B60_ORG_01"
+          ],
+          "strengths": [
+            "CC: điểm mạnh giả lập."
+          ],
+          "weaknesses": [
+            "CC: hạn chế giả lập."
+          ],
+          "how_to_improve": [
+            "CC: hành động sửa bài giả lập."
+          ]
+        },
+        {
+          "criterion": "Lexical Resource",
+          "band": 6.0,
+          "comment": "Nhận xét kiểm thử.",
+          "evidence": [
+            {
+              "quote": "Students learn useful skills through community service and education.",
+              "rationale": "LR: lý giải giả lập cho test hợp đồng.",
+              "start_char": 0,
+              "end_char": 69
+            }
+          ],
+          "descriptor_refs": [
+            "T2_LR_B50_SPL_01"
+          ],
+          "strengths": [
+            "LR: điểm mạnh giả lập."
+          ],
+          "weaknesses": [
+            "LR: hạn chế giả lập."
+          ],
+          "how_to_improve": [
+            "LR: hành động sửa bài giả lập."
+          ]
+        },
+        {
+          "criterion": "Grammatical Range and Accuracy",
+          "band": 6.0,
+          "comment": "Nhận xét kiểm thử.",
+          "evidence": [
+            {
+              "quote": "Students learn useful skills through community service and education.",
+              "rationale": "GRA: lý giải giả lập cho test hợp đồng.",
+              "start_char": 0,
+              "end_char": 69
+            }
+          ],
+          "descriptor_refs": [
+            "T2_GRA_B60_VAR_01"
+          ],
+          "strengths": [
+            "GRA: điểm mạnh giả lập."
+          ],
+          "weaknesses": [
+            "GRA: hạn chế giả lập."
+          ],
+          "how_to_improve": [
+            "GRA: hành động sửa bài giả lập."
+          ]
+        }
+      ],
+      "corrections": [],
+      "flags": [
+        "plagiarism_not_checked"
+      ],
+      "disclaimer": "Điểm ước lượng do AI chấm, chỉ dùng để luyện tập, không thay thế điểm thi chính thức.",
+      "policy_version": "uc02-project-phase1-v2",
+      "trace": {
+        "step_budget": {
+          "used": 5,
+          "limit": 12
+        },
+        "tools_called": [
+          "validate_writing_assessment",
+          "compute_band_and_align_evidence"
+        ],
+        "steps": [
+          {
+            "name": "tools",
+            "status": "success",
+            "duration_ms": 0
+          },
+          {
+            "name": "rag",
+            "status": "success",
+            "duration_ms": 0
+          },
+          {
+            "name": "llm",
+            "status": "success",
+            "duration_ms": 0
+          },
+          {
+            "name": "verify",
+            "status": "success",
+            "duration_ms": 0
+          },
+          {
+            "name": "package",
+            "status": "success",
+            "duration_ms": 0
+          }
+        ],
+        "duration_ms": 0,
+        "model_calls": 1,
+        "input_tokens": 100,
+        "output_tokens": 50,
+        "usage_available": true,
+        "estimated_cost_usd": null,
+        "calls": [
+          {
+            "purpose": "assessment",
+            "status": "success",
+            "prompt_chars": 9402,
+            "input_token_estimate": 4394,
+            "max_output_tokens": 6144,
+            "duration_ms": 0,
+            "input_tokens": 100,
+            "output_tokens": 50,
+            "provider_status": null
+          }
+        ]
+      },
+      "visual_context": null,
+      "pacing": null,
+      "vision": null
+    }
+  },
+  "model_calls": [
+    "A",
+    "B"
+  ]
+}

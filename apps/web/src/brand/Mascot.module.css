@@ -1,0 +1,347 @@
+/*
+ * ACE — chuyển động theo state (docs/design-system/ace-mascot.md).
+ * ace: cử động từng bộ phận của AceFigure · examiner: cử động cả ảnh.
+ * Chỉ transform/opacity; giảm chuyển động thì Mascot.tsx đã đổi state về static.
+ */
+.mascot {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+}
+
+.image,
+.svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  overflow: visible;
+  transform-origin: 50% 90%;
+}
+
+/* Mọi nhóm bộ phận xoay/co quanh khung của chính nó. */
+.figure,
+.body,
+.head,
+.antenna,
+.orb,
+.earLeft,
+.earRight,
+.eyes,
+.eye,
+.hands,
+.shadow,
+.visorGlow,
+.chevron {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.figure {
+  transform-origin: 50% 100%;
+}
+
+.head {
+  transform-origin: 50% 100%;
+}
+
+.antenna {
+  transform-origin: 50% 100%;
+}
+
+.visorGlow {
+  opacity: 0;
+}
+
+.hands {
+  opacity: 0;
+  transform: translateY(48px);
+  pointer-events: none;
+  transition:
+    transform var(--dur-base) var(--ease-spring),
+    opacity var(--dur-fast) var(--ease-standard);
+}
+
+/* ---------- Hướng nhìn & che mắt khi đăng nhập ---------- */
+.mascot[data-gaze] .head {
+  transition: transform var(--dur-base) var(--ease-spring);
+}
+
+.mascot[data-gaze] .eyes {
+  animation: none;
+  transition:
+    transform var(--dur-base) var(--ease-spring),
+    opacity var(--dur-fast) var(--ease-standard);
+}
+
+.mascot[data-gaze="look-top"] .head {
+  transform: rotate(3deg);
+}
+
+.mascot[data-gaze="look-top"] .eyes {
+  transform: translate(10px, -4px);
+}
+
+.mascot[data-gaze="look-mid"] .head {
+  transform: rotate(4deg);
+}
+
+.mascot[data-gaze="look-mid"] .eyes {
+  transform: translate(10px, 5px);
+}
+
+.mascot[data-gaze="cover"] .eyes {
+  transform: scaleY(0.12);
+  opacity: 0.35;
+}
+
+.mascot[data-gaze="cover"] .hands {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- idle: lơ lửng, chớp mắt, ăng-ten sáng nhẹ (về static sau 4s) ---------- */
+.mascot[data-state="idle"] .figure {
+  animation: float 3.2s var(--ease-standard) infinite;
+}
+.mascot[data-state="idle"] .shadow {
+  animation: shadow-breathe 3.2s var(--ease-standard) infinite;
+}
+.mascot[data-state="idle"] .eyes {
+  animation: blink 3.6s linear infinite;
+}
+.mascot[data-state="idle"] .orb {
+  animation: orb-glow 2.4s var(--ease-standard) infinite;
+}
+
+/* ---------- thinking: nghiêng đầu chậm, mắt nheo, ăng-ten nhấp nháy ---------- */
+.mascot[data-state="thinking"] .head {
+  animation: ponder 2.4s var(--ease-standard) infinite;
+}
+.mascot[data-state="thinking"] .eyes {
+  transform: scaleY(0.7);
+}
+.mascot[data-state="thinking"] .orb,
+.mascot[data-state="searching"] .orb {
+  animation: orb-pulse 0.9s var(--ease-standard) infinite;
+}
+
+/* ---------- searching: mắt đảo trái phải ---------- */
+.mascot[data-state="searching"] .eyes {
+  animation: scan 1.6s var(--ease-standard) infinite;
+}
+
+/* ---------- listening: tai rung theo nhịp, đầu hơi nghiêng ---------- */
+.mascot[data-state="listening"] .head {
+  transform: rotate(-4deg);
+  transition: transform var(--dur-slow) var(--ease-spring);
+}
+.mascot[data-state="listening"] .earLeft,
+.mascot[data-state="listening"] .earRight {
+  animation: ear-pulse 0.9s var(--ease-standard) infinite alternate;
+}
+
+/* ---------- speaking: visor sáng theo nhịp, mắt nhún ---------- */
+.mascot[data-state="speaking"] .visorGlow {
+  animation: speak-glow 0.5s var(--ease-standard) infinite alternate;
+}
+.mascot[data-state="speaking"] .eyes {
+  animation: speak-bob 0.5s var(--ease-standard) infinite alternate;
+}
+
+/* ---------- celebrate: nhún xuống rồi bật lên (squash & stretch), ăng-ten lóe sáng ---------- */
+.mascot[data-state="celebrate"] .figure {
+  animation: hop 0.6s var(--ease-spring) 3;
+}
+.mascot[data-state="celebrate"] .shadow {
+  animation: shadow-hop 0.6s var(--ease-spring) 3;
+}
+.mascot[data-state="celebrate"] .orb {
+  animation: orb-flash 0.6s var(--ease-standard) 3;
+}
+.mascot[data-state="celebrate"] .chevron {
+  animation: chevron-pop 0.6s var(--ease-bounce) 3;
+}
+
+/* ---------- encourage: gật đầu hai lần ---------- */
+.mascot[data-state="encourage"] .head {
+  animation: nod 0.8s var(--ease-standard) 2;
+}
+
+/* ---------- error: mắt thành vạch, người chùng xuống ---------- */
+.mascot[data-state="error"] .eyes {
+  transform: scaleY(0.25);
+}
+.mascot[data-state="error"] .figure {
+  transform: translateY(3%);
+}
+.mascot[data-state="error"] .orb {
+  opacity: 0.45;
+}
+
+/* ---------- examiner (ảnh): giữ chuyển động cả khối như trước ---------- */
+.mascot[data-variant="examiner"][data-state="idle"] .image {
+  animation: float 3.2s var(--ease-standard) infinite;
+}
+.mascot[data-variant="examiner"][data-state="thinking"] .image,
+.mascot[data-variant="examiner"][data-state="searching"] .image {
+  animation: tilt 1.6s var(--ease-standard) infinite;
+}
+.mascot[data-variant="examiner"][data-state="listening"] .image {
+  animation: lean-in 1.2s var(--ease-standard) infinite alternate;
+}
+.mascot[data-variant="examiner"][data-state="speaking"] .image {
+  animation: talk 0.5s var(--ease-standard) infinite alternate;
+}
+.mascot[data-variant="examiner"][data-state="celebrate"] .image {
+  animation: hop 0.6s var(--ease-spring) 3;
+}
+.mascot[data-variant="examiner"][data-state="encourage"] .image {
+  animation: nod 0.8s var(--ease-standard) 2;
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-4%);
+  }
+}
+
+@keyframes shadow-breathe {
+  50% {
+    transform: scaleX(0.86);
+    opacity: 0.08;
+  }
+}
+
+@keyframes blink {
+  0%,
+  90%,
+  100% {
+    transform: scaleY(1);
+  }
+  94% {
+    transform: scaleY(0.1);
+  }
+}
+
+@keyframes orb-glow {
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes orb-pulse {
+  50% {
+    transform: scale(1.12);
+    opacity: 0.75;
+  }
+}
+
+@keyframes ponder {
+  0%,
+  100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes scan {
+  0%,
+  100% {
+    transform: translateX(-10px);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+}
+
+@keyframes ear-pulse {
+  to {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes speak-glow {
+  to {
+    opacity: 0.32;
+  }
+}
+
+@keyframes speak-bob {
+  to {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes hop {
+  0%,
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+  15% {
+    transform: translateY(0) scale(1.06, 0.92);
+  }
+  45% {
+    transform: translateY(-12%) scale(0.96, 1.05);
+  }
+  75% {
+    transform: translateY(0) scale(1.03, 0.97);
+  }
+}
+
+@keyframes shadow-hop {
+  45% {
+    transform: scaleX(0.7);
+    opacity: 0.06;
+  }
+}
+
+@keyframes orb-flash {
+  45% {
+    transform: scale(1.25);
+  }
+}
+
+@keyframes chevron-pop {
+  45% {
+    transform: translateY(-6px) scale(1.12);
+  }
+}
+
+@keyframes nod {
+  40% {
+    transform: rotate(0deg) translateY(4%);
+  }
+  70% {
+    transform: translateY(-1%);
+  }
+}
+
+@keyframes tilt {
+  25% {
+    transform: rotate(-4deg);
+  }
+  75% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes lean-in {
+  to {
+    transform: rotate(-3deg) scale(1.02);
+  }
+}
+
+@keyframes talk {
+  to {
+    transform: scale(1.03);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :global(:root:not([data-motion="full"])) .mascot * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

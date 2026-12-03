@@ -1,0 +1,702 @@
+{
+  "scripted": true,
+  "normalization": "Opaque IDs/hashes, timestamps and durations normalized after real HTTP capture.",
+  "request": {
+    "method": "POST",
+    "url": "/api/v1/writing/panel/runs",
+    "headers": {
+      "Idempotency-Key": "sample-mean_task1"
+    },
+    "encoding": "multipart/form-data",
+    "fields": {
+      "task_type": "task1",
+      "prompt": "Discuss community service and education.",
+      "essay": "Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. \n\nBus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. \n\nBus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. \n\nBus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. Bus and Car transport in 2000 changed over time. "
+    },
+    "image": {
+      "filename": "chart.png",
+      "media_type": "image/png",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAN0lEQVR4nO3RwQ0AMAjDwJT9d05HMB9+vgGCZF7bXJrT9XhgwR8gEyETIRMhEyETIRMhEyEThXzH8QM9OMM6fAAAAABJRU5ErkJggg=="
+    }
+  },
+  "accepted": {
+    "status_code": 202,
+    "body": {
+      "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+      "processing_status": "running",
+      "publication_status": "withheld",
+      "poll_url": "/api/v1/writing/panel/runs/c58d7a0d270959cb85ff82ce5b9d15ba",
+      "result_url": "/api/v1/writing/panel/runs/c58d7a0d270959cb85ff82ce5b9d15ba/result"
+    }
+  },
+  "poll": [
+    {
+      "status_code": 200,
+      "body": {
+        "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+        "reused_source_run_id": null,
+        "processing_status": "completed",
+        "publication_status": "published_ai",
+        "requires_teacher_approval": false,
+        "moderator_called": false,
+        "events": [
+          {
+            "role": "prepare",
+            "stage": "prepare",
+            "node": "prepare",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 1
+          },
+          {
+            "role": "prepare",
+            "stage": "prepare",
+            "node": "prepare",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 2
+          },
+          {
+            "role": "A",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 3
+          },
+          {
+            "role": "A",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 4
+          },
+          {
+            "role": "B",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 5
+          },
+          {
+            "role": "B",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 6
+          },
+          {
+            "role": "A",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 7
+          },
+          {
+            "role": "A",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 8
+          },
+          {
+            "role": "B",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 9
+          },
+          {
+            "role": "B",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 10
+          },
+          {
+            "role": "A",
+            "stage": "generation",
+            "node": "llm",
+            "status": "started",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 11
+          },
+          {
+            "role": "B",
+            "stage": "generation",
+            "node": "llm",
+            "status": "started",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 12
+          },
+          {
+            "role": "A",
+            "stage": "generation",
+            "node": "llm",
+            "status": "completed",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 13
+          },
+          {
+            "role": "B",
+            "stage": "generation",
+            "node": "llm",
+            "status": "completed",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 14
+          },
+          {
+            "role": "A",
+            "stage": "verification",
+            "node": "verify",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 4
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 15
+          },
+          {
+            "role": "A",
+            "stage": "verification",
+            "node": "verify",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 4
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 16
+          },
+          {
+            "role": "B",
+            "stage": "verification",
+            "node": "verify",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 4
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 17
+          },
+          {
+            "role": "B",
+            "stage": "verification",
+            "node": "verify",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 4
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 18
+          },
+          {
+            "role": "A",
+            "stage": "finalization",
+            "node": "package",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 5
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 19
+          },
+          {
+            "role": "A",
+            "stage": "finalization",
+            "node": "package",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 5
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 20
+          },
+          {
+            "role": "B",
+            "stage": "finalization",
+            "node": "package",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 5
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 21
+          },
+          {
+            "role": "B",
+            "stage": "finalization",
+            "node": "package",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 5
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 22
+          },
+          {
+            "role": "panel",
+            "stage": "comparison",
+            "node": "compare",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 23
+          },
+          {
+            "role": "panel",
+            "stage": "comparison",
+            "node": "compare",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 24
+          },
+          {
+            "role": "panel",
+            "stage": "finalization",
+            "node": "finalize",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 25
+          },
+          {
+            "role": "panel",
+            "stage": "finalization",
+            "node": "finalize",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 26
+          },
+          {
+            "role": "panel",
+            "stage": "finalization",
+            "node": "finalize",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 27
+          }
+        ],
+        "next_seq": 27,
+        "has_more": false,
+        "result_url": "/api/v1/writing/panel/runs/c58d7a0d270959cb85ff82ce5b9d15ba/result",
+        "error": null
+      }
+    }
+  ],
+  "result": {
+    "status_code": 200,
+    "body": {
+      "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+      "reused_source_run_id": null,
+      "snapshot_id": "6440f5c8986c57b7b4ffb0fb3bf15a46",
+      "task_type": "task1",
+      "contract_version": "uc07-writing-panel-v1",
+      "policy_version": "uc07-merge-quarter-v1",
+      "processing_status": "completed",
+      "publication_status": "published_ai",
+      "source": "mean",
+      "requires_teacher_approval": false,
+      "moderator_called": false,
+      "final_score": {
+        "criteria": [
+          {
+            "criterion": "Task Achievement",
+            "band": 6.25
+          },
+          {
+            "criterion": "Coherence and Cohesion",
+            "band": 6.25
+          },
+          {
+            "criterion": "Lexical Resource",
+            "band": 6.25
+          },
+          {
+            "criterion": "Grammatical Range and Accuracy",
+            "band": 6.25
+          }
+        ],
+        "overall_band": 6.5
+      },
+      "examiner_assessments": {
+        "A": {
+          "task_type": "task1",
+          "overall_band": 6.0,
+          "criteria": [
+            {
+              "criterion": "Task Achievement",
+              "band": 6.0,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Bus and Car transport in 2000 ",
+                  "rationale": "TA: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 30
+                }
+              ],
+              "descriptor_refs": [
+                "T1_TA_B50_OVW_01"
+              ],
+              "strengths": [
+                "TA: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "TA: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "TA: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Coherence and Cohesion",
+              "band": 6.0,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Bus and Car transport in 2000 ",
+                  "rationale": "CC: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 30
+                }
+              ],
+              "descriptor_refs": [
+                "T1_CC_B60_ORG_01"
+              ],
+              "strengths": [
+                "CC: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "CC: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "CC: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Lexical Resource",
+              "band": 6.0,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Bus and Car transport in 2000 ",
+                  "rationale": "LR: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 30
+                }
+              ],
+              "descriptor_refs": [
+                "T1_LR_B40_COL_01"
+              ],
+              "strengths": [
+                "LR: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "LR: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "LR: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Grammatical Range and Accuracy",
+              "band": 6.0,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Bus and Car transport in 2000 ",
+                  "rationale": "GRA: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 30
+                }
+              ],
+              "descriptor_refs": [
+                "T1_GRA_B60_VAR_01"
+              ],
+              "strengths": [
+                "GRA: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "GRA: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "GRA: hành động sửa bài giả lập."
+              ]
+            }
+          ],
+          "corrections": []
+        },
+        "B": {
+          "task_type": "task1",
+          "overall_band": 6.5,
+          "criteria": [
+            {
+              "criterion": "Task Achievement",
+              "band": 6.5,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Bus and Car transport in 2000 ",
+                  "rationale": "TA: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 30
+                }
+              ],
+              "descriptor_refs": [
+                "T1_TA_B50_OVW_01"
+              ],
+              "strengths": [
+                "TA: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "TA: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "TA: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Coherence and Cohesion",
+              "band": 6.5,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Bus and Car transport in 2000 ",
+                  "rationale": "CC: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 30
+                }
+              ],
+              "descriptor_refs": [
+                "T1_CC_B60_ORG_01"
+              ],
+              "strengths": [
+                "CC: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "CC: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "CC: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Lexical Resource",
+              "band": 6.5,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Bus and Car transport in 2000 ",
+                  "rationale": "LR: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 30
+                }
+              ],
+              "descriptor_refs": [
+                "T1_LR_B40_COL_01"
+              ],
+              "strengths": [
+                "LR: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "LR: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "LR: hành động sửa bài giả lập."
+              ]
+            },
+            {
+              "criterion": "Grammatical Range and Accuracy",
+              "band": 6.5,
+              "comment": "Nhận xét kiểm thử.",
+              "evidence": [
+                {
+                  "quote": "Bus and Car transport in 2000 ",
+                  "rationale": "GRA: lý giải giả lập cho test hợp đồng.",
+                  "start_char": 0,
+                  "end_char": 30
+                }
+              ],
+              "descriptor_refs": [
+                "T1_GRA_B60_VAR_01"
+              ],
+              "strengths": [
+                "GRA: điểm mạnh giả lập."
+              ],
+              "weaknesses": [
+                "GRA: hạn chế giả lập."
+              ],
+              "how_to_improve": [
+                "GRA: hành động sửa bài giả lập."
+              ]
+            }
+          ],
+          "corrections": []
+        }
+      },
+      "delta": {
+        "overall": 0.5,
+        "criteria": {
+          "TA": 0.5,
+          "CC": 0.5,
+          "LR": 0.5,
+          "GRA": 0.5
+        }
+      },
+      "moderator_decision": null,
+      "teacher_decision_summary": null,
+      "visual_context": {
+        "context_id": "9dcf3a15-24ce-5669-8a6a-2cc6591a4599",
+        "revision": 1,
+        "context_sha256": "e95a006bcc269764947254011273a69edd6c43cf878ed3b15f717748089f657a",
+        "source": "upload",
+        "confirmation_kind": "server_validated"
+      },
+      "pacing": null,
+      "disclaimer": "Điểm ước lượng do AI chấm, chỉ dùng để luyện tập, không thay thế điểm thi chính thức."
+    }
+  }
+}

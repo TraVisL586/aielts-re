@@ -1,0 +1,252 @@
+.wrap {
+  display: grid;
+  gap: var(--sp-4);
+  max-width: var(--reading-max);
+  margin-inline: auto;
+  width: 100%;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.counter {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.question {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.questionTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.options summary {
+  cursor: pointer;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-text-accent);
+}
+
+.optionsBody {
+  margin-top: var(--sp-2);
+  min-width: 180px;
+}
+
+.prompt {
+  margin: 0;
+  font-size: var(--fs-h2);
+  color: var(--color-text);
+  line-height: var(--lh-tight);
+}
+
+.muted {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.hint {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-info-bg);
+  color: var(--color-info-fg);
+  font-size: var(--fs-sm);
+}
+
+.audioBox {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface-soft);
+}
+
+.audioControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.form {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.waitingStatus {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+}
+
+.helpRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.shortcut {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.feedbackHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.feedbackMeta {
+  display: grid;
+  gap: var(--sp-1);
+}
+
+.definition {
+  margin: 0;
+  font-size: var(--fs-body-lg);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.example {
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface-soft);
+  font-size: var(--fs-reading);
+  line-height: var(--lh-reading);
+}
+
+.postMeta {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.postGroup {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.postGroup small {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.savedSchedule {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--color-success-fg);
+  font-weight: 700;
+}
+
+.leechNote {
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-warning-bg);
+  border: 1px solid var(--color-warning-border);
+  color: var(--color-warning-fg);
+  font-size: var(--fs-sm);
+}
+
+.reportMore summary {
+  cursor: pointer;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.reportBody {
+  display: grid;
+  justify-items: start;
+  gap: var(--sp-2);
+  padding-top: var(--sp-2);
+}
+
+/* ---------- Lật thẻ recognition bằng rotateY ---------- */
+.flipScene {
+  perspective: 1000px;
+}
+
+.flipCard {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform var(--dur-emphasis) var(--ease-spring);
+}
+
+.flipCard[data-flipped="true"] {
+  transform: rotateY(180deg);
+}
+
+.flipFace {
+  grid-area: 1 / 1;
+  display: grid;
+  gap: var(--sp-3);
+  align-content: start;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flipBack {
+  transform: rotateY(180deg);
+}
+
+.flipCard[data-reduced="true"],
+.flipCard[data-reduced="true"][data-flipped="true"],
+.flipCard[data-reduced="true"] .flipBack {
+  transform: none;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :global(:root:not([data-motion="full"])) .flipCard,
+  :global(:root:not([data-motion="full"])) .flipCard[data-flipped="true"],
+  :global(:root:not([data-motion="full"])) .flipBack {
+    transform: none;
+    transition: none;
+  }
+}

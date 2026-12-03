@@ -1,0 +1,87 @@
+.root {
+  display: grid;
+  gap: var(--sp-3);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface);
+  padding: var(--sp-4);
+}
+
+.statusRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.summaryText {
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.body {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.body p {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+  line-height: 1.55;
+}
+
+.body a {
+  color: var(--color-text-accent);
+  font-weight: 600;
+}
+
+.sessionList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.sessionRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface-soft);
+}
+
+.sessionMeta {
+  display: grid;
+  gap: 2px;
+}
+
+.sessionMeta strong {
+  font-size: var(--fs-sm);
+  color: var(--color-text);
+}
+
+.sessionMeta span {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.sessionActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}

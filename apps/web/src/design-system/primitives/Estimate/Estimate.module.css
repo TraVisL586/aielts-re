@@ -1,0 +1,63 @@
+.label {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--r-pill);
+  border: 1px solid var(--color-ai);
+  background: var(--color-surface);
+}
+
+.label[data-kind="teacher-approved"] {
+  border-color: var(--color-success-border);
+  background: var(--color-success-bg);
+}
+
+.value {
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.kind {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--color-text-ai);
+}
+
+.label[data-kind="teacher-approved"] .kind {
+  color: var(--color-success-fg);
+}
+
+.sm .value {
+  font-size: var(--fs-body);
+}
+.md .value {
+  font-size: var(--fs-h3);
+}
+.lg .value {
+  font-size: var(--fs-h1);
+}
+
+.notice {
+  color: var(--color-text-muted);
+}
+.full {
+  font-size: var(--fs-sm);
+}
+.compact {
+  font-size: var(--fs-xs);
+}
+
+.pending {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--r-md);
+  border: 1px solid var(--color-warning-border);
+  background: var(--color-warning-bg);
+  color: var(--color-warning-fg);
+  font-weight: 600;
+}

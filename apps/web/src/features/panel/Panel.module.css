@@ -1,0 +1,176 @@
+/* Hội đồng chấm UC07: chỉ bố cục riêng của module; hình thức lấy từ pattern/primitive và token. */
+.muted {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-h3);
+}
+
+/* Mascot đứng cạnh tiêu đề cùng nội dung nên chỉ là trang trí. */
+.withMascot {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.error {
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--color-danger-border);
+  border-radius: var(--r-md);
+  background: var(--color-danger-bg);
+  color: var(--color-danger-fg);
+  font-size: var(--fs-sm);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+/* ---------- Kết nối ---------- */
+.connection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+}
+
+.connectionIcon {
+  color: var(--color-text-ai);
+}
+
+/* ---------- Tiến trình ---------- */
+.attempt {
+  display: grid;
+  gap: var(--sp-4);
+  max-width: 960px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.examiners {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: var(--sp-4);
+}
+
+/* ---------- Kết quả ---------- */
+.result {
+  display: grid;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.scores {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+}
+
+.scores caption {
+  margin-bottom: var(--sp-2);
+  text-align: left;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.scores th,
+.scores td {
+  padding: var(--sp-2) var(--sp-3);
+  border-bottom: 1px solid var(--color-border-soft);
+  text-align: left;
+  vertical-align: middle;
+}
+
+/* Ô điểm giữ trên một dòng; bảng tự cuộn ngang trong .tableWrap trên màn hẹp. */
+.scores td {
+  white-space: nowrap;
+}
+
+.scores tbody th {
+  min-width: 160px;
+}
+
+.scores thead th {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.code {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-text-ai);
+}
+
+.resultGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--sp-4);
+  align-items: start;
+}
+
+.criteriaPanel,
+.essayPanel,
+.tabPanel {
+  display: grid;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.essayPanel {
+  position: sticky;
+  top: var(--sp-3);
+}
+
+.decision {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.decisionBlock {
+  display: grid;
+  gap: var(--sp-2);
+  color: var(--color-text-body);
+}
+
+.decisionBlock h4 {
+  font-size: var(--fs-body);
+  color: var(--color-text);
+}
+
+.resolutions {
+  display: grid;
+  gap: var(--sp-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resolutions li {
+  display: grid;
+  gap: var(--sp-1);
+  padding: var(--sp-3);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--r-md);
+  background: var(--color-surface);
+}
+
+@media (max-width: 1020px) {
+  .resultGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .essayPanel {
+    position: static;
+  }
+}

@@ -1,0 +1,32 @@
+.page {
+  display: grid;
+  gap: var(--sp-5);
+}
+
+.section {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--sp-4);
+}
+
+.mascot {
+  display: grid;
+  justify-items: center;
+  gap: var(--sp-1);
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}

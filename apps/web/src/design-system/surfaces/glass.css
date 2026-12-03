@@ -1,0 +1,58 @@
+/*
+ * LIQUID GLASS — 3 tầng (port từ prototype, cộng tầng panel v1 cho module).
+ * Chỉ design-system/ được viết backdrop-filter (test kiến trúc kiểm tra).
+ * Feature dùng primitive <GlassSurface tier="..."> thay vì gắn class trực tiếp.
+ *
+ *  Tầng 1 .lg-chrome  — kính thật có blur: CHỈ cho nav, dock, đầu sheet. Tối đa 2 trên một màn hình.
+ *  Tầng 2 .lg-card    — kính phản quang, không blur: tooltip, thẻ nổi, thẻ trạm.
+ *  Tầng 2b .lg-panel  — kính đục, không blur: panel nội dung trong module (v1).
+ *  Tầng 0 (đặc)       — var(--color-surface): editor, bảng, transcript, form dài.
+ */
+
+.lg-chrome {
+  position: relative;
+  background: var(--lg-chrome-bg);
+  -webkit-backdrop-filter: var(--lg-blur-chrome);
+  backdrop-filter: var(--lg-blur-chrome);
+  border: 1px solid var(--lg-chrome-border);
+  box-shadow: var(--lg-chrome-shadow);
+}
+
+.lg-card {
+  --px: 50%;
+  --py: 20%;
+  position: relative;
+  background:
+    radial-gradient(260px circle at var(--px) var(--py), rgba(34, 211, 238, 0.14), transparent 60%),
+    var(--lg-tooltip-bg);
+  border: 1px solid var(--lg-tooltip-border);
+  box-shadow: var(--lg-tooltip-shadow);
+  transition:
+    transform var(--dur-base) var(--ease-spring),
+    box-shadow var(--dur-base) var(--ease-spring),
+    border-color 160ms var(--ease-standard);
+}
+
+.lg-panel {
+  position: relative;
+  background: var(--lg-panel-bg);
+  border: 1px solid var(--lg-panel-border);
+  box-shadow: var(--lg-panel-shadow);
+}
+
+/* Shell bật data-lite="true" khi máy yếu, đang tắt hiệu ứng hoặc người dùng chọn giảm chuyển động. */
+[data-lite="true"] .lg-chrome {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  background: rgba(255, 255, 255, 0.96);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .lg-chrome,
+  .lg-card,
+  .lg-panel {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: var(--color-surface);
+  }
+}

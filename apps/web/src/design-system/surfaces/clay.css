@@ -1,0 +1,113 @@
+/*
+ * CLAY KEYCAP — nút hành động chính, cảm giác bấm vật lý (port từ prototype).
+ * Luật: tối đa MỘT nút clay (xanh hoặc coral) trong mỗi view.
+ *  - xanh  (.clay-keycap)       : hành động chính trong phòng học (Nộp bài, Bắt đầu phiên, Tiếp tục).
+ *  - coral (.clay-keycap-coral) : CTA chuyển đổi/khởi động (Bắt đầu lộ trình miễn phí, Đăng ký).
+ *  - ghost (.clay-keycap-ghost) : hành động phụ đi cạnh nút clay.
+ * Hành động phá hủy KHÔNG dùng clay: dùng Button tone="danger" kèm ConfirmDialog.
+ */
+
+.clay-keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-height: var(--control-h-md);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-pill);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: linear-gradient(180deg, var(--ai-clay-blue-top) 0%, var(--ai-clay-blue-bottom) 100%);
+  color: var(--color-text-inverse);
+  font-family: var(--font-display);
+  font-size: var(--fs-control);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.45),
+    0 4px 0 var(--ai-clay-blue-ledge),
+    0 10px 20px rgba(15, 45, 91, 0.22);
+  transition:
+    transform var(--dur-fast) var(--ease-bounce),
+    box-shadow var(--dur-fast) var(--ease-bounce),
+    filter var(--dur-fast) var(--ease-standard);
+}
+
+.clay-keycap:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.clay-keycap:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.35),
+    0 1px 0 var(--ai-clay-blue-ledge),
+    0 4px 10px rgba(15, 45, 91, 0.2);
+}
+
+.clay-keycap-coral {
+  background: linear-gradient(180deg, var(--ai-clay-coral-top) 0%, var(--ai-clay-coral-bottom) 100%);
+  text-shadow: 0 1px 1px rgba(136, 19, 55, 0.32);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.48),
+    0 4px 0 var(--ai-clay-coral-ledge),
+    0 10px 20px rgba(136, 19, 55, 0.24);
+}
+
+.clay-keycap-coral:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.4),
+    0 1px 0 var(--ai-clay-coral-ledge),
+    0 4px 10px rgba(136, 19, 55, 0.2);
+}
+
+/* Khóa vì chưa đủ điều kiện: bỏ gradient và gờ clay để không trông như nút đang bấm được.
+   Đang tải (aria-busy) vẫn giữ màu clay để người dùng thấy thao tác của mình đang chạy. */
+.clay-keycap:disabled:not([aria-busy="true"]) {
+  background: var(--color-disabled-bg);
+  border-color: var(--color-disabled-border);
+  color: var(--color-disabled-fg);
+  text-shadow: none;
+  box-shadow: 0 2px 0 var(--color-disabled-border);
+  cursor: not-allowed;
+}
+
+.clay-keycap[aria-busy="true"] {
+  cursor: progress;
+}
+
+.clay-keycap-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 6px 13px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: var(--fs-control);
+  white-space: nowrap;
+  box-shadow: 0 2px 0 var(--color-border);
+  transition:
+    transform 150ms var(--ease-spring),
+    border-color 150ms var(--ease-standard),
+    background 150ms var(--ease-standard);
+}
+
+.clay-keycap-ghost:hover:not(:disabled) {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface-soft);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .clay-keycap,
+  .clay-keycap-ghost {
+    min-height: var(--control-h-lg);
+  }
+}

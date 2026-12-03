@@ -1,0 +1,87 @@
+.wordHeading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-2);
+}
+
+.wordHeading h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  color: var(--color-text);
+}
+
+.pos {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.tools {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-inline-start: auto;
+}
+
+.definitionVi {
+  margin: var(--sp-2) 0 var(--sp-1);
+  font-size: var(--fs-body-lg);
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: var(--lh-snug);
+}
+
+.definitionEn {
+  margin: 0;
+  color: var(--color-text-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+.example {
+  margin-top: var(--sp-3);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface-soft);
+  border-inline-start: 3px solid var(--color-accent);
+}
+
+.example small {
+  display: block;
+  margin-bottom: var(--sp-1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  letter-spacing: 0.06em;
+}
+
+.example p {
+  margin: 0;
+  font-size: var(--fs-reading);
+  line-height: var(--lh-reading);
+  color: var(--color-text);
+}
+
+.highlight {
+  padding: 0 var(--sp-1);
+  border-radius: var(--r-xs);
+  background: var(--color-warning-bg);
+  color: var(--color-warning-fg);
+  font-weight: 700;
+}
+
+.collocationHeading {
+  margin: var(--sp-4) 0 var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}

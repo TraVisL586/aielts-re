@@ -1,0 +1,271 @@
+{
+  "scripted": true,
+  "normalization": "Opaque IDs/hashes, timestamps and durations normalized after real HTTP capture.",
+  "request": {
+    "method": "POST",
+    "url": "/api/v1/writing/panel/runs",
+    "headers": {
+      "Idempotency-Key": "sample-retry_exhausted"
+    },
+    "encoding": "application/json",
+    "json": {
+      "task_type": "task2",
+      "prompt": "Discuss community service and education.",
+      "essay": "Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education.\n\nStudents learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education.\n\nStudents learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education.\n\nStudents learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education. Students learn useful skills through community service and education.",
+      "time_spent_seconds": null,
+      "context_id": null,
+      "context_revision": null
+    }
+  },
+  "accepted": {
+    "status_code": 202,
+    "body": {
+      "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+      "processing_status": "running",
+      "publication_status": "withheld",
+      "poll_url": "/api/v1/writing/panel/runs/c58d7a0d270959cb85ff82ce5b9d15ba",
+      "result_url": "/api/v1/writing/panel/runs/c58d7a0d270959cb85ff82ce5b9d15ba/result"
+    }
+  },
+  "poll": [
+    {
+      "status_code": 200,
+      "body": {
+        "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+        "reused_source_run_id": null,
+        "processing_status": "failed",
+        "publication_status": "withheld",
+        "requires_teacher_approval": false,
+        "moderator_called": false,
+        "events": [
+          {
+            "role": "prepare",
+            "stage": "prepare",
+            "node": "prepare",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 1
+          },
+          {
+            "role": "prepare",
+            "stage": "prepare",
+            "node": "prepare",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 2
+          },
+          {
+            "role": "A",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 3
+          },
+          {
+            "role": "A",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 4
+          },
+          {
+            "role": "B",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 5
+          },
+          {
+            "role": "B",
+            "stage": "metrics",
+            "node": "tools",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 6
+          },
+          {
+            "role": "A",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 7
+          },
+          {
+            "role": "A",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 8
+          },
+          {
+            "role": "B",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "started",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 9
+          },
+          {
+            "role": "B",
+            "stage": "retrieval",
+            "node": "rag",
+            "status": "completed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 2
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 10
+          },
+          {
+            "role": "A",
+            "stage": "generation",
+            "node": "llm",
+            "status": "started",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 11
+          },
+          {
+            "role": "B",
+            "stage": "generation",
+            "node": "llm",
+            "status": "started",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 12
+          },
+          {
+            "role": "A",
+            "stage": "generation",
+            "node": "llm",
+            "status": "failed",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 13
+          },
+          {
+            "role": "B",
+            "stage": "generation",
+            "node": "llm",
+            "status": "failed",
+            "operation": "assessment",
+            "attempt": 1,
+            "step_budget": {
+              "limit": 12,
+              "used": 3
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 14
+          },
+          {
+            "role": "panel",
+            "stage": "finalization",
+            "node": "finalize",
+            "status": "failed",
+            "operation": null,
+            "attempt": 1,
+            "step_budget": {
+              "limit": 1,
+              "used": 1
+            },
+            "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba",
+            "seq": 15
+          }
+        ],
+        "next_seq": 15,
+        "has_more": false,
+        "result_url": null,
+        "error": {
+          "code": "EXAMINER_FAILED",
+          "detail": "Hội đồng chưa hoàn tất do lỗi kỹ thuật."
+        }
+      }
+    }
+  ],
+  "result": {
+    "status_code": 409,
+    "body": {
+      "status": "error",
+      "code": "EXAMINER_FAILED",
+      "detail": "Lượt hội đồng chưa có kết quả công bố.",
+      "run_id": "c58d7a0d270959cb85ff82ce5b9d15ba"
+    }
+  }
+}

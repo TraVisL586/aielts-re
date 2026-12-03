@@ -1,0 +1,3110 @@
+{
+  "task1Presets": [
+    {
+      "preset_id": "ai-task1-01",
+      "prompt": "The line graph below shows the percentage of commuters in the city of Riverton using three transport methods between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "prompt_sha256": "85085c0a0e302c7d8c3feec1d3a03bc1145c1b8cf760c2d7242a3aa1f8e4ad7f",
+      "image_sha256": "21d6f28ceb78ad69a63c4392a3b7c508c67fdeb91c0251b6efd33faba8106e0c",
+      "data": {
+        "panels": [
+          {
+            "kind": "chart",
+            "chart_type": "line",
+            "title": "Commuting methods in Riverton",
+            "unit": "% of commuters",
+            "series": [
+              {
+                "label": "Bus",
+                "values": [
+                  {
+                    "category": "2000",
+                    "value": 35.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2005",
+                    "value": 42.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2010",
+                    "value": 55.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2015",
+                    "value": 63.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2020",
+                    "value": 70.0,
+                    "precision": "approximate"
+                  }
+                ]
+              },
+              {
+                "label": "Car",
+                "values": [
+                  {
+                    "category": "2000",
+                    "value": 50.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2005",
+                    "value": 48.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2010",
+                    "value": 44.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2015",
+                    "value": 40.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2020",
+                    "value": 38.0,
+                    "precision": "approximate"
+                  }
+                ]
+              },
+              {
+                "label": "Bicycle",
+                "values": [
+                  {
+                    "category": "2000",
+                    "value": 20.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2005",
+                    "value": 25.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2010",
+                    "value": 32.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2015",
+                    "value": 45.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2020",
+                    "value": 60.0,
+                    "precision": "approximate"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      }
+    },
+    {
+      "preset_id": "ai-task1-02",
+      "prompt": "The bar chart below shows the percentage of the population using the internet in five countries in 2010 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "prompt_sha256": "c13023651f7a7efd6a2998aab7f0c42ccce44f3deffe934939921559c976b995",
+      "image_sha256": "96187abca1652dadd5751fd0c153abfdf8bd14fbd3ad8f5336da11e4ad503153",
+      "data": {
+        "panels": [
+          {
+            "kind": "chart",
+            "chart_type": "bar",
+            "title": "Internet users",
+            "unit": "% of population",
+            "series": [
+              {
+                "label": "2010",
+                "values": [
+                  {
+                    "category": "Japan",
+                    "value": 78.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Brazil",
+                    "value": 45.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Canada",
+                    "value": 66.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Egypt",
+                    "value": 30.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Norway",
+                    "value": 82.0,
+                    "precision": "approximate"
+                  }
+                ]
+              },
+              {
+                "label": "2022",
+                "values": [
+                  {
+                    "category": "Japan",
+                    "value": 85.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Brazil",
+                    "value": 62.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Canada",
+                    "value": 70.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Egypt",
+                    "value": 51.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Norway",
+                    "value": 88.0,
+                    "precision": "approximate"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      }
+    },
+    {
+      "preset_id": "ai-task1-03",
+      "prompt": "The pie charts below shows the proportion of electricity generated from four sources in Country X in 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "prompt_sha256": "22c00bb25b8b4b76dfa66c69950822851d1cdf90ec33948a11661b7561bb94f9",
+      "image_sha256": "f51c066246acc8f8b9b698919a88e7b7bea3d03118d23961dd658bb36bbf407b",
+      "data": {
+        "panels": [
+          {
+            "kind": "chart",
+            "chart_type": "pie",
+            "title": "Electricity sources in Country X, 1990",
+            "unit": "%",
+            "series": [
+              {
+                "label": "1990",
+                "values": [
+                  {
+                    "category": "Coal",
+                    "value": 40.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Gas",
+                    "value": 30.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Renewables",
+                    "value": 20.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Nuclear",
+                    "value": 10.0,
+                    "precision": "exact"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "chart",
+            "chart_type": "pie",
+            "title": "Electricity sources in Country X, 2020",
+            "unit": "%",
+            "series": [
+              {
+                "label": "2020",
+                "values": [
+                  {
+                    "category": "Coal",
+                    "value": 25.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Gas",
+                    "value": 25.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Renewables",
+                    "value": 30.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Nuclear",
+                    "value": 20.0,
+                    "precision": "exact"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      }
+    },
+    {
+      "preset_id": "ai-task1-04",
+      "prompt": "The table below shows the number of students, the percentage of international students and annual fees at four universities in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "prompt_sha256": "33a92f045e97112c0136e6093cd87e68a9cd5fe46b7e19fd295f044269b16215",
+      "image_sha256": "1e46520b9cc70aecf9242f1914e53b92b9b27289c276e6d34cee7a5d5921b082",
+      "data": {
+        "panels": [
+          {
+            "kind": "chart",
+            "chart_type": "table",
+            "title": "Four universities, 2023",
+            "unit": "students, % of students, and GBP/year",
+            "series": [
+              {
+                "label": "Students",
+                "values": [
+                  {
+                    "category": "Maple Uni",
+                    "value": 12500.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Harbour Uni",
+                    "value": 8200.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Northgate Uni",
+                    "value": 15800.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Lakeside Uni",
+                    "value": 5400.0,
+                    "precision": "exact"
+                  }
+                ]
+              },
+              {
+                "label": "International students (%)",
+                "values": [
+                  {
+                    "category": "Maple Uni",
+                    "value": 18.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Harbour Uni",
+                    "value": 32.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Northgate Uni",
+                    "value": 25.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Lakeside Uni",
+                    "value": 40.0,
+                    "precision": "exact"
+                  }
+                ]
+              },
+              {
+                "label": "Annual fee (GBP)",
+                "values": [
+                  {
+                    "category": "Maple Uni",
+                    "value": 9000.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Harbour Uni",
+                    "value": 11500.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Northgate Uni",
+                    "value": 8200.0,
+                    "precision": "exact"
+                  },
+                  {
+                    "category": "Lakeside Uni",
+                    "value": 12800.0,
+                    "precision": "exact"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      }
+    },
+    {
+      "preset_id": "ai-task1-05",
+      "prompt": "The line graph below shows the number of visitors (in thousands) to a coastal resort and a city hotel over six months of one year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "prompt_sha256": "2977a0efab50300bdfb27e3a195e809a1221196149ca80fc721c7abebafa4b1c",
+      "image_sha256": "5b7b22696b372555b42ad78bc6c2a55817d97bd3c58091c7d18555b18a25f748",
+      "data": {
+        "panels": [
+          {
+            "kind": "chart",
+            "chart_type": "line",
+            "title": "Monthly visitors",
+            "unit": "thousands of visitors",
+            "series": [
+              {
+                "label": "Coastal Resort",
+                "values": [
+                  {
+                    "category": "Jan",
+                    "value": 120.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Mar",
+                    "value": 150.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "May",
+                    "value": 260.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Jul",
+                    "value": 410.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Sep",
+                    "value": 300.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Nov",
+                    "value": 140.0,
+                    "precision": "approximate"
+                  }
+                ]
+              },
+              {
+                "label": "City Hotel",
+                "values": [
+                  {
+                    "category": "Jan",
+                    "value": 200.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Mar",
+                    "value": 190.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "May",
+                    "value": 180.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Jul",
+                    "value": 170.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Sep",
+                    "value": 185.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "Nov",
+                    "value": 230.0,
+                    "precision": "approximate"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      }
+    },
+    {
+      "preset_id": "ai-task1-06",
+      "prompt": "The bar chart combined with a line graph below shows the annual sales (bars, million dollars) and profit margin (line, %) of an online store from 2018 to 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "prompt_sha256": "31ffb67f03ffdfd719c941efd62aad4394d7978c6b426b6abe1f58039ce7d0e5",
+      "image_sha256": "28c5559612babdf3a24c342118308301b8429ceedbd8da12487dac67ead18f20",
+      "data": {
+        "panels": [
+          {
+            "kind": "chart",
+            "chart_type": "bar",
+            "title": "Online store sales (left axis)",
+            "unit": "million USD",
+            "series": [
+              {
+                "label": "Sales",
+                "values": [
+                  {
+                    "category": "2018",
+                    "value": 40.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2019",
+                    "value": 45.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2020",
+                    "value": 18.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2021",
+                    "value": 30.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2022",
+                    "value": 52.0,
+                    "precision": "approximate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "chart",
+            "chart_type": "line",
+            "title": "Online store profit margin (right axis)",
+            "unit": "%",
+            "series": [
+              {
+                "label": "Profit margin",
+                "values": [
+                  {
+                    "category": "2018",
+                    "value": 12.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2019",
+                    "value": 13.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2020",
+                    "value": 9.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2021",
+                    "value": 15.0,
+                    "precision": "approximate"
+                  },
+                  {
+                    "category": "2022",
+                    "value": 17.0,
+                    "precision": "approximate"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      }
+    },
+    {
+      "preset_id": "ai-task1-07",
+      "prompt": "The diagram below shows how plastic bottles are recycled into new products. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "prompt_sha256": "8a97822245394fc5708ebb790bbdabe36ecf572936d8dd054ace2d6b1d855af7",
+      "image_sha256": "ef3f5ccc942f8ff99ded33c71e0139764216d34b3fcc6b40a8060d79165cedc1",
+      "data": {
+        "panels": [
+          {
+            "kind": "process",
+            "title": "Plastic bottle recycling process",
+            "steps": [
+              {
+                "id": "1",
+                "label": "Collect bottles",
+                "next_steps": [
+                  "2"
+                ],
+                "details": []
+              },
+              {
+                "id": "2",
+                "label": "Sort & wash",
+                "next_steps": [
+                  "3"
+                ],
+                "details": []
+              },
+              {
+                "id": "3",
+                "label": "Shred into flakes",
+                "next_steps": [
+                  "4"
+                ],
+                "details": []
+              },
+              {
+                "id": "4",
+                "label": "Melt & filter",
+                "next_steps": [
+                  "5"
+                ],
+                "details": []
+              },
+              {
+                "id": "5",
+                "label": "Make pellets",
+                "next_steps": [
+                  "6"
+                ],
+                "details": []
+              },
+              {
+                "id": "6",
+                "label": "New products",
+                "next_steps": [],
+                "details": []
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      }
+    },
+    {
+      "preset_id": "ai-task1-08",
+      "prompt": "The maps below shows the village of Elmwood in 2005 and in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "prompt_sha256": "cad62c68d3a756fc41bb3d9765f024f453d978e8a6d1531298236e59b0b8b3bb",
+      "image_sha256": "4c504c324107dd37510fc519d8598c031d95688df6ffd2d11220c11c495209b7",
+      "data": {
+        "panels": [
+          {
+            "kind": "map",
+            "title": "Village of Elmwood",
+            "snapshots": [
+              {
+                "time_label": "2005",
+                "features": [
+                  {
+                    "name": "Farm",
+                    "position": "upper left"
+                  },
+                  {
+                    "name": "Pond",
+                    "position": "upper right"
+                  },
+                  {
+                    "name": "Houses",
+                    "position": "lower left"
+                  }
+                ]
+              },
+              {
+                "time_label": "2023",
+                "features": [
+                  {
+                    "name": "Car park",
+                    "position": "upper left"
+                  },
+                  {
+                    "name": "Park",
+                    "position": "upper right"
+                  },
+                  {
+                    "name": "Houses",
+                    "position": "lower left"
+                  },
+                  {
+                    "name": "Shops",
+                    "position": "lower right"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      }
+    }
+  ],
+  "speakingTopics": [
+    {
+      "id": "learning",
+      "title": "Learning a skill",
+      "topic": "Learning a skill",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What do you enjoy learning outside of school or work?",
+        "When do you usually make time to learn?",
+        "Do you prefer to learn alone or with someone else?",
+        "What makes you want to keep practising?"
+      ],
+      "p2": "Describe a practical skill you learned.",
+      "cues": [
+        "What the skill was",
+        "How you learned it",
+        "A difficulty you faced",
+        "Why the skill matters to you"
+      ],
+      "p3": [
+        "Should schools teach more practical skills?",
+        "How has technology changed the way adults learn?"
+      ]
+    },
+    {
+      "id": "neighborhood",
+      "title": "Places and communities",
+      "topic": "Places and communities",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What is your neighbourhood like?",
+        "Which nearby place do you visit most often?",
+        "What do you like doing there?",
+        "How has your neighbourhood changed?"
+      ],
+      "p2": "Describe a public place in your area that you value.",
+      "cues": [
+        "Where it is",
+        "What people do there",
+        "When you last visited",
+        "Why it is valuable"
+      ],
+      "p3": [
+        "Who should decide how public spaces are designed?",
+        "What makes a public place accessible to different age groups?"
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Getting around",
+      "topic": "Getting around",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How do you usually get to school or work?",
+        "Which type of transport do you find most comfortable?",
+        "Do your travel habits change at weekends?",
+        "How do you spend your time during a long journey?"
+      ],
+      "p2": "Describe a journey that was memorable.",
+      "cues": [
+        "Where you went",
+        "How you travelled",
+        "What happened during the trip",
+        "Why you remember it"
+      ],
+      "p3": [
+        "What encourages people to switch to public transport?",
+        "How should cities decide where to invest in transport?"
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food and cooking",
+      "topic": "Food and cooking",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you often cook for yourself?",
+        "What ingredients do you buy most often?",
+        "Who taught you something about cooking?",
+        "What sort of food do you choose when you eat out?"
+      ],
+      "p2": "Describe a meal you enjoyed sharing with other people.",
+      "cues": [
+        "What you ate",
+        "Who was there",
+        "Where you shared it",
+        "What made the meal memorable"
+      ],
+      "p3": [
+        "Why do some food traditions survive across generations?",
+        "What could shops do to reduce food waste?"
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Reading habits",
+      "topic": "Reading habits",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What do you like reading?",
+        "When do you find it easiest to concentrate on reading?",
+        "Where do you get reading recommendations?",
+        "Do you prefer reading on a screen or on paper?"
+      ],
+      "p2": "Describe something you read that changed how you saw a topic.",
+      "cues": [
+        "What it was",
+        "How you found it",
+        "What idea stood out",
+        "How it changed your view"
+      ],
+      "p3": [
+        "How can public libraries serve people who rarely read books?",
+        "Should schools allow more choice in what students read?"
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Staying active",
+      "topic": "Staying active",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How do you stay active during a normal week?",
+        "Do you like exercising indoors or outdoors?",
+        "What activity did you enjoy as a child?",
+        "How do you fit exercise into a busy day?"
+      ],
+      "p2": "Describe a physical activity you tried for the first time.",
+      "cues": [
+        "What you tried",
+        "Who you did it with",
+        "How you felt before you started",
+        "Whether you would do it again"
+      ],
+      "p3": [
+        "What role should employers play in encouraging active habits?",
+        "How might towns make exercise easier for older adults?"
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Everyday technology",
+      "topic": "Everyday technology",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Which device do you use most often?",
+        "What task has become easier for you because of technology?",
+        "When do you put your phone away?",
+        "What device would you like to learn how to use?"
+      ],
+      "p2": "Describe a time when a digital tool helped you solve a problem.",
+      "cues": [
+        "What the problem was",
+        "Which tool you used",
+        "How it helped",
+        "What you learned from the experience"
+      ],
+      "p3": [
+        "Which public services should still offer in-person support?",
+        "How can people learn to recognise unreliable information online?"
+      ]
+    },
+    {
+      "id": "nature",
+      "title": "Nature close to home",
+      "topic": "Nature close to home",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How often do you spend time outdoors?",
+        "What kind of natural place do you enjoy visiting?",
+        "Do you prefer to go there alone or with someone?",
+        "Which season is best for spending time outside where you live?"
+      ],
+      "p2": "Describe a visit to a natural place that you enjoyed.",
+      "cues": [
+        "Where you went",
+        "What you saw",
+        "How you spent your time",
+        "Why you enjoyed the visit"
+      ],
+      "p3": [
+        "How can cities protect green areas while adding housing?",
+        "What should visitors do to reduce their impact on natural sites?"
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Working together",
+      "topic": "Working together",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What kind of work or study do you do?",
+        "Which tasks do you prefer to do on your own?",
+        "What helps you concentrate on a difficult task?",
+        "When do you ask another person for help?"
+      ],
+      "p2": "Describe a time when a group achieved something together.",
+      "cues": [
+        "What the goal was",
+        "Who took part",
+        "What you contributed",
+        "What made the group effective"
+      ],
+      "p3": [
+        "How can teams make decisions when members disagree?",
+        "What kinds of work are difficult to organise remotely?"
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Local events",
+      "topic": "Local events",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What events take place near your home?",
+        "Which events do you usually attend?",
+        "How do you hear about events in your area?",
+        "Do you prefer small or large gatherings?"
+      ],
+      "p2": "Describe a community event you took part in.",
+      "cues": [
+        "What the event was",
+        "How you got involved",
+        "What you did there",
+        "Why you would or would not attend again"
+      ],
+      "p3": [
+        "What can local events contribute to a community?",
+        "How could organisers make events affordable for more people?"
+      ]
+    },
+    {
+      "id": "practice-repair-clothes",
+      "title": "Repairing clothes",
+      "topic": "Repairing clothes",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you own any clothes you have repaired yourself?",
+        "Who taught you to look after your clothes?",
+        "Do you and your friends often talk about repairing clothes?",
+        "Have your habits around repairing clothes changed in recent years?"
+      ],
+      "p2": "Describe a garment you kept using after something on it broke.",
+      "cues": [
+        "What was damaged",
+        "How you chose to repair it",
+        "What changed after the repair",
+        "Why you kept wearing it"
+      ],
+      "p3": [
+        "What stops people from repairing low-cost clothing?",
+        "Should shops offer simple repairs for garments they sell?",
+        "How might access to information change people's choices about repairing clothes?",
+        "What differences in repairing clothes might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-morning-markets",
+      "title": "Morning markets",
+      "topic": "Morning markets",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What do you usually buy at a market?",
+        "Do you go shopping earlier or later in the day?",
+        "Who do you ask when you have a question about morning markets?",
+        "Have your habits around morning markets changed in recent years?"
+      ],
+      "p2": "Describe an early visit to a market that you remember.",
+      "cues": [
+        "Who went with you",
+        "What the stalls were selling",
+        "What surprised you",
+        "How the visit changed the rest of your day"
+      ],
+      "p3": [
+        "How do markets help small producers reach customers?",
+        "What problems arise when a market moves indoors?",
+        "What challenges around morning markets are likely to be different for younger and older people?",
+        "What differences in morning markets might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-podcast-listening",
+      "title": "Podcast listening",
+      "topic": "Podcast listening",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "When do you have time to listen to podcasts?",
+        "Do you finish each episode you start?",
+        "How often do people around you bring up podcast listening?",
+        "Have your habits around podcast listening changed in recent years?"
+      ],
+      "p2": "Describe a podcast episode you wanted to discuss with someone.",
+      "cues": [
+        "How you found it",
+        "Who was speaking",
+        "Which idea stayed with you",
+        "What you wanted to discuss"
+      ],
+      "p3": [
+        "Why do voices sometimes feel more trustworthy than written articles?",
+        "How can a listener tell whether an interview is well researched?",
+        "What could communities learn from other places about podcast listening?",
+        "What differences in podcast listening might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-family-recipes",
+      "title": "Family recipes",
+      "topic": "Family recipes",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you have a handwritten recipe at home?",
+        "What dish would you ask a relative to teach you?",
+        "What do people in your family say about family recipes?",
+        "Have your habits around family recipes changed in recent years?"
+      ],
+      "p2": "Describe a time you adapted a family recipe.",
+      "cues": [
+        "What you wanted to make",
+        "Which ingredient or step you changed",
+        "How it turned out",
+        "What someone else said about it"
+      ],
+      "p3": [
+        "Why do some recipes get lost between generations?",
+        "How might migration change a family's approach to food?",
+        "What effects might changes in family recipes have on households with little free time?",
+        "What differences in family recipes might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-window-gardens",
+      "title": "Gardening in small spaces",
+      "topic": "Gardening in small spaces",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you grown a plant by a window or on a balcony?",
+        "Which plants suit your home best?",
+        "Who has influenced the way you think about gardening in small spaces?",
+        "Have your habits around gardening in small spaces changed in recent years?"
+      ],
+      "p2": "Describe a small space where you managed to grow something.",
+      "cues": [
+        "How you set it up",
+        "What you planted",
+        "A problem you dealt with",
+        "What you would do differently"
+      ],
+      "p3": [
+        "How could apartment buildings make gardening easier for residents?",
+        "Why do people value growing food even when buying it is cheaper?",
+        "How could public information about gardening in small spaces be made useful to more people?",
+        "What differences in gardening in small spaces might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-shoe-repairs",
+      "title": "Looking after shoes",
+      "topic": "Looking after shoes",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How do you choose shoes for a long day?",
+        "Have you ever had a pair of shoes repaired?",
+        "Do you and your friends often talk about looking after shoes?",
+        "What is one thing you have learned recently about looking after shoes?"
+      ],
+      "p2": "Describe a pair of shoes that was useful in an unexpected situation.",
+      "cues": [
+        "When you bought it",
+        "What the situation was",
+        "How the shoes helped",
+        "Why you remember that experience"
+      ],
+      "p3": [
+        "How can shoe design encourage people to walk more often?",
+        "What might revive small repair businesses in a city?",
+        "What should be considered when evaluating the benefits of changes in looking after shoes?",
+        "What differences in looking after shoes might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-ferry-trips",
+      "title": "Ferry trips",
+      "topic": "Ferry trips",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Are boat journeys common near where you live?",
+        "What do you usually do while waiting for a boat?",
+        "Who do you ask when you have a question about ferry trips?",
+        "What is one thing you have learned recently about ferry trips?"
+      ],
+      "p2": "Describe a trip on water that changed your view of a place.",
+      "cues": [
+        "Where the boat went",
+        "What you could see",
+        "What happened during the trip",
+        "How your impression changed"
+      ],
+      "p3": [
+        "When would a ferry be a better public service than a bridge?",
+        "What makes water transport reliable for daily commuters?",
+        "How might access to information change people's choices about ferry trips?",
+        "How might opinions about ferry trips change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-school-exhibitions",
+      "title": "School exhibitions",
+      "topic": "School exhibitions",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Did you make anything for a school display?",
+        "What type of display catches your attention?",
+        "How often do people around you bring up school exhibitions?",
+        "What is one thing you have learned recently about school exhibitions?"
+      ],
+      "p2": "Describe a display that helped you understand a school subject.",
+      "cues": [
+        "Who made it",
+        "What the display showed",
+        "How you used it",
+        "Why it suited the subject"
+      ],
+      "p3": [
+        "What can exhibitions teach that a written exam cannot measure?",
+        "How should schools include students who dislike presenting in public?",
+        "What challenges around school exhibitions are likely to be different for younger and older people?",
+        "How might opinions about school exhibitions change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-digital-archives",
+      "title": "Saving personal files",
+      "topic": "Saving personal files",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How do you organise photos and documents on your devices?",
+        "Have you ever struggled to find an old file?",
+        "What do people in your family say about saving personal files?",
+        "What is one thing you have learned recently about saving personal files?"
+      ],
+      "p2": "Describe something you recovered from a digital backup.",
+      "cues": [
+        "What was missing",
+        "When you noticed it",
+        "How you recovered it",
+        "What you do differently now"
+      ],
+      "p3": [
+        "Why can personal records become hard to access as technology changes?",
+        "What should a service do when users want to export their data?",
+        "What could communities learn from other places about saving personal files?",
+        "How might opinions about saving personal files change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-quiet-travel",
+      "title": "Quiet travel",
+      "topic": "Quiet travel",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you wear headphones while travelling?",
+        "What makes a journey feel restful to you?",
+        "Who has influenced the way you think about quiet travel?",
+        "What is one thing you have learned recently about quiet travel?"
+      ],
+      "p2": "Describe a journey during which quiet helped you notice something.",
+      "cues": [
+        "How you travelled",
+        "What you heard or saw",
+        "What usually gets in the way",
+        "Why you remember that detail"
+      ],
+      "p3": [
+        "Should transport operators offer quiet areas on busy services?",
+        "How do people balance personal comfort with shared space while travelling?",
+        "What effects might changes in quiet travel have on households with little free time?",
+        "How might opinions about quiet travel change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-street-signs",
+      "title": "Street signs",
+      "topic": "Street signs",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you prefer following signs or looking at a map?",
+        "Which sign near your home is particularly helpful?",
+        "Do you and your friends often talk about street signs?",
+        "What would you like to know more about when it comes to street signs?"
+      ],
+      "p2": "Describe a place you found because a sign was easy to follow.",
+      "cues": [
+        "Where you were going",
+        "What the sign showed",
+        "How it guided you",
+        "What would have been confusing otherwise"
+      ],
+      "p3": [
+        "How should public signs help people who cannot read the local language?",
+        "What problems occur when streets have too many signs?",
+        "How could public information about street signs be made useful to more people?",
+        "How might opinions about street signs change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-lunch-breaks",
+      "title": "Lunch breaks",
+      "topic": "Lunch breaks",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Where do you usually take your lunch break?",
+        "What stops you from taking a proper break?",
+        "Who do you ask when you have a question about lunch breaks?",
+        "What would you like to know more about when it comes to lunch breaks?"
+      ],
+      "p2": "Describe a lunch break that helped you deal with a busy day.",
+      "cues": [
+        "What you had been doing",
+        "Where you went",
+        "What you did during the break",
+        "How you felt afterwards"
+      ],
+      "p3": [
+        "Why can the length of a break matter less than how people use it?",
+        "How could workplaces make breaks easier for people on different shifts?",
+        "What should be considered when evaluating the benefits of changes in lunch breaks?",
+        "How might opinions about lunch breaks change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-bus-shelters",
+      "title": "Bus shelters",
+      "topic": "Bus shelters",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What makes waiting for a bus more comfortable?",
+        "Do you usually check the bus time before leaving home?",
+        "How often do people around you bring up bus shelters?",
+        "What would you like to know more about when it comes to bus shelters?"
+      ],
+      "p2": "Describe a bus stop that made a difficult journey easier.",
+      "cues": [
+        "Where it was",
+        "What facilities it had",
+        "Why the journey was difficult",
+        "What difference the stop made"
+      ],
+      "p3": [
+        "How should a city decide which bus stops to improve first?",
+        "What could help passengers who cannot use a journey-planning app?",
+        "How might access to information change people's choices about bus shelters?",
+        "Who should be involved in decisions about the future of bus shelters?"
+      ]
+    },
+    {
+      "id": "practice-local-museums",
+      "title": "Local museums",
+      "topic": "Local museums",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "When did you last visit a small museum?",
+        "Do you prefer looking around alone or with a guide?",
+        "What do people in your family say about local museums?",
+        "What would you like to know more about when it comes to local museums?"
+      ],
+      "p2": "Describe an object in a museum that told you something unexpected.",
+      "cues": [
+        "What the object looked like",
+        "What information was provided",
+        "Why the story surprised you",
+        "Who you would take to see it"
+      ],
+      "p3": [
+        "How can local museums represent groups whose stories were rarely recorded?",
+        "What should museums consider when deciding whether to charge for admission?",
+        "What challenges around local museums are likely to be different for younger and older people?",
+        "Who should be involved in decisions about the future of local museums?"
+      ]
+    },
+    {
+      "id": "practice-gift-wrapping",
+      "title": "Wrapping gifts",
+      "topic": "Wrapping gifts",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you usually wrap gifts yourself?",
+        "What materials do you have at home for wrapping a present?",
+        "Who has influenced the way you think about wrapping gifts?",
+        "What would you like to know more about when it comes to wrapping gifts?"
+      ],
+      "p2": "Describe a gift you wrapped in an unusual way.",
+      "cues": [
+        "Who it was for",
+        "What you used",
+        "Why you chose those materials",
+        "How the person reacted"
+      ],
+      "p3": [
+        "Why do people spend time on a presentation that is soon removed?",
+        "What could cut waste without making gifts feel less personal?",
+        "What could communities learn from other places about wrapping gifts?",
+        "Who should be involved in decisions about the future of wrapping gifts?"
+      ]
+    },
+    {
+      "id": "practice-bike-parking",
+      "title": "Parking bicycles",
+      "topic": "Parking bicycles",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Is it easy to find a secure place for a bicycle near your home?",
+        "Do you ever change your route because of bicycle parking?",
+        "Do you and your friends often talk about parking bicycles?",
+        "How has your experience with parking bicycles changed since you were younger?"
+      ],
+      "p2": "Describe a place where good bike parking made cycling more practical.",
+      "cues": [
+        "Where it was",
+        "How the parking worked",
+        "Who used it",
+        "Why it made a difference"
+      ],
+      "p3": [
+        "How could shared buildings support cyclists without losing other useful space?",
+        "What would make secure parking worth paying for?",
+        "What effects might changes in parking bicycles have on households with little free time?",
+        "Who should be involved in decisions about the future of parking bicycles?"
+      ]
+    },
+    {
+      "id": "practice-shared-kitchens",
+      "title": "Shared kitchens",
+      "topic": "Shared kitchens",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you cooked in a kitchen shared with other people?",
+        "Do you prefer preparing food at the same time as others?",
+        "Who do you ask when you have a question about shared kitchens?",
+        "How has your experience with shared kitchens changed since you were younger?"
+      ],
+      "p2": "Describe an occasion when several people used a small kitchen successfully.",
+      "cues": [
+        "What everyone was making",
+        "How you arranged the space",
+        "What you agreed on",
+        "Why the arrangement worked"
+      ],
+      "p3": [
+        "How should housemates decide which kitchen items to share?",
+        "What kinds of kitchen design reduce conflict in communal buildings?",
+        "How could public information about shared kitchens be made useful to more people?",
+        "Who should be involved in decisions about the future of shared kitchens?"
+      ]
+    },
+    {
+      "id": "practice-speaking-clubs",
+      "title": "Conversation clubs",
+      "topic": "Conversation clubs",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you joined a group to practise another language?",
+        "What helps you start a conversation with a new partner?",
+        "How often do people around you bring up conversation clubs?",
+        "How has your experience with conversation clubs changed since you were younger?"
+      ],
+      "p2": "Describe a conversation activity that made you less nervous about speaking.",
+      "cues": [
+        "Where it took place",
+        "What the task involved",
+        "Why you felt unsure at first",
+        "How your confidence changed"
+      ],
+      "p3": [
+        "How can a club include confident speakers and beginners in the same session?",
+        "What makes feedback feel helpful to an adult language learner?",
+        "What should be considered when evaluating the benefits of changes in conversation clubs?",
+        "Who should be involved in decisions about the future of conversation clubs?"
+      ]
+    },
+    {
+      "id": "practice-rainy-weekends",
+      "title": "Rainy weekends",
+      "topic": "Rainy weekends",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What do you do at home when it rains all day?",
+        "Do you ever go out without checking the weather?",
+        "What do people in your family say about rainy weekends?",
+        "How has your experience with rainy weekends changed since you were younger?"
+      ],
+      "p2": "Describe a rainy weekend when an indoor plan turned out well.",
+      "cues": [
+        "What you originally planned",
+        "What you changed",
+        "Who was involved",
+        "Why the day was enjoyable"
+      ],
+      "p3": [
+        "How should small towns plan activities for months with difficult weather?",
+        "In what ways can weather affect access to leisure facilities?",
+        "How might access to information change people's choices about rainy weekends?",
+        "In what ways might technology change how people approach rainy weekends?"
+      ]
+    },
+    {
+      "id": "practice-borrowed-tools",
+      "title": "Borrowing tools",
+      "topic": "Borrowing tools",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you keep tools for small jobs at home?",
+        "Who would you ask if you needed something you rarely use?",
+        "Who has influenced the way you think about borrowing tools?",
+        "How has your experience with borrowing tools changed since you were younger?"
+      ],
+      "p2": "Describe a time when borrowing a tool made a project possible.",
+      "cues": [
+        "What you wanted to do",
+        "Who lent it to you",
+        "How you used it",
+        "What you did after finishing"
+      ],
+      "p3": [
+        "Why might people prefer to buy equipment they seldom use?",
+        "What rules help a community lending scheme handle damaged items fairly?",
+        "What challenges around borrowing tools are likely to be different for younger and older people?",
+        "In what ways might technology change how people approach borrowing tools?"
+      ]
+    },
+    {
+      "id": "practice-night-sky",
+      "title": "Looking at the night sky",
+      "topic": "Looking at the night sky",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Can you see many stars from your home?",
+        "Do you ever make time to look at the sky at night?",
+        "Do you and your friends often talk about looking at the night sky?",
+        "What interests you most about looking at the night sky at the moment?"
+      ],
+      "p2": "Describe a night when you saw something interesting in the sky.",
+      "cues": [
+        "Where you were",
+        "What the conditions were like",
+        "What you saw",
+        "How you reacted"
+      ],
+      "p3": [
+        "Should towns change outdoor lighting to give people a clearer view of the sky?",
+        "How could schools make astronomy interesting without expensive equipment?",
+        "What could communities learn from other places about looking at the night sky?",
+        "In what ways might technology change how people approach looking at the night sky?"
+      ]
+    },
+    {
+      "id": "practice-repair-cafes",
+      "title": "Community repair workshops",
+      "topic": "Community repair workshops",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Would you take a broken item to a neighbourhood repair event?",
+        "What sort of repairs do you feel confident attempting?",
+        "Who do you ask when you have a question about community repair workshops?",
+        "What interests you most about community repair workshops at the moment?"
+      ],
+      "p2": "Describe a time when you watched someone repair a household item.",
+      "cues": [
+        "What had stopped working",
+        "What the person tried",
+        "How you could help",
+        "What you learned from watching"
+      ],
+      "p3": [
+        "What motivates people to share repair skills with strangers?",
+        "When is replacing an item more responsible than repairing it?",
+        "What effects might changes in community repair workshops have on households with little free time?",
+        "In what ways might technology change how people approach community repair workshops?"
+      ]
+    },
+    {
+      "id": "practice-personal-maps",
+      "title": "Drawing maps",
+      "topic": "Drawing maps",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you ever drawn a map for another person?",
+        "Would you rather follow a diagram or written directions?",
+        "How often do people around you bring up drawing maps?",
+        "What interests you most about drawing maps at the moment?"
+      ],
+      "p2": "Describe a simple map that helped you explain a route.",
+      "cues": [
+        "Who needed the directions",
+        "What you included",
+        "Which landmarks you left out",
+        "How you knew the map worked"
+      ],
+      "p3": [
+        "Which kinds of information are easy to miss on a digital map?",
+        "How could map makers make public routes easier to understand?",
+        "How could public information about drawing maps be made useful to more people?",
+        "In what ways might technology change how people approach drawing maps?"
+      ]
+    },
+    {
+      "id": "practice-indoor-sports",
+      "title": "Indoor sports",
+      "topic": "Indoor sports",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What indoor sports have you tried?",
+        "Do you prefer places where equipment is provided?",
+        "What do people in your family say about indoor sports?",
+        "What interests you most about indoor sports at the moment?"
+      ],
+      "p2": "Describe an indoor game that was easier to enjoy than you expected.",
+      "cues": [
+        "Where you played",
+        "Who was there",
+        "What you thought beforehand",
+        "Which part was most enjoyable"
+      ],
+      "p3": [
+        "Why are some indoor activities more popular in certain seasons?",
+        "How could sports centres encourage beginners to return?",
+        "What should be considered when evaluating the benefits of changes in indoor sports?",
+        "In what ways might technology change how people approach indoor sports?"
+      ]
+    },
+    {
+      "id": "practice-working-with-notes",
+      "title": "Taking notes",
+      "topic": "Taking notes",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you write quick notes on paper or on a device?",
+        "What kind of note is easiest for you to use later?",
+        "Who has influenced the way you think about taking notes?",
+        "What interests you most about taking notes at the moment?"
+      ],
+      "p2": "Describe a note that helped you remember something important.",
+      "cues": [
+        "Why you wrote it",
+        "What information it contained",
+        "When you needed it",
+        "How it helped"
+      ],
+      "p3": [
+        "Can shared notes change which ideas get remembered from a meeting?",
+        "When should schools teach pupils to take notes independently?",
+        "How might access to information change people's choices about taking notes?",
+        "How might unequal access to resources affect people's experiences of taking notes?"
+      ]
+    },
+    {
+      "id": "practice-street-music",
+      "title": "Street music",
+      "topic": "Street music",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you stop when you hear music in a public place?",
+        "Where have you heard a performance by chance?",
+        "Do you and your friends often talk about street music?",
+        "Have your habits around street music changed in recent years?"
+      ],
+      "p2": "Describe a live performance you discovered while going somewhere else.",
+      "cues": [
+        "Where you were",
+        "What it sounded like",
+        "What made you stop",
+        "How long you stayed"
+      ],
+      "p3": [
+        "What rules should apply to street performances in residential areas?",
+        "Why do public performances reach people who rarely visit concert halls?",
+        "What challenges around street music are likely to be different for younger and older people?",
+        "How might unequal access to resources affect people's experiences of street music?"
+      ]
+    },
+    {
+      "id": "practice-waiting-rooms",
+      "title": "Waiting rooms",
+      "topic": "Waiting rooms",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What do you normally do when an appointment is late?",
+        "Which feature makes a waiting room feel welcoming?",
+        "Who do you ask when you have a question about waiting rooms?",
+        "Have your habits around waiting rooms changed in recent years?"
+      ],
+      "p2": "Describe a place where a wait felt shorter than you expected.",
+      "cues": [
+        "Why you had to wait",
+        "What the room was like",
+        "What you did there",
+        "Why time seemed to pass quickly"
+      ],
+      "p3": [
+        "How could public offices make uncertain waiting times less stressful?",
+        "Should services offer separate quiet areas for patients or visitors?",
+        "What could communities learn from other places about waiting rooms?",
+        "How might unequal access to resources affect people's experiences of waiting rooms?"
+      ]
+    },
+    {
+      "id": "practice-changing-seasons",
+      "title": "Seasonal routines",
+      "topic": "Seasonal routines",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Which household task changes most with the season?",
+        "Is there a season when you spend less time outside?",
+        "How often do people around you bring up seasonal routines?",
+        "Have your habits around seasonal routines changed in recent years?"
+      ],
+      "p2": "Describe a time you changed your routine because a new season began.",
+      "cues": [
+        "What had changed outside",
+        "Which habit you adjusted",
+        "How you got used to it",
+        "Whether you kept the change"
+      ],
+      "p3": [
+        "What happens to local businesses when a season becomes less predictable?",
+        "How can employers respond to changes in temperature or daylight?",
+        "What effects might changes in seasonal routines have on households with little free time?",
+        "How might unequal access to resources affect people's experiences of seasonal routines?"
+      ]
+    },
+    {
+      "id": "practice-helpful-labels",
+      "title": "Labels and instructions",
+      "topic": "Labels and instructions",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Which information on packages do you check first?",
+        "Have you ever found an instruction difficult to follow?",
+        "What do people in your family say about labels and instructions?",
+        "Have your habits around labels and instructions changed in recent years?"
+      ],
+      "p2": "Describe a label you found helpful when using something for the first time.",
+      "cues": [
+        "What the item was",
+        "What the label explained",
+        "Why you needed it",
+        "How it made the task easier"
+      ],
+      "p3": [
+        "How should designers make a label usable for someone with limited vision?",
+        "Why can adding more information make instructions harder to use?",
+        "How could public information about labels and instructions be made useful to more people?",
+        "How might unequal access to resources affect people's experiences of labels and instructions?"
+      ]
+    },
+    {
+      "id": "practice-childhood-collections",
+      "title": "Collecting things",
+      "topic": "Collecting things",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Did you collect small things when you were younger?",
+        "What would make you decide to keep an object now?",
+        "Who has influenced the way you think about collecting things?",
+        "Have your habits around collecting things changed in recent years?"
+      ],
+      "p2": "Describe something you once collected and still remember.",
+      "cues": [
+        "What you collected",
+        "Where you found the items",
+        "How you stored them",
+        "What happened to the collection"
+      ],
+      "p3": [
+        "How can collections help children learn to organise information?",
+        "Why do people attach value to ordinary objects from their past?",
+        "What should be considered when evaluating the benefits of changes in collecting things?",
+        "How might unequal access to resources affect people's experiences of collecting things?"
+      ]
+    },
+    {
+      "id": "practice-community-cleanups",
+      "title": "Cleaning shared spaces",
+      "topic": "Cleaning shared spaces",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you helped tidy a shared area?",
+        "What makes it easier to leave a public place clean?",
+        "Do you and your friends often talk about cleaning shared spaces?",
+        "What is one thing you have learned recently about cleaning shared spaces?"
+      ],
+      "p2": "Describe a time people worked together to improve a messy place.",
+      "cues": [
+        "What the place looked like",
+        "How people divided the work",
+        "What you did",
+        "How the place was used afterwards"
+      ],
+      "p3": [
+        "How can organisers keep volunteers interested after an initial event?",
+        "Which cleaning tasks should remain the responsibility of local authorities?",
+        "How might access to information change people's choices about cleaning shared spaces?",
+        "What differences in cleaning shared spaces might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-free-classes",
+      "title": "Open classes",
+      "topic": "Open classes",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you taken a lesson that anyone could join?",
+        "What would make you attend a first class with unfamiliar people?",
+        "Who do you ask when you have a question about open classes?",
+        "What is one thing you have learned recently about open classes?"
+      ],
+      "p2": "Describe a free class that taught you something you could use immediately.",
+      "cues": [
+        "What you wanted to learn",
+        "How you found the class",
+        "What you practised",
+        "Where you used the skill later"
+      ],
+      "p3": [
+        "What should organisers do when too many people register for free classes?",
+        "How could free short courses reach adults with little spare time?",
+        "What challenges around open classes are likely to be different for younger and older people?",
+        "What differences in open classes might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-water-bottles",
+      "title": "Refilling water bottles",
+      "topic": "Refilling water bottles",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you carry water when you leave home?",
+        "Where do you usually refill a bottle?",
+        "How often do people around you bring up refilling water bottles?",
+        "What is one thing you have learned recently about refilling water bottles?"
+      ],
+      "p2": "Describe an occasion when being able to refill a bottle was useful.",
+      "cues": [
+        "Where you were",
+        "Why you needed water",
+        "How you found a refill point",
+        "What you noticed about the place"
+      ],
+      "p3": [
+        "Where should a city install public drinking-water facilities first?",
+        "What could help people trust the quality of water at a refill point?",
+        "What could communities learn from other places about refilling water bottles?",
+        "What differences in refilling water bottles might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-window-views",
+      "title": "Views from windows",
+      "topic": "Views from windows",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What can you see from the window you use most often?",
+        "Do you ever arrange a room around its view?",
+        "What do people in your family say about views from windows?",
+        "What is one thing you have learned recently about views from windows?"
+      ],
+      "p2": "Describe a view from a window that helped you feel settled in a place.",
+      "cues": [
+        "Where the window was",
+        "What you could see",
+        "How the view changed over time",
+        "Why it mattered to you"
+      ],
+      "p3": [
+        "What can building designs do to give more residents daylight?",
+        "How should planners balance privacy and views in dense neighbourhoods?",
+        "What effects might changes in views from windows have on households with little free time?",
+        "What differences in views from windows might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-meal-planning",
+      "title": "Planning meals",
+      "topic": "Planning meals",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How often do you decide what to cook before shopping?",
+        "What helps you remember ingredients you already have?",
+        "Who has influenced the way you think about planning meals?",
+        "What is one thing you have learned recently about planning meals?"
+      ],
+      "p2": "Describe a time when planning food in advance saved you effort.",
+      "cues": [
+        "Why you needed a plan",
+        "What you bought",
+        "How you used the ingredients",
+        "Which part saved time"
+      ],
+      "p3": [
+        "Why do carefully planned meals sometimes still lead to food waste?",
+        "How could food shops help households buy only the amount they need?",
+        "How could public information about planning meals be made useful to more people?",
+        "What differences in planning meals might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-keeping-diaries",
+      "title": "Keeping a diary",
+      "topic": "Keeping a diary",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you kept a notebook about your day?",
+        "What kind of event would you want to write down?",
+        "Do you and your friends often talk about keeping a diary?",
+        "What would you like to know more about when it comes to keeping a diary?"
+      ],
+      "p2": "Describe an entry you made that later helped you understand an experience.",
+      "cues": [
+        "When you wrote it",
+        "What you included",
+        "When you returned to it",
+        "What seemed different later"
+      ],
+      "p3": [
+        "Why do some people find private writing easier than talking?",
+        "What might researchers misunderstand when reading personal diaries from the past?",
+        "What should be considered when evaluating the benefits of changes in keeping a diary?",
+        "What differences in keeping a diary might you expect between rural and urban communities?"
+      ]
+    },
+    {
+      "id": "practice-neighbour-favours",
+      "title": "Small favours",
+      "topic": "Small favours",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What sort of help would you ask a neighbour for?",
+        "Is it easy for you to offer help to someone you barely know?",
+        "Who do you ask when you have a question about small favours?",
+        "What would you like to know more about when it comes to small favours?"
+      ],
+      "p2": "Describe a small favour that made a difference to you.",
+      "cues": [
+        "Who helped",
+        "Why you needed the favour",
+        "What they did",
+        "How you responded"
+      ],
+      "p3": [
+        "What helps new residents build trust with neighbours?",
+        "How can people offer help without making someone feel obliged?",
+        "How might access to information change people's choices about small favours?",
+        "How might opinions about small favours change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-transit-changes",
+      "title": "Changes to local transport",
+      "topic": "Changes to local transport",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have any services near you changed their route recently?",
+        "How do you find out about transport interruptions?",
+        "How often do people around you bring up changes to local transport?",
+        "What would you like to know more about when it comes to changes to local transport?"
+      ],
+      "p2": "Describe a trip on which you had to use a different route than usual.",
+      "cues": [
+        "Why the original route did not work",
+        "How you found another option",
+        "What changed about the journey",
+        "What you would check next time"
+      ],
+      "p3": [
+        "How should transport services warn passengers about last-minute changes?",
+        "What makes a replacement route useful for people with limited mobility?",
+        "What challenges around changes to local transport are likely to be different for younger and older people?",
+        "How might opinions about changes to local transport change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-making-posters",
+      "title": "Making posters",
+      "topic": "Making posters",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you ever designed a poster for an activity?",
+        "Which details help you decide whether to read a poster?",
+        "What do people in your family say about making posters?",
+        "What would you like to know more about when it comes to making posters?"
+      ],
+      "p2": "Describe a poster you made that helped people understand an event.",
+      "cues": [
+        "Who it was for",
+        "What information you chose",
+        "How you arranged it",
+        "What people noticed first"
+      ],
+      "p3": [
+        "How can an organisation tell whether a public poster changed behaviour?",
+        "When might a printed notice work better than a social media post?",
+        "What could communities learn from other places about making posters?",
+        "How might opinions about making posters change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-city-walks",
+      "title": "Walking in a city",
+      "topic": "Walking in a city",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How often do you walk somewhere without a strict route?",
+        "What makes a street good for a walk?",
+        "Who has influenced the way you think about walking in a city?",
+        "What would you like to know more about when it comes to walking in a city?"
+      ],
+      "p2": "Describe a city walk that helped you discover something new.",
+      "cues": [
+        "Where you started",
+        "Why you took that route",
+        "What you found",
+        "Whether you have returned"
+      ],
+      "p3": [
+        "What prevents people from walking short journeys in some cities?",
+        "How can street design make walking feel safe after dark?",
+        "What effects might changes in walking in a city have on households with little free time?",
+        "How might opinions about walking in a city change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-learning-in-libraries",
+      "title": "Studying in libraries",
+      "topic": "Studying in libraries",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Where do you sit when you need to concentrate?",
+        "What do you bring when you study away from home?",
+        "Do you and your friends often talk about studying in libraries?",
+        "How has your experience with studying in libraries changed since you were younger?"
+      ],
+      "p2": "Describe a productive study session in a library.",
+      "cues": [
+        "Which task you were doing",
+        "What the space was like",
+        "How you managed interruptions",
+        "What made the session effective"
+      ],
+      "p3": [
+        "How should libraries divide space between individual study and group work?",
+        "What makes a public study space welcoming to people of different ages?",
+        "How could public information about studying in libraries be made useful to more people?",
+        "How might opinions about studying in libraries change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-household-noise",
+      "title": "Noise at home",
+      "topic": "Noise at home",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Which sounds make it difficult for you to work at home?",
+        "How do you adapt when other people need a quiet room?",
+        "Who do you ask when you have a question about noise at home?",
+        "How has your experience with noise at home changed since you were younger?"
+      ],
+      "p2": "Describe a time when you found a way to deal with a noisy home environment.",
+      "cues": [
+        "What caused the noise",
+        "What you needed to do",
+        "Which solution you tried",
+        "How well it worked"
+      ],
+      "p3": [
+        "How should apartment buildings handle different expectations about noise?",
+        "What might home design do to improve privacy without isolating people?",
+        "What should be considered when evaluating the benefits of changes in noise at home?",
+        "How might opinions about noise at home change over the next ten years?"
+      ]
+    },
+    {
+      "id": "practice-handmade-cards",
+      "title": "Making cards",
+      "topic": "Making cards",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you made a card for someone yourself?",
+        "What do you like to write in a short message to a friend?",
+        "How often do people around you bring up making cards?",
+        "How has your experience with making cards changed since you were younger?"
+      ],
+      "p2": "Describe a handmade card that carried an important message.",
+      "cues": [
+        "Who it was for",
+        "What you made",
+        "What you chose to write",
+        "How the person responded"
+      ],
+      "p3": [
+        "Why can small handmade items be memorable even when they cost little?",
+        "How might digital tools change the meaning of personal messages?",
+        "How might access to information change people's choices about making cards?",
+        "Who should be involved in decisions about the future of making cards?"
+      ]
+    },
+    {
+      "id": "practice-weekday-exercise",
+      "title": "Exercise on weekdays",
+      "topic": "Exercise on weekdays",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "When is the easiest time for you to exercise on a working day?",
+        "Which daily journey gives you a chance to be active?",
+        "What do people in your family say about exercise on weekdays?",
+        "How has your experience with exercise on weekdays changed since you were younger?"
+      ],
+      "p2": "Describe a change that made it easier to exercise on weekdays.",
+      "cues": [
+        "What made it difficult before",
+        "What you changed",
+        "How you made time",
+        "Whether the change lasted"
+      ],
+      "p3": [
+        "Which employers are best placed to help workers exercise more?",
+        "How could neighbourhood design give busy adults more reasons to walk?",
+        "What challenges around exercise on weekdays are likely to be different for younger and older people?",
+        "Who should be involved in decisions about the future of exercise on weekdays?"
+      ]
+    },
+    {
+      "id": "practice-sharing-photos",
+      "title": "Sharing photographs",
+      "topic": "Sharing photographs",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How do you decide which photographs to send to friends?",
+        "Do you show people old photos often?",
+        "Who has influenced the way you think about sharing photographs?",
+        "How has your experience with sharing photographs changed since you were younger?"
+      ],
+      "p2": "Describe a photograph that started a conversation you remember.",
+      "cues": [
+        "Who took it",
+        "What it showed",
+        "Who saw it",
+        "What they talked about"
+      ],
+      "p3": [
+        "How does sharing photos change the way people experience public events?",
+        "What responsibility do people have before posting photos of someone else?",
+        "What could communities learn from other places about sharing photographs?",
+        "Who should be involved in decisions about the future of sharing photographs?"
+      ]
+    },
+    {
+      "id": "practice-weekend-workshops",
+      "title": "Short workshops",
+      "topic": "Short workshops",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you attended an activity that lasted just part of a day?",
+        "What makes you choose a workshop over a video lesson?",
+        "Do you and your friends often talk about short workshops?",
+        "What interests you most about short workshops at the moment?"
+      ],
+      "p2": "Describe a short workshop in which you produced something tangible.",
+      "cues": [
+        "What you wanted to make",
+        "Who helped you",
+        "Which stage took most of the time",
+        "What you did with the result"
+      ],
+      "p3": [
+        "Why can a short group activity motivate adults to keep learning?",
+        "How can organisers tell which activities suit a mixed-ability group?",
+        "What effects might changes in short workshops have on households with little free time?",
+        "Who should be involved in decisions about the future of short workshops?"
+      ]
+    },
+    {
+      "id": "practice-learning-names",
+      "title": "Remembering names",
+      "topic": "Remembering names",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How do you remember a new person's name?",
+        "When do you find it hardest to remember names?",
+        "Who do you ask when you have a question about remembering names?",
+        "What interests you most about remembering names at the moment?"
+      ],
+      "p2": "Describe a time when remembering someone's name made an interaction easier.",
+      "cues": [
+        "Where you met",
+        "How you remembered the name",
+        "What happened on a later occasion",
+        "Why remembering helped"
+      ],
+      "p3": [
+        "How can leaders make large groups feel personal without relying on memory?",
+        "Why do names matter differently in formal and informal situations?",
+        "How could public information about remembering names be made useful to more people?",
+        "Who should be involved in decisions about the future of remembering names?"
+      ]
+    },
+    {
+      "id": "practice-public-noticeboards",
+      "title": "Community noticeboards",
+      "topic": "Community noticeboards",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you read anything useful on a public noticeboard?",
+        "Where would you put a notice that local people should see?",
+        "How often do people around you bring up community noticeboards?",
+        "What interests you most about community noticeboards at the moment?"
+      ],
+      "p2": "Describe a notice you saw that led you to do something new.",
+      "cues": [
+        "Where it was",
+        "What it announced",
+        "Why you followed it up",
+        "What happened afterwards"
+      ],
+      "p3": [
+        "How can managers keep community noticeboards current and useful?",
+        "What could be lost if public information becomes available only online?",
+        "What should be considered when evaluating the benefits of changes in community noticeboards?",
+        "Who should be involved in decisions about the future of community noticeboards?"
+      ]
+    },
+    {
+      "id": "practice-sleep-routines",
+      "title": "Preparing for sleep",
+      "topic": "Preparing for sleep",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What do you normally do in the last hour before bed?",
+        "Do you sleep at a different time at weekends?",
+        "What do people in your family say about preparing for sleep?",
+        "What interests you most about preparing for sleep at the moment?"
+      ],
+      "p2": "Describe a change to your evening routine that helped you rest.",
+      "cues": [
+        "What had been difficult",
+        "Which habit you changed",
+        "How long you tried it",
+        "What difference you noticed"
+      ],
+      "p3": [
+        "Why do some people find it harder than others to follow regular sleep patterns?",
+        "What can workplaces do to help employees who work during the night?",
+        "How might access to information change people's choices about preparing for sleep?",
+        "In what ways might technology change how people approach preparing for sleep?"
+      ]
+    },
+    {
+      "id": "practice-public-fountains",
+      "title": "Public fountains",
+      "topic": "Public fountains",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you seen a fountain that people meet around?",
+        "Do you notice the sound of water in public places?",
+        "Who has influenced the way you think about public fountains?",
+        "What interests you most about public fountains at the moment?"
+      ],
+      "p2": "Describe a public fountain that made an area feel different.",
+      "cues": [
+        "Where it was",
+        "How people used the area",
+        "What the fountain added",
+        "Why you noticed it"
+      ],
+      "p3": [
+        "What reasons might a city have for maintaining fountains during a dry season?",
+        "What features make public squares enjoyable without using much water?",
+        "What challenges around public fountains are likely to be different for younger and older people?",
+        "In what ways might technology change how people approach public fountains?"
+      ]
+    },
+    {
+      "id": "practice-reused-containers",
+      "title": "Reusing containers",
+      "topic": "Reusing containers",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What containers do you keep after using what came in them?",
+        "When is it inconvenient to carry your own container?",
+        "Do you and your friends often talk about reusing containers?",
+        "Have your habits around reusing containers changed in recent years?"
+      ],
+      "p2": "Describe an occasion when you found a second use for a container.",
+      "cues": [
+        "What it first contained",
+        "What you needed",
+        "How you adapted it",
+        "How long you used it again"
+      ],
+      "p3": [
+        "How can shops make bring-your-own schemes practical for busy customers?",
+        "Why do people sometimes throw useful packaging away?",
+        "What could communities learn from other places about reusing containers?",
+        "In what ways might technology change how people approach reusing containers?"
+      ]
+    },
+    {
+      "id": "practice-quiet-hobbies",
+      "title": "Quiet hobbies",
+      "topic": "Quiet hobbies",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What activity helps you concentrate without much noise?",
+        "Would you teach someone else one of your hobbies?",
+        "Who do you ask when you have a question about quiet hobbies?",
+        "Have your habits around quiet hobbies changed in recent years?"
+      ],
+      "p2": "Describe a quiet activity that helped you relax during a busy period.",
+      "cues": [
+        "When you did it",
+        "What materials you needed",
+        "How you learned it",
+        "Why it helped on that occasion"
+      ],
+      "p3": [
+        "Why do some people feel leisure time needs to be productive?",
+        "How can public spaces make low-cost hobbies easier to pursue?",
+        "What effects might changes in quiet hobbies have on households with little free time?",
+        "In what ways might technology change how people approach quiet hobbies?"
+      ]
+    },
+    {
+      "id": "practice-street-trees",
+      "title": "Street trees",
+      "topic": "Street trees",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Which streets near you have trees along them?",
+        "Do you choose a different route on a hot day?",
+        "How often do people around you bring up street trees?",
+        "Have your habits around street trees changed in recent years?"
+      ],
+      "p2": "Describe a time when shade from trees made a walk more pleasant.",
+      "cues": [
+        "Where you were walking",
+        "What the weather was like",
+        "What the shade changed",
+        "What you noticed nearby"
+      ],
+      "p3": [
+        "How should cities decide which streets get new trees first?",
+        "Which trade-offs arise when planting trees beside busy roads?",
+        "How could public information about street trees be made useful to more people?",
+        "In what ways might technology change how people approach street trees?"
+      ]
+    },
+    {
+      "id": "practice-fixing-mistakes",
+      "title": "Learning from mistakes",
+      "topic": "Learning from mistakes",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you usually tell someone quickly if you make a mistake?",
+        "Where do you keep track of work you need to fix?",
+        "What do people in your family say about learning from mistakes?",
+        "Have your habits around learning from mistakes changed in recent years?"
+      ],
+      "p2": "Describe a small mistake that led you to improve a routine.",
+      "cues": [
+        "What you were doing",
+        "How you noticed the mistake",
+        "What you changed",
+        "Why it still helps"
+      ],
+      "p3": [
+        "What makes people willing to discuss errors in a team?",
+        "Can schools assess how students improve from mistakes?",
+        "What should be considered when evaluating the benefits of changes in learning from mistakes?",
+        "In what ways might technology change how people approach learning from mistakes?"
+      ]
+    },
+    {
+      "id": "practice-school-clubs",
+      "title": "School clubs",
+      "topic": "School clubs",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Did your school offer any activity outside lessons?",
+        "What would make you join an unfamiliar club?",
+        "Who has influenced the way you think about school clubs?",
+        "Have your habits around school clubs changed in recent years?"
+      ],
+      "p2": "Describe a club activity that helped you meet someone new.",
+      "cues": [
+        "What the activity was",
+        "How you joined in",
+        "What you did together",
+        "How you got to know the person"
+      ],
+      "p3": [
+        "How can a school make clubs accessible to pupils who travel a long way?",
+        "What types of club give students more responsibility over time?",
+        "How might access to information change people's choices about school clubs?",
+        "How might unequal access to resources affect people's experiences of school clubs?"
+      ]
+    },
+    {
+      "id": "practice-paying-in-shops",
+      "title": "Paying in shops",
+      "topic": "Paying in shops",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you normally carry cash when you go shopping?",
+        "When do you find paying by phone convenient?",
+        "Do you and your friends often talk about paying in shops?",
+        "What is one thing you have learned recently about paying in shops?"
+      ],
+      "p2": "Describe a purchase you made when your usual payment method was not available.",
+      "cues": [
+        "What you wanted to buy",
+        "What stopped you paying normally",
+        "What alternative you used",
+        "How you would prepare next time"
+      ],
+      "p3": [
+        "What could shopkeepers do for customers who do not use smartphones?",
+        "When might a mostly cashless service be difficult to use?",
+        "What challenges around paying in shops are likely to be different for younger and older people?",
+        "How might unequal access to resources affect people's experiences of paying in shops?"
+      ]
+    },
+    {
+      "id": "practice-visiting-workplaces",
+      "title": "Visiting workplaces",
+      "topic": "Visiting workplaces",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you visited another person's place of work?",
+        "Which job would you like to see in action?",
+        "Who do you ask when you have a question about visiting workplaces?",
+        "What is one thing you have learned recently about visiting workplaces?"
+      ],
+      "p2": "Describe a visit that changed your understanding of someone's work.",
+      "cues": [
+        "Who invited you",
+        "What you saw",
+        "What you expected beforehand",
+        "What you learned"
+      ],
+      "p3": [
+        "How can workplace visits help teenagers make informed decisions?",
+        "What should employers explain before inviting visitors into a busy workplace?",
+        "What could communities learn from other places about visiting workplaces?",
+        "How might unequal access to resources affect people's experiences of visiting workplaces?"
+      ]
+    },
+    {
+      "id": "practice-clean-water",
+      "title": "Everyday water use",
+      "topic": "Everyday water use",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you have any habits that help you use less water?",
+        "When do you notice how much water a task uses?",
+        "How often do people around you bring up everyday water use?",
+        "What is one thing you have learned recently about everyday water use?"
+      ],
+      "p2": "Describe a situation when you changed how you used water at home.",
+      "cues": [
+        "What you were doing",
+        "Why you changed it",
+        "Which step mattered most",
+        "Whether the change was easy to maintain"
+      ],
+      "p3": [
+        "What information helps households make sensible choices during a drought?",
+        "Which uses of water should towns prioritise in a shortage?",
+        "What effects might changes in everyday water use have on households with little free time?",
+        "How might unequal access to resources affect people's experiences of everyday water use?"
+      ]
+    },
+    {
+      "id": "practice-simple-designs",
+      "title": "Simple designs",
+      "topic": "Simple designs",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What everyday object is especially easy to use?",
+        "Do you read instructions before trying a new product?",
+        "What do people in your family say about simple designs?",
+        "What is one thing you have learned recently about simple designs?"
+      ],
+      "p2": "Describe a product that impressed you because its design was simple.",
+      "cues": [
+        "What it was made for",
+        "How you first used it",
+        "What you did not need to learn",
+        "Why the design suited you"
+      ],
+      "p3": [
+        "When does simplifying a product remove features people actually need?",
+        "How could designers involve people who rarely use new technology?",
+        "How could public information about simple designs be made useful to more people?"
+      ]
+    },
+    {
+      "id": "practice-busy-stations",
+      "title": "Busy stations",
+      "topic": "Busy stations",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Which part of a large station do you usually look for first?",
+        "Do you prefer arriving early or just before departure?",
+        "Who has influenced the way you think about busy stations?",
+        "What is one thing you have learned recently about busy stations?"
+      ],
+      "p2": "Describe a time you found your way through a crowded station.",
+      "cues": [
+        "Where you needed to go",
+        "What made the station difficult",
+        "What helped you move through it",
+        "What you learned for later trips"
+      ],
+      "p3": [
+        "How can busy stations keep passengers informed during disruption?",
+        "What features could help people with limited mobility handle crowded interchanges?",
+        "What should be considered when evaluating the benefits of changes in busy stations?"
+      ]
+    },
+    {
+      "id": "practice-appointment-messages",
+      "title": "Appointment reminders",
+      "topic": "Appointment reminders",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How do you remember upcoming appointments?",
+        "Do written reminders help you prepare for a visit?",
+        "Do you and your friends often talk about appointment reminders?",
+        "What would you like to know more about when it comes to appointment reminders?"
+      ],
+      "p2": "Describe a reminder that helped you avoid missing an appointment.",
+      "cues": [
+        "Who sent it",
+        "What it told you",
+        "Why you could have forgotten",
+        "What you did after receiving it"
+      ],
+      "p3": [
+        "How can organisations send useful reminders without overwhelming people?",
+        "When might an automated appointment reminder be inappropriate?",
+        "How might access to information change people's choices about appointment reminders?"
+      ]
+    },
+    {
+      "id": "practice-timetables",
+      "title": "Reading timetables",
+      "topic": "Reading timetables",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What sort of timetable do you check regularly?",
+        "Have you ever misread the time of a planned activity?",
+        "Who do you ask when you have a question about reading timetables?",
+        "What would you like to know more about when it comes to reading timetables?"
+      ],
+      "p2": "Describe a schedule that helped people coordinate a busy day.",
+      "cues": [
+        "What everyone's plans were",
+        "Where the schedule was available",
+        "Which detail was important",
+        "Why it helped the day go smoothly"
+      ],
+      "p3": [
+        "How should services display schedules for people who cannot rely on an app?",
+        "What happens when organisations publish a plan that changes often?",
+        "What challenges around reading timetables are likely to be different for younger and older people?"
+      ]
+    },
+    {
+      "id": "practice-checking-forecasts",
+      "title": "Weather forecasts",
+      "topic": "Weather forecasts",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "When do you normally check the weather forecast?",
+        "What makes you trust one forecast more than another?",
+        "How often do people around you bring up weather forecasts?",
+        "What would you like to know more about when it comes to weather forecasts?"
+      ],
+      "p2": "Describe a day when a forecast helped you change a plan in time.",
+      "cues": [
+        "What you had planned",
+        "Which detail you noticed",
+        "What you changed",
+        "What happened next"
+      ],
+      "p3": [
+        "How can local forecasts reach people who work outdoors?",
+        "Why are short forecasts sometimes easier to act on than detailed ones?",
+        "What could communities learn from other places about weather forecasts?"
+      ]
+    },
+    {
+      "id": "practice-household-budgets",
+      "title": "Planning household spending",
+      "topic": "Planning household spending",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you make a list before buying something expensive?",
+        "What small purchases do you keep track of most carefully?",
+        "What do people in your family say about planning household spending?",
+        "What would you like to know more about when it comes to planning household spending?"
+      ],
+      "p2": "Describe an occasion when setting a spending limit helped you decide.",
+      "cues": [
+        "What you were buying",
+        "How you set the limit",
+        "What you considered",
+        "Why the final choice worked for you"
+      ],
+      "p3": [
+        "How could schools teach basic budgeting without assuming every family has the same income?",
+        "What makes some payment methods harder to track than others?",
+        "What effects might changes in planning household spending have on households with little free time?"
+      ]
+    },
+    {
+      "id": "practice-help-desks",
+      "title": "Asking for help at a counter",
+      "topic": "Asking for help at a counter",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "When do you look for a person to help instead of reading a sign?",
+        "What makes it easy to approach a service counter?",
+        "Who has influenced the way you think about asking for help at a counter?",
+        "What would you like to know more about when it comes to asking for help at a counter?"
+      ],
+      "p2": "Describe a helpful conversation you had at a service counter.",
+      "cues": [
+        "What you needed help with",
+        "What the person asked",
+        "How they explained the answer",
+        "What you did afterwards"
+      ],
+      "p3": [
+        "Should a public service always offer a way to speak to a person?",
+        "How can a help desk work well for visitors who speak different languages?",
+        "How could public information about asking for help at a counter be made useful to more people?"
+      ]
+    },
+    {
+      "id": "practice-learning-at-home",
+      "title": "Learning something at home",
+      "topic": "Learning something at home",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What do you like to learn without going to a class?",
+        "When is your home a good place to practise a skill?",
+        "Do you and your friends often talk about learning something at home?",
+        "How has your experience with learning something at home changed since you were younger?"
+      ],
+      "p2": "Describe a home-learning activity that worked better than you expected.",
+      "cues": [
+        "What you decided to learn",
+        "What you used to get started",
+        "How you knew you were improving",
+        "What made you continue"
+      ],
+      "p3": [
+        "Which skills are difficult to learn without an instructor present?",
+        "How could communities help adults who lack a quiet space to study?",
+        "What should be considered when evaluating the benefits of changes in learning something at home?"
+      ]
+    },
+    {
+      "id": "practice-packing-light",
+      "title": "Packing for a short trip",
+      "topic": "Packing for a short trip",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What is the first thing you pack for a short journey?",
+        "Have you ever left a useful item behind to save space?",
+        "Who do you ask when you have a question about packing for a short trip?",
+        "How has your experience with packing for a short trip changed since you were younger?"
+      ],
+      "p2": "Describe a short trip on which you packed only what you needed.",
+      "cues": [
+        "Where you were going",
+        "How you decided what to take",
+        "Which item mattered most",
+        "How you felt about your choices"
+      ],
+      "p3": [
+        "How do travel rules influence what people consider necessary?",
+        "When can sharing equipment reduce what travellers need to bring?",
+        "How might access to information change people's choices about packing for a short trip?"
+      ]
+    },
+    {
+      "id": "practice-library-loans",
+      "title": "Borrowing from a library",
+      "topic": "Borrowing from a library",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "How long do you usually need to read a book you borrow?",
+        "Do you check what is available before visiting a library?",
+        "How often do people around you bring up borrowing from a library?",
+        "How has your experience with borrowing from a library changed since you were younger?"
+      ],
+      "p2": "Describe something you borrowed from a library that was especially useful.",
+      "cues": [
+        "What you borrowed",
+        "How you found it",
+        "What you used it for",
+        "Whether you would borrow it again"
+      ],
+      "p3": [
+        "What besides books should public libraries make available to borrow?",
+        "How could libraries serve people who cannot visit during usual opening hours?",
+        "What challenges around borrowing from a library are likely to be different for younger and older people?"
+      ]
+    },
+    {
+      "id": "practice-public-benches",
+      "title": "Places to sit outside",
+      "topic": "Places to sit outside",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Where do you usually sit when you wait for someone outdoors?",
+        "What makes an outdoor seat comfortable?",
+        "What do people in your family say about places to sit outside?",
+        "How has your experience with places to sit outside changed since you were younger?"
+      ],
+      "p2": "Describe an outdoor place where sitting down helped you notice your surroundings.",
+      "cues": [
+        "Where it was",
+        "Why you stopped there",
+        "What you noticed",
+        "How long you stayed"
+      ],
+      "p3": [
+        "How should councils decide where more public seating is needed?",
+        "What kinds of seating make a public place useful to people with different needs?",
+        "What could communities learn from other places about places to sit outside?"
+      ]
+    },
+    {
+      "id": "practice-learning-through-games",
+      "title": "Learning through games",
+      "topic": "Learning through games",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What game has taught you something practical?",
+        "Do you prefer games with instructions or ones you can learn by trying?",
+        "Who has influenced the way you think about learning through games?",
+        "How has your experience with learning through games changed since you were younger?"
+      ],
+      "p2": "Describe a game that helped you understand an idea.",
+      "cues": [
+        "Who showed you the game",
+        "What you had to do",
+        "Which part taught you something",
+        "How you used the idea later"
+      ],
+      "p3": [
+        "When can game rules distract people from a learning goal?",
+        "How could teachers adapt a familiar game for learners with different abilities?",
+        "What effects might changes in learning through games have on households with little free time?"
+      ]
+    },
+    {
+      "id": "practice-local-bookshops",
+      "title": "Local bookshops",
+      "topic": "Local bookshops",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What makes you stop and look in a bookshop?",
+        "Have you bought a book after talking with someone in a shop?",
+        "Do you and your friends often talk about local bookshops?",
+        "What interests you most about local bookshops at the moment?"
+      ],
+      "p2": "Describe a visit to a bookshop where you found a book unexpectedly.",
+      "cues": [
+        "Where the shop was",
+        "Why you went in",
+        "How you found the book",
+        "What made you choose it"
+      ],
+      "p3": [
+        "How can independent bookshops compete with online stores?",
+        "What can a bookshop offer people who are still developing a reading habit?",
+        "How could public information about local bookshops be made useful to more people?"
+      ]
+    },
+    {
+      "id": "practice-finding-lost-items",
+      "title": "Finding lost items",
+      "topic": "Finding lost items",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Where do you put things that you take with you every day?",
+        "Which item is easiest for you to forget when you leave home?",
+        "Who do you ask when you have a question about finding lost items?",
+        "What interests you most about finding lost items at the moment?"
+      ],
+      "p2": "Describe a time you recovered something important that you had misplaced.",
+      "cues": [
+        "When you noticed it was missing",
+        "Where you looked first",
+        "How you recovered it",
+        "What habit you changed afterwards"
+      ],
+      "p3": [
+        "How can a venue handle lost items securely without making recovery difficult?",
+        "What helps people return lost property to its owner?",
+        "What should be considered when evaluating the benefits of changes in finding lost items?"
+      ]
+    },
+    {
+      "id": "practice-museum-audio",
+      "title": "Audio guides",
+      "topic": "Audio guides",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Would you use an audio guide in a place you were visiting?",
+        "When do you prefer listening to information over reading it?",
+        "How often do people around you bring up audio guides?",
+        "What interests you most about audio guides at the moment?"
+      ],
+      "p2": "Describe a guide you listened to that made an unfamiliar place easier to understand.",
+      "cues": [
+        "Where you used it",
+        "What it explained",
+        "How you used it while moving around",
+        "What you remember from it"
+      ],
+      "p3": [
+        "How can a recorded guide support visitors with different interests?",
+        "When might a live guide be more useful than a recorded one?",
+        "How might access to information change people's choices about audio guides?"
+      ]
+    },
+    {
+      "id": "practice-unfamiliar-food",
+      "title": "Trying unfamiliar food",
+      "topic": "Trying unfamiliar food",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Who do you ask for recommendations about food?",
+        "How do you decide whether to try a dish that you do not recognise?",
+        "What do people in your family say about trying unfamiliar food?",
+        "What interests you most about trying unfamiliar food at the moment?"
+      ],
+      "p2": "Describe an unfamiliar dish you tried because someone recommended it.",
+      "cues": [
+        "Where you tried it",
+        "Who recommended it",
+        "What you noticed about the taste",
+        "Whether you would order it again"
+      ],
+      "p3": [
+        "How can food businesses introduce an unfamiliar dish respectfully?",
+        "Why might people be more open to new foods when eating with others?",
+        "What challenges around trying unfamiliar food are likely to be different for younger and older people?"
+      ]
+    },
+    {
+      "id": "practice-house-rearranging",
+      "title": "Rearranging a room",
+      "topic": "Rearranging a room",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "What makes you move furniture around at home?",
+        "Which corner of your home serves more than one purpose?",
+        "Who has influenced the way you think about rearranging a room?",
+        "What interests you most about rearranging a room at the moment?"
+      ],
+      "p2": "Describe a change you made to a room so it could be used in a new way.",
+      "cues": [
+        "What you wanted to do there",
+        "What you moved",
+        "What was difficult",
+        "How you used the room afterwards"
+      ],
+      "p3": [
+        "How can small homes adapt to changing household needs?",
+        "Why might flexible furniture matter more in rented homes?",
+        "What could communities learn from other places about rearranging a room?"
+      ]
+    },
+    {
+      "id": "practice-route-planning",
+      "title": "Planning routes",
+      "topic": "Planning routes",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Do you usually choose a route before you leave?",
+        "Would you take a longer route to avoid making several changes?",
+        "Do you and your friends often talk about planning routes?",
+        "Have your habits around planning routes changed in recent years?"
+      ],
+      "p2": "Describe a journey for which planning the route saved you trouble.",
+      "cues": [
+        "Where you were going",
+        "Which routes you considered",
+        "Why you selected one",
+        "What problem it helped you avoid"
+      ],
+      "p3": [
+        "How could journey planners show options that are easier for different passengers?",
+        "Why do travellers sometimes prefer a familiar route that takes longer?",
+        "What effects might changes in planning routes have on households with little free time?"
+      ]
+    },
+    {
+      "id": "practice-volunteer-shifts",
+      "title": "Volunteer shifts",
+      "topic": "Volunteer shifts",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Have you helped with a task that needed people at different times?",
+        "What would make it easy for you to commit to a regular volunteer shift?",
+        "Who do you ask when you have a question about volunteer shifts?",
+        "Have your habits around volunteer shifts changed in recent years?"
+      ],
+      "p2": "Describe a volunteer activity where you worked during a scheduled shift.",
+      "cues": [
+        "What the group did",
+        "How shifts were arranged",
+        "Which task you handled",
+        "What helped the handover go well"
+      ],
+      "p3": [
+        "How can a group share less popular shifts fairly among volunteers?",
+        "When should an organisation choose paid staff over volunteers?",
+        "How could public information about volunteer shifts be made useful to more people?"
+      ]
+    },
+    {
+      "id": "practice-shared-workspaces",
+      "title": "Shared workspaces",
+      "topic": "Shared workspaces",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Where do you go when you want to work alongside other people?",
+        "What makes a work area feel suitable for a long visit?",
+        "How often do people around you bring up shared workspaces?",
+        "Have your habits around shared workspaces changed in recent years?"
+      ],
+      "p2": "Describe a shared workspace where you completed something important.",
+      "cues": [
+        "What you were working on",
+        "Who else used the space",
+        "What facilities helped you",
+        "Why it suited the task"
+      ],
+      "p3": [
+        "How can shared workspaces serve both people who need quiet and people who need to collaborate?",
+        "What might make shared spaces difficult for people on low incomes?",
+        "What should be considered when evaluating the benefits of changes in shared workspaces?"
+      ]
+    },
+    {
+      "id": "practice-learning-from-maps",
+      "title": "Maps in learning",
+      "topic": "Maps in learning",
+      "source": "self_written",
+      "source_label": "AIELTS Mock Bank",
+      "author": "AIELTS",
+      "license": "project-authored",
+      "p1": [
+        "Did you use maps often at school?",
+        "Which kinds of information do you find easier to understand on a map?",
+        "What do people in your family say about maps in learning?",
+        "Have your habits around maps in learning changed in recent years?"
+      ],
+      "p2": "Describe a map that helped you understand the history or geography of an area.",
+      "cues": [
+        "Where you saw it",
+        "What information it displayed",
+        "Which detail interested you",
+        "How it changed your understanding"
+      ],
+      "p3": [
+        "What should teachers do when maps show different versions of the same place?",
+        "Which world issues are easier to discuss with a map than with words alone?",
+        "How might access to information change people's choices about maps in learning?"
+      ]
+    }
+  ]
+}

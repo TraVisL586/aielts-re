@@ -1,0 +1,38 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  width: 100%;
+  max-width: var(--content-max);
+  min-height: 52px;
+  margin: 0 auto;
+  padding: var(--sp-1) var(--sp-4) var(--sp-1) var(--sp-2);
+  z-index: var(--z-nav);
+  /* Cùng tên với TopGlassNav: khi vào/ra phòng, thanh nav co lại thành FocusBar thay vì mờ theo trang. */
+  view-transition-name: ds-chrome;
+}
+
+.logo {
+  display: inline-flex;
+  padding-left: var(--sp-3);
+}
+
+.title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.kbd {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 600px) {
+  .kbd {
+    display: none;
+  }
+}

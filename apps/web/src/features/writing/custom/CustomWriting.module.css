@@ -1,0 +1,170 @@
+/* Soạn đề tự chọn (phòng tập trung): form và bảng dữ kiện trên surface đặc, dock hành động ở cuối. */
+.setup {
+  display: grid;
+  gap: var(--sp-4);
+  min-width: 0;
+  max-width: 960px;
+  margin: 0 auto;
+  padding-bottom: var(--sp-5);
+}
+
+.form,
+.review {
+  display: grid;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-tight);
+}
+
+.sectionTitle {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-tight);
+}
+
+.subTitle {
+  font-size: var(--fs-body);
+  font-weight: 600;
+}
+
+.muted {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.error {
+  padding: var(--sp-3);
+  border: 1px solid var(--color-danger-border);
+  border-radius: var(--r-md);
+  background: var(--color-danger-bg);
+  color: var(--color-danger-fg);
+  overflow-wrap: anywhere;
+}
+
+.imageStep {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.actionRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+/* ---------- Kiểm tra dữ kiện ---------- */
+.reviewHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.issues {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border: 1px solid var(--color-warning-border);
+  border-radius: var(--r-md);
+  background: var(--color-warning-bg);
+  color: var(--color-warning-fg);
+}
+
+.issues ul,
+.uncertainties ul {
+  display: grid;
+  gap: var(--sp-2);
+  padding-left: var(--sp-4);
+}
+
+.panel,
+.subPanel {
+  display: grid;
+  gap: var(--sp-3);
+  min-width: 0;
+  margin: 0;
+  padding: var(--sp-3);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--r-md);
+}
+
+.legend {
+  padding: 0 var(--sp-1);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.fields,
+.series {
+  display: grid;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.fieldRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: var(--sp-3);
+}
+
+/* Bảng dài thì cuộn trong khung của nó, trang không cuộn ngang ở 320px. */
+.tableWrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+}
+
+.table th {
+  padding: var(--sp-1) var(--sp-2);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-align: left;
+  color: var(--color-text-muted);
+}
+
+.table td {
+  padding: var(--sp-1) var(--sp-2);
+  border-top: 1px solid var(--color-border-soft);
+}
+
+.uncertainties {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.uncertainty {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+/* ---------- Dock ---------- */
+.dock {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+@media (max-width: 600px) {
+  .actionRow {
+    width: 100%;
+  }
+
+  .actionRow > button {
+    flex: 1 1 auto;
+  }
+}

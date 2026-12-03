@@ -1,0 +1,32 @@
+/*
+ * NỀN SPATIAL — do shell gắn, feature không tự đặt nền trang.
+ *   immersive : Hub 3D (100dvh, không cuộn)            — chỉ route "/"
+ *   workspace : các phòng module (cuộn được)            — /study, /writing, /speaking, /vocabulary, /reports, /teacher/*
+ *   focus     : đang làm bài/thi/ôn, trang /login        — ẩn nav, nền yên tĩnh
+ */
+
+.ds-spatial {
+  min-height: 100dvh;
+  background-color: var(--bg-cloud-base);
+  background-repeat: no-repeat;
+}
+
+.ds-spatial[data-variant="immersive"] {
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+  background-image: var(--bg-spatial-immersive);
+}
+
+.ds-spatial[data-variant="workspace"] {
+  background-image: var(--bg-spatial-workspace);
+}
+
+.ds-spatial[data-variant="focus"] {
+  background-image: var(--bg-spatial-focus);
+}
+
+.ds-spatial-pad {
+  padding: max(var(--shell-pad-top), env(safe-area-inset-top)) max(var(--shell-pad-x), env(safe-area-inset-right))
+    max(var(--shell-pad-bottom), env(safe-area-inset-bottom)) max(var(--shell-pad-x), env(safe-area-inset-left));
+}

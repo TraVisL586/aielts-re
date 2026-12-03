@@ -1,0 +1,141 @@
+.dictionary {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  font-size: var(--fs-h3);
+  color: var(--color-text);
+}
+
+.ipa {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+.waitingStatus {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+}
+
+.status {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+}
+
+.notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  color: var(--color-success-fg);
+  font-size: var(--fs-sm);
+}
+
+.error {
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r-sm);
+  background: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  color: var(--color-danger-fg);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.entries {
+  display: grid;
+  gap: var(--sp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface-soft);
+}
+
+.entryText {
+  display: grid;
+  gap: var(--sp-1);
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.entryDef {
+  margin: 0;
+  font-size: var(--fs-body);
+  color: var(--color-text);
+}
+
+.entryExample {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.choice {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.context {
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface-soft);
+  border-inline-start: 3px solid var(--color-accent);
+}
+
+.context small {
+  display: block;
+  margin-bottom: var(--sp-1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.context p {
+  margin: 0;
+  font-size: var(--fs-body);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+.unreviewed {
+  color: var(--color-text-muted);
+  font-size: var(--fs-xs);
+}

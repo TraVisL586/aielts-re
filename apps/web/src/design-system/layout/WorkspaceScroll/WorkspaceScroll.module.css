@@ -1,0 +1,11 @@
+.scroll {
+  overflow-y: auto;
+  min-width: 0;
+  outline: none;
+}
+
+.scroll:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+  border-radius: var(--r-md);
+}

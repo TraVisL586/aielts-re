@@ -1,0 +1,30 @@
+/* Mặc định chữ toàn app. Feature chỉ chỉnh bằng token --fs-*, --lh-*, không đặt font riêng. */
+:where(h1, h2, h3) {
+  font-family: var(--font-display);
+  color: var(--color-text);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-display);
+  font-weight: 800;
+}
+
+:where(h1) {
+  font-size: var(--fs-h1);
+}
+
+:where(h2) {
+  font-size: var(--fs-h2);
+}
+
+:where(h3) {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+}
+
+:where(small) {
+  font-size: var(--fs-sm);
+  line-height: var(--lh-snug);
+}
+
+:where(code, kbd, samp) {
+  font-family: var(--font-mono);
+}

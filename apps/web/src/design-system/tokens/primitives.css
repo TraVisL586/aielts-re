@@ -1,0 +1,83 @@
+/*
+ * LỚP 1 — PALETTE GỐC (primitive tokens)
+ * Nguồn: prototype ACE Hub đã chốt (aielts-dashboard-3d-prototype/src/styles/tokens.css),
+ * giữ nguyên tên để port Hub không phải đổi tên biến.
+ *
+ * Quy tắc:
+ * - Feature KHÔNG dùng trực tiếp các biến màu `--ai-*` cho chữ/nền/viền/trạng thái;
+ *   dùng token ngữ nghĩa `--color-*` trong semantic.css.
+ * - Mỗi mã hex ở đây phải có cặp tương ứng trong palette.ts (test kiến trúc kiểm tra tự động).
+ */
+:root {
+  /* Navy · Cobalt · Blue */
+  --ai-navy-950: #001c2e;
+  --ai-navy-900: #0f2d5b;
+  --ai-navy-800: #123148;
+  --ai-navy-700: #1c417e;
+  --ai-cobalt-700: #1561a1;
+  --ai-cobalt-600: #1d4ed8;
+  --ai-blue-500: #3b82f6;
+  --ai-blue-400: #60a5fa;
+  --ai-blue-300: #93c5fd;
+  --ai-periwinkle: #a9bbfc;
+
+  /* Cyan — tín hiệu AI & ACE */
+  --ai-cyan-700: #0e7490; /* dùng cho CHỮ màu cyan trên nền sáng (đạt AA) */
+  --ai-cyan-400: #22d3ee;
+  --ai-cyan-300: #67e8f9;
+  --ai-cyan-glow: rgba(34, 211, 238, 0.34);
+
+  /* Coral · Amber — điểm nhấn ấm, CTA chuyển đổi */
+  --ai-coral-400: #ff7a6b;
+  --ai-amber-400: #fbbf24;
+  --ai-coral-glow: rgba(255, 122, 107, 0.24);
+  --ai-amber-glow: rgba(251, 191, 36, 0.2);
+
+  /* Cloud · Surface */
+  --ai-cloud-50: #f6faff;
+  --ai-cloud-100: #edf5fd;
+  --ai-helmet: #f3f6ff;
+  --ai-white: #ffffff;
+  --ai-line: #dbe5ee;
+  --ai-line-soft: #cce0f7;
+
+  /* Điểm dừng gradient của nền Spatial */
+  --bg-cobalt-top: #1644c9;
+  --bg-cobalt-mid: #3467f4;
+  --bg-periwinkle: #7ba3ff;
+  --bg-cloud-low: #dbeafe;
+  --bg-cloud-base: #f8fbff;
+
+  /* Chữ */
+  --ai-text: #0f2d5b;
+  --ai-text-body: #123148;
+  --ai-text-muted: #4b6174;
+
+  /* Trạng thái */
+  --ai-emerald-700: #136841;
+  --ai-emerald-500: #10b981;
+  --ai-emerald-bg: #ecfdf5;
+  --ai-emerald-border: #a7f3d0;
+  --ai-amber-700: #8a5108;
+  --ai-amber-500: #f59e0b;
+  --ai-amber-bg: #fffbeb;
+  --ai-amber-border: #fde68a;
+  --ai-coral-600: #be123c;
+  --ai-coral-500: #f43f5e;
+  --ai-coral-bg: #fff1f2;
+  --ai-coral-border: #fecdd3;
+
+  /* Clay keycap */
+  --ai-clay-blue-top: #3b82f6;
+  --ai-clay-blue-bottom: #1d4ed8;
+  --ai-clay-blue-ledge: #0f2d5b;
+  --ai-clay-coral-top: #f25c54;
+  --ai-clay-coral-bottom: #d91e48;
+  --ai-clay-coral-ledge: #881337;
+
+  /* Màu nhận diện module (màu icon trạm trên Hub) */
+  --ai-module-vocabulary: #0891b2;
+  --ai-module-writing: #1d4ed8;
+  --ai-module-speaking: #059669;
+  --ai-module-study: #d97706;
+}

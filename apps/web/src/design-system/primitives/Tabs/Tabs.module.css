@@ -1,0 +1,56 @@
+.list {
+  display: flex;
+  gap: var(--sp-1);
+  border-bottom: 1px solid var(--color-border);
+  overflow-x: auto;
+}
+
+.tab {
+  position: relative;
+  min-height: var(--control-h-md);
+  padding: 0 var(--sp-4);
+  border: 0;
+  background: transparent;
+  color: var(--color-text-muted);
+  font-family: var(--font-display);
+  font-size: var(--fs-control);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--dur-base) var(--ease-standard);
+}
+
+/* Gạch chân của tab đang chọn mọc ra từ giữa (T1), thay cho border nhảy tức thì. */
+.tab::after {
+  content: "";
+  position: absolute;
+  inset: auto var(--sp-2) 0;
+  height: 2px;
+  border-radius: var(--r-pill);
+  background: var(--color-accent);
+  transform: scaleX(0);
+  transition: transform var(--dur-base) var(--ease-spring);
+}
+
+.tab:hover:not(:disabled) {
+  color: var(--color-text);
+}
+
+.tab[aria-selected="true"] {
+  color: var(--color-text-accent);
+}
+
+.tab[aria-selected="true"]::after {
+  transform: scaleX(1);
+}
+
+.tab:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .tab {
+    min-height: 44px;
+  }
+}

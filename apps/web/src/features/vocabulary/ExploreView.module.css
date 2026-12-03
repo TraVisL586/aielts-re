@@ -1,0 +1,183 @@
+.panel {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.sectionHeading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--sp-3);
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: var(--sp-1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+
+.sectionHeading h2,
+.sectionHeading h3 {
+  margin: 0;
+  color: var(--color-text);
+}
+
+.sectionHeading h2 {
+  font-size: var(--fs-h2);
+}
+
+.sectionHeading h3 {
+  font-size: var(--fs-h3);
+}
+
+.muted {
+  margin: var(--sp-1) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: var(--sp-3);
+}
+
+.context {
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface-soft);
+  border-inline-start: 3px solid var(--color-accent);
+  display: grid;
+  gap: var(--sp-1);
+}
+
+.context small {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.context p {
+  margin: 0;
+  color: var(--color-text);
+}
+
+.context span {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.dictionaryAnchor {
+  scroll-margin-top: var(--sp-4);
+}
+
+.gridWrap {
+  max-height: 540px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: var(--sp-3);
+}
+
+.senseTile {
+  display: grid;
+  gap: var(--sp-2);
+  align-content: space-between;
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform var(--dur-fast) var(--ease-spring),
+    border-color var(--dur-fast) var(--ease-standard);
+}
+
+.senseTile:hover {
+  transform: translateY(var(--lift-hover));
+  border-color: var(--color-accent);
+}
+
+.tileTop {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1);
+}
+
+.senseTile h3 {
+  margin: 0;
+  font-size: var(--fs-h3);
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+
+.senseTile h3 small {
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.senseTile p {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+}
+
+.tileFoot {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--color-text-accent);
+}
+
+.topicWords {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.topicWords h3 {
+  margin: 0;
+  font-size: var(--fs-h3);
+  color: var(--color-text);
+}
+
+.chipList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.more {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.more summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-text-body);
+}
+
+.more p {
+  margin: var(--sp-2) 0 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+  .filters {
+    grid-template-columns: 1fr;
+  }
+}

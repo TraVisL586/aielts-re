@@ -1,0 +1,170 @@
+.goalLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: var(--sp-4);
+  align-items: start;
+  min-width: 0;
+}
+
+.panel,
+.softPanel,
+.goalAside {
+  display: grid;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-text-accent);
+}
+
+.panel h2,
+.panel h3,
+.softPanel h3 {
+  margin: 0;
+  color: var(--color-text);
+}
+
+.muted {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.form {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.goalFieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.formRowTwo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-3);
+}
+
+.basis,
+.days {
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  border: 1px solid var(--color-border-soft);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+.basis legend,
+.days legend {
+  padding: 0 var(--sp-1);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.checkOption {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--color-text);
+  cursor: pointer;
+  min-height: 36px;
+}
+
+.optionalGroup {
+  border-radius: var(--r-md);
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface-soft);
+  padding: var(--sp-3);
+}
+
+.optionalGroup summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.optionalFields {
+  display: grid;
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+}
+
+.actions,
+.goalLockRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.errorBox {
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  color: var(--color-danger-fg);
+  font-size: var(--fs-sm);
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.goalFeedback {
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  color: var(--color-success-fg);
+  font-size: var(--fs-sm);
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.goalFeedback p,
+.errorBox p {
+  margin: 0;
+}
+
+.warnInline {
+  margin: 0;
+  color: var(--color-warning-fg);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.impactList {
+  margin: 0;
+  padding-left: var(--sp-5);
+  display: grid;
+  gap: var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+  line-height: 1.55;
+}
+
+@media (max-width: 820px) {
+  .goalLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .formRowTwo {
+    grid-template-columns: 1fr;
+  }
+}

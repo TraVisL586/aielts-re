@@ -1,0 +1,125 @@
+.progress {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.title {
+  font-size: var(--fs-h3);
+}
+
+.status {
+  color: var(--color-text-body);
+}
+
+.waitNote {
+  margin: 0;
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--color-info-border);
+  border-radius: var(--r-md);
+  background: var(--color-info-bg);
+  color: var(--color-info-fg);
+  font-size: var(--fs-sm);
+}
+
+.steps {
+  display: grid;
+  gap: var(--sp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--r-md);
+  background: var(--color-surface);
+}
+
+.icon {
+  display: inline-flex;
+  color: var(--color-text-muted);
+}
+
+.label {
+  font-weight: 600;
+  color: var(--color-text);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.state {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  text-align: right;
+}
+
+.step[data-status="running"],
+.step[data-status="retrying"] {
+  border-color: var(--color-info-border);
+  background: var(--color-info-bg);
+}
+
+.step[data-status="running"] .icon,
+.step[data-status="retrying"] .icon,
+.step[data-status="running"] .state,
+.step[data-status="retrying"] .state {
+  color: var(--color-info-fg);
+}
+
+/*
+ * Vòng xoay của bước đang chạy: báo hiệu hệ thống còn làm việc. Chỉ transform.
+ * Giảm chuyển động: quay chậm lại như spinner của ClayButton (vẫn thấy "đang chạy", không đứng hình).
+ */
+.step[data-status="running"] .icon svg {
+  animation: agent-spin var(--dur-spin) linear infinite;
+}
+
+@keyframes agent-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :global(:root:not([data-motion="full"])) .step[data-status="running"] .icon svg {
+    animation-duration: calc(var(--dur-spin) * 3) !important;
+    animation-iteration-count: infinite !important;
+  }
+}
+
+:global(:root[data-motion="reduce"]) .step[data-status="running"] .icon svg {
+  animation-duration: calc(var(--dur-spin) * 3) !important;
+  animation-iteration-count: infinite !important;
+}
+
+.step[data-status="done"] .icon {
+  color: var(--color-success-fg);
+}
+
+.step[data-status="error"] {
+  border-color: var(--color-danger-border);
+  background: var(--color-danger-bg);
+}
+
+.step[data-status="error"] .icon,
+.step[data-status="error"] .state {
+  color: var(--color-danger-fg);
+}
+
+.budget {
+  display: grid;
+  gap: var(--sp-1);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}

@@ -1,0 +1,11 @@
+/* Điểm nạp CSS toàn cục duy nhất của app (main.tsx import file này). Thứ tự có ý nghĩa. */
+@import "./base/fonts.css";
+@import "./tokens/primitives.css";
+@import "./tokens/semantic.css";
+@import "./base/reset.css";
+@import "./base/typography.css";
+@import "./base/a11y.css";
+@import "./base/motion.css";
+@import "./surfaces/spatial.css";
+@import "./surfaces/glass.css";
+@import "./surfaces/clay.css";

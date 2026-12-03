@@ -1,0 +1,11 @@
+.logo {
+  display: block;
+  height: 34px;
+  width: auto;
+}
+
+@media (max-width: 600px) {
+  .logo {
+    height: 28px;
+  }
+}

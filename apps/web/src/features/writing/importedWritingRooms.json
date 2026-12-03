@@ -1,0 +1,342 @@
+{
+  "task1": [
+    {
+      "id": "ai-task1-01",
+      "title": "Phương tiện đi làm tại Riverton",
+      "topic": "Phương tiện đi làm tại Riverton",
+      "taskType": "Task 1",
+      "source": "Đề do nhóm soạn",
+      "promptText": "The line graph below shows the percentage of commuters in the city of Riverton using three transport methods between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "imageSrc": "/writing/task1/task1_01.png",
+      "imageAlt": "Biểu đồ đường về ba phương tiện đi làm tại Riverton, 2000–2020",
+      "questionType": "line graph",
+      "evaluationContext": "Chart key features (internal assessment context):\nBus rose 35%→70%\nCar fell 50%→38%\nBicycle tripled 20%→60%\nCar was highest in 2000, bus highest by 2020"
+    },
+    {
+      "id": "ai-task1-02",
+      "title": "Sử dụng internet tại năm quốc gia",
+      "topic": "Sử dụng internet tại năm quốc gia",
+      "taskType": "Task 1",
+      "source": "Đề do nhóm soạn",
+      "promptText": "The bar chart below shows the percentage of the population using the internet in five countries in 2010 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "imageSrc": "/writing/task1/task1_02.png",
+      "imageAlt": "Biểu đồ cột về sử dụng internet tại năm quốc gia, 2010 và 2022",
+      "questionType": "bar chart",
+      "evaluationContext": "Chart key features (internal assessment context):\nAll five countries increased\nLargest rise: Brazil (+17) and Egypt (+21)\nNorway highest in both years\nEgypt lowest in both years"
+    },
+    {
+      "id": "ai-task1-03",
+      "title": "Nguồn sản xuất điện",
+      "topic": "Nguồn sản xuất điện",
+      "taskType": "Task 1",
+      "source": "Đề do nhóm soạn",
+      "promptText": "The pie charts below shows the proportion of electricity generated from four sources in Country X in 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "imageSrc": "/writing/task1/task1_03.png",
+      "imageAlt": "Hai biểu đồ tròn về nguồn điện ở Country X, 1990 và 2020",
+      "questionType": "pie charts",
+      "evaluationContext": "Chart key features (internal assessment context):\nCoal fell 40%→25%\nRenewables rose 20%→30% and became largest\nNuclear doubled 10%→20%\nGas decreased 30%→25%"
+    },
+    {
+      "id": "ai-task1-04",
+      "title": "Sinh viên và học phí đại học",
+      "topic": "Sinh viên và học phí đại học",
+      "taskType": "Task 1",
+      "source": "Đề do nhóm soạn",
+      "promptText": "The table below shows the number of students, the percentage of international students and annual fees at four universities in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "imageSrc": "/writing/task1/task1_04.png",
+      "imageAlt": "Bảng số sinh viên, tỷ lệ sinh viên quốc tế và học phí bốn đại học năm 2023",
+      "questionType": "table",
+      "evaluationContext": "Chart key features (internal assessment context):\nNorthgate largest (15,800), Lakeside smallest (5,400)\nLakeside highest international share (40%) and fee (£12,800)\nMaple lowest international share (18%)\nNorthgate lowest fee (£8,200)"
+    },
+    {
+      "id": "ai-task1-05",
+      "title": "Khách du lịch và khách sạn",
+      "topic": "Khách du lịch và khách sạn",
+      "taskType": "Task 1",
+      "source": "Đề do nhóm soạn",
+      "promptText": "The line graph below shows the number of visitors (in thousands) to a coastal resort and a city hotel over six months of one year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "imageSrc": "/writing/task1/task1_05.png",
+      "imageAlt": "Biểu đồ khách đến khu nghỉ dưỡng ven biển và khách sạn thành phố",
+      "questionType": "line graph",
+      "evaluationContext": "Chart key features (internal assessment context):\nResort peaks Jul (410) and is lowest Jan (120)\nCity hotel stable 170–230\nCity hotel higher except May–Sep\nResort fluctuates strongly"
+    },
+    {
+      "id": "ai-task1-06",
+      "title": "Doanh số và biên lợi nhuận",
+      "topic": "Doanh số và biên lợi nhuận",
+      "taskType": "Task 1",
+      "source": "Đề do nhóm soạn",
+      "promptText": "The bar chart combined with a line graph below shows the annual sales (bars, million dollars) and profit margin (line, %) of an online store from 2018 to 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "imageSrc": "/writing/task1/task1_06.png",
+      "imageAlt": "Biểu đồ kết hợp doanh số và biên lợi nhuận cửa hàng trực tuyến, 2018–2022",
+      "questionType": "bar chart combined with a line graph",
+      "evaluationContext": "Chart key features (internal assessment context):\nSales dipped to 18 in 2020 then peaked at 52 in 2022\nMargin lowest in 2020 (9%), highest in 2022 (17%)\nBoth fell in 2020 and recovered afterwards"
+    },
+    {
+      "id": "ai-task1-07",
+      "title": "Quy trình tái chế chai nhựa",
+      "topic": "Quy trình tái chế chai nhựa",
+      "taskType": "Task 1",
+      "source": "Đề do nhóm soạn",
+      "promptText": "The diagram below shows how plastic bottles are recycled into new products. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "imageSrc": "/writing/task1/task1_07.png",
+      "imageAlt": "Sơ đồ sáu bước tái chế chai nhựa thành sản phẩm mới",
+      "questionType": "diagram",
+      "evaluationContext": "Chart key features (internal assessment context):\nSix stages, linear, starts with collection and ends with new products\nSorting/washing precedes shredding\nMelting and filtering precede pellet production"
+    },
+    {
+      "id": "ai-task1-08",
+      "title": "Thay đổi làng Elmwood",
+      "topic": "Thay đổi làng Elmwood",
+      "taskType": "Task 1",
+      "source": "Đề do nhóm soạn",
+      "promptText": "The maps below shows the village of Elmwood in 2005 and in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "imageSrc": "/writing/task1/task1_08.png",
+      "imageAlt": "Bản đồ làng Elmwood năm 2005 và 2023",
+      "questionType": "maps",
+      "evaluationContext": "Chart key features (internal assessment context):\nFarm replaced by a car park\nPond converted into a park\nNew shops built in the south-east\nHouses unchanged"
+    },
+    {
+      "item_id": "academic-task1-01",
+      "skill": "writing",
+      "task_type": "task1",
+      "question_type": "line_graph",
+      "topic": "Water use at a community laundry",
+      "title_vi": "Lượng nước dùng tại tiệm giặt cộng đồng",
+      "target_band": [5.5,7],
+      "source": "llm_generated_verified",
+      "license": "project-authored",
+      "author": "OpenAI Codex (AI), for SE373 Group 11",
+      "created_at": "2026-12-01",
+      "prompt": "The table presents the data for a line graph showing monthly water use in three areas of a community laundry from January to June 2025.\n\nSummarise the main features of the information and make relevant comparisons. Spend about 20 minutes on this task and write at least 150 words.",
+      "tables": [
+        {
+          "chart_type": "line",
+          "title": "Monthly water use by area",
+          "unit": "Cubic metres",
+          "columns": ["Month","Washers","Rinse stations","Cleaning"],
+          "rows": [
+            ["Jan",72,35,21],
+            ["Feb",68,37,20],
+            ["Mar",65,40,22],
+            ["Apr",59,44,21],
+            ["May",54,47,23],
+            ["Jun",51,53,22]
+          ]
+        }
+      ]
+    },
+    {
+      "item_id": "academic-task1-05",
+      "skill": "writing",
+      "task_type": "task1",
+      "question_type": "line_graph",
+      "topic": "Air temperature in three school courtyards",
+      "title_vi": "Nhiệt độ ở ba sân trường",
+      "target_band": [6,7.5],
+      "source": "llm_generated_verified",
+      "license": "project-authored",
+      "author": "OpenAI Codex (AI), for SE373 Group 11",
+      "created_at": "2026-12-01",
+      "prompt": "The table presents the data for a line graph showing the air temperature in three school courtyards at six times on the same summer day.\n\nSummarise the main features of the information and make relevant comparisons. Spend about 20 minutes on this task and write at least 150 words.",
+      "tables": [
+        {
+          "chart_type": "line",
+          "title": "Air temperature in school courtyards",
+          "unit": "Degrees Celsius",
+          "columns": ["Time","Tree-shaded courtyard","Paved courtyard","Courtyard beside a pond"],
+          "rows": [
+            ["08:00",25,26,25],
+            ["10:00",27,30,28],
+            ["12:00",29,34,31],
+            ["14:00",30,37,33],
+            ["16:00",29,35,32],
+            ["18:00",27,31,28]
+          ]
+        }
+      ]
+    }
+  ],
+  "task2": [
+    {
+      "id": "ielts-international-task2-01",
+      "title": "Đất công viên và nhà ở",
+      "topic": "Đất công viên và nhà ở",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Opinion — agree or disagree",
+      "promptText": "In cities where housing is scarce, land currently used for parks should be made available for new homes. To what extent do you agree or disagree?"
+    },
+    {
+      "id": "ielts-international-task2-02",
+      "title": "Sản xuất lương thực trong nước",
+      "topic": "Sản xuất lương thực trong nước",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Opinion — agree or disagree",
+      "promptText": "Countries should aim to produce most of the food their populations consume rather than relying heavily on imports. To what extent do you agree or disagree?"
+    },
+    {
+      "id": "ielts-international-task2-03",
+      "title": "Tài trợ nghiên cứu khoa học",
+      "topic": "Tài trợ nghiên cứu khoa học",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Opinion — agree or disagree",
+      "promptText": "Scientific research should be funded and controlled mainly by governments rather than private companies. To what extent do you agree or disagree?"
+    },
+    {
+      "id": "ielts-international-task2-04",
+      "title": "Công khai nghiên cứu y khoa",
+      "topic": "Công khai nghiên cứu y khoa",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Opinion — agree or disagree",
+      "promptText": "Researchers and pharmaceutical companies should be required to make the results of all medical studies freely available to the public. To what extent do you agree or disagree?"
+    },
+    {
+      "id": "ielts-international-task2-05",
+      "title": "Vai trò trong chính sách công",
+      "topic": "Vai trò trong chính sách công",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Discussion — discuss both views and give your opinion",
+      "promptText": "Some people think that public policy should be decided mainly by experts, while others believe ordinary citizens should have a greater role in these decisions. Discuss both views and give your opinion."
+    },
+    {
+      "id": "ielts-international-task2-06",
+      "title": "Mật độ nhà ở đô thị",
+      "topic": "Mật độ nhà ở đô thị",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Discussion — discuss both views and give your opinion",
+      "promptText": "Some people think cities should build high-density housing near public transport, while others prefer low-density neighbourhoods with more private space. Discuss both views and give your opinion."
+    },
+    {
+      "id": "ielts-international-task2-07",
+      "title": "Trách nhiệm chăm sóc trẻ",
+      "topic": "Trách nhiệm chăm sóc trẻ",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Discussion — discuss both views and give your opinion",
+      "promptText": "Some people think childcare is solely the responsibility of parents, while others believe governments and employers should provide substantial support. Discuss both views and give your opinion."
+    },
+    {
+      "id": "ielts-international-task2-08",
+      "title": "Rủi ro nghiên cứu khoa học",
+      "topic": "Rủi ro nghiên cứu khoa học",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Discussion — discuss both views and give your opinion",
+      "promptText": "Some people believe that potentially risky scientific research is necessary for human progress, while others argue that it should be strictly limited to protect society and the environment. Discuss both views and give your opinion."
+    },
+    {
+      "id": "ielts-international-task2-09",
+      "title": "Nông trại thẳng đứng",
+      "topic": "Nông trại thẳng đứng",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Advantages and disadvantages",
+      "promptText": "Food is increasingly being grown in indoor vertical farms located in or near large cities. What are the advantages and disadvantages of this method of food production?"
+    },
+    {
+      "id": "ielts-international-task2-10",
+      "title": "Đăng cai thể thao quốc tế",
+      "topic": "Đăng cai thể thao quốc tế",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Advantages and disadvantages",
+      "promptText": "Countries often spend large amounts of public money to host international sporting events. Do the advantages of hosting these events outweigh the disadvantages?"
+    },
+    {
+      "id": "ielts-international-task2-11",
+      "title": "Công nghệ nhận diện khuôn mặt",
+      "topic": "Công nghệ nhận diện khuôn mặt",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Advantages and disadvantages",
+      "promptText": "Facial recognition technology is increasingly used in airports, shops, and other public places. Do the advantages of its use outweigh the disadvantages?"
+    },
+    {
+      "id": "ielts-international-task2-12",
+      "title": "Giám sát nhân viên bằng phần mềm",
+      "topic": "Giám sát nhân viên bằng phần mềm",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Advantages and disadvantages",
+      "promptText": "Some employers use software to monitor how workers spend their time on company computers. What are the advantages and disadvantages of this practice?"
+    },
+    {
+      "id": "ielts-international-task2-13",
+      "title": "Sự cô đơn của người trẻ",
+      "topic": "Sự cô đơn của người trẻ",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Problem and solution",
+      "promptText": "Despite being highly connected through technology, many young adults report feeling lonely. What are the causes of this problem, and what solutions could help address it?"
+    },
+    {
+      "id": "ielts-international-task2-14",
+      "title": "Ô nhiễm tiếng ồn",
+      "topic": "Ô nhiễm tiếng ồn",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Problem and solution",
+      "promptText": "Noise pollution has become a serious issue in many large cities. What are its main causes and effects, and what steps can be taken to reduce it?"
+    },
+    {
+      "id": "ielts-international-task2-15",
+      "title": "Tiếp cận nước sạch",
+      "topic": "Tiếp cận nước sạch",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Problem and solution",
+      "promptText": "Access to clean freshwater is becoming more difficult in many parts of the world. What factors are causing this problem, and what practical solutions can be implemented?"
+    },
+    {
+      "id": "ielts-international-task2-16",
+      "title": "Thiếu lao động có kỹ năng",
+      "topic": "Thiếu lao động có kỹ năng",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Problem and solution",
+      "promptText": "Some industries cannot find enough workers with the practical skills they require. What are the causes of this shortage, and how can education providers and employers respond?"
+    },
+    {
+      "id": "ielts-international-task2-17",
+      "title": "Vai trò của viết tay",
+      "topic": "Vai trò của viết tay",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Two-part question",
+      "promptText": "People are writing by hand less frequently than they did in the past. Why has this change occurred, and does handwriting remain an important skill?"
+    },
+    {
+      "id": "ielts-international-task2-18",
+      "title": "Nghề sáng tạo nội dung",
+      "topic": "Nghề sáng tạo nội dung",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Two-part question",
+      "promptText": "A growing number of young people want to earn a living as online content creators or influencers. Why is this career attractive, and is it a realistic ambition for most people?"
+    },
+    {
+      "id": "ielts-international-task2-19",
+      "title": "Tỷ lệ sinh giảm",
+      "topic": "Tỷ lệ sinh giảm",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Two-part question",
+      "promptText": "Birth rates are falling in many developed countries. Why are people choosing to have fewer children, and what effects could this trend have on society?"
+    },
+    {
+      "id": "ielts-international-task2-20",
+      "title": "Mua hàng đã qua sử dụng",
+      "topic": "Mua hàng đã qua sử dụng",
+      "taskType": "Task 2",
+      "source": "Do IELTS International tạo đề",
+      "questionType": "Two-part question",
+      "promptText": "Buying second-hand clothing and household goods has become more common. Why are consumers increasingly choosing used products, and is this a positive development for businesses and society?"
+    }
+  ]
+}

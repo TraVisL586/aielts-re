@@ -1,0 +1,136 @@
+.stack {
+  display: grid;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.summaryCard,
+.panel {
+  display: grid;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.summaryTop {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.summaryCopy {
+  flex: 1 1 240px;
+  min-width: 0;
+  display: grid;
+  gap: var(--sp-1);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-text-accent);
+}
+
+.summaryCopy h2,
+.panel h2 {
+  margin: 0;
+  font-size: var(--fs-h2);
+  color: var(--color-text);
+}
+
+.summaryCopy p,
+.muted {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: var(--sp-3);
+}
+
+.metricBox {
+  display: grid;
+  gap: 4px;
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface);
+}
+
+.metricBox strong {
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  color: var(--color-text);
+}
+
+.metricBox span {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.sectionToolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--sp-3);
+}
+
+.filterChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.scrollWrap {
+  max-height: 460px;
+}
+
+.reviewList {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.reviewRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--color-surface-soft);
+}
+
+.reviewRow strong {
+  display: block;
+  color: var(--color-text);
+}
+
+.reviewRow p {
+  margin: 2px 0 0;
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.decisionHistory {
+  font-size: var(--fs-sm);
+  color: var(--color-text-body);
+}
+
+.decisionHistory summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.decisionHistory ul {
+  margin: var(--sp-2) 0 0;
+  padding-left: var(--sp-5);
+}

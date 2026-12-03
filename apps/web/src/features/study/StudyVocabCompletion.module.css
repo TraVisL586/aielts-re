@@ -1,0 +1,20 @@
+.card {
+  display: grid;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.status {
+  margin: 0;
+  color: var(--color-text-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}

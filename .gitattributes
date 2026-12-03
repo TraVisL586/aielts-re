@@ -1,0 +1,16 @@
+# Default text line ending normalization
+* text=auto
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.wav binary
+*.mp3 binary
+*.woff binary
+*.woff2 binary
+*.glb binary

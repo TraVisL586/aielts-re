@@ -1,0 +1,198 @@
+/*
+ * LỚP 2 — TOKEN NGỮ NGHĨA (feature dùng lớp này)
+ * Tên theo vai trò, không theo màu. Muốn đổi hình thức toàn app thì đổi ở đây, không đổi trong feature.
+ * Các giá trị đánh dấu "v1" là phần mở rộng của prototype cho module bên trong; DS owner chốt qua /__ds.
+ */
+:root {
+  color-scheme: light;
+
+  /* ---------- Màu chữ ---------- */
+  --color-text: var(--ai-text);
+  --color-text-body: var(--ai-text-body);
+  --color-text-muted: var(--ai-text-muted);
+  --color-text-inverse: var(--ai-white);
+  --color-text-accent: var(--ai-cobalt-700);
+  --color-text-ai: var(--ai-cyan-700);
+
+  /* ---------- Surface ---------- */
+  --color-surface: var(--ai-white);
+  --color-surface-soft: var(--ai-cloud-100);
+  --color-surface-sunken: var(--ai-cloud-50);
+  --color-surface-strong: var(--ai-navy-900);
+  --color-border: var(--ai-line);
+  --color-border-soft: var(--ai-line-soft);
+  --color-border-strong: var(--ai-blue-500);
+
+  /* ---------- Hành động ---------- */
+  --color-accent: var(--ai-cobalt-600);
+  --color-accent-hover: var(--ai-navy-900);
+  --color-selected-bg: var(--ai-navy-900);
+  --color-selected-fg: var(--ai-white);
+  --color-hover-bg: rgba(59, 130, 246, 0.11);
+  --color-priority: var(--ai-coral-400);
+  /* Màu nhận diện module (icon trạm trên Hub, chấm màu trong danh sách). Luôn đi kèm tên module. */
+  --color-module-vocabulary: var(--ai-module-vocabulary);
+  --color-module-writing: var(--ai-module-writing);
+  --color-module-speaking: var(--ai-module-speaking);
+  --color-module-study: var(--ai-module-study);
+  /* Nút bị khóa: nền phẳng, chữ vẫn đọc được (≥ 4.5:1) để người dùng biết nút có tồn tại và đang chờ điều kiện. */
+  --color-disabled-bg: var(--ai-cloud-100);
+  --color-disabled-fg: var(--ai-text-muted);
+  --color-disabled-border: var(--ai-line);
+  --color-ai: var(--ai-cyan-400);
+
+  /* ---------- Trạng thái (luôn đi kèm chữ, không chỉ dùng màu) ---------- */
+  --color-success-fg: var(--ai-emerald-700);
+  --color-success-bg: var(--ai-emerald-bg);
+  --color-success-border: var(--ai-emerald-border);
+  --color-warning-fg: var(--ai-amber-700);
+  --color-warning-bg: var(--ai-amber-bg);
+  --color-warning-border: var(--ai-amber-border);
+  --color-danger-fg: var(--ai-coral-600);
+  --color-danger-bg: var(--ai-coral-bg);
+  --color-danger-border: var(--ai-coral-border);
+  --color-info-fg: var(--ai-cobalt-700);
+  --color-info-bg: var(--ai-cloud-100);
+  --color-info-border: var(--ai-line-soft);
+
+  /* ---------- Focus ---------- */
+  --focus-ring-color: var(--ai-cyan-400);
+  --focus-ring: 3px solid var(--focus-ring-color);
+  --focus-ring-offset: 2px;
+
+  /* ---------- Khoảng cách (lưới 4/8) ---------- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --shell-pad-x: clamp(12px, 2vw, 24px);
+  --shell-pad-top: clamp(10px, 1.8dvh, 16px);
+  --shell-pad-bottom: clamp(8px, 1.4dvh, 14px);
+  --content-max: 1320px;
+  --reading-max: 760px;
+
+  /* ---------- Bo góc ---------- */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-pill: 9999px;
+
+  /* ---------- Chữ ---------- */
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  /* Tiếng Việt có dấu chồng hai tầng: thang chữ nhỏ nhất 12px, nội dung 15px để không chật mắt. */
+  --fs-xs: 12px; /* eyebrow in hoa, badge */
+  --fs-sm: 13px; /* chú thích, chip */
+  --fs-control: 14px; /* nav, nút, CTA */
+  --fs-body: 15px;
+  --fs-body-lg: 16px;
+  --fs-reading: 16px; /* bài viết, transcript, nội dung đọc dài */
+  --fs-h3: 18px;
+  --fs-h2: clamp(21px, 2.2vw, 24px);
+  --fs-h1: clamp(28px, 3vw, 36px);
+  --fs-marquee: clamp(84px, 16.5vw, 228px); /* chữ chạy nền, chỉ ở Hub */
+  --lh-tight: 1.2;
+  --lh-snug: 1.4;
+  --lh-body: 1.6;
+  --lh-reading: 1.7;
+  --tracking-display: -0.02em;
+
+  /* ---------- Kích thước điều khiển ---------- */
+  --control-h-sm: 32px; /* chip */
+  --control-h-md: 40px; /* nav, nút trong chrome */
+  --control-h-lg: 44px; /* nút trong phòng học; mức tối thiểu cho thao tác chạm ở màn ≤600px */
+
+  /* ---------- Đổ bóng ---------- */
+  --shadow-1: 0 2px 8px rgba(0, 28, 46, 0.06);
+  --shadow-2: 0 12px 32px rgba(0, 28, 46, 0.1);
+  --shadow-3: 0 20px 44px rgba(0, 28, 46, 0.2);
+
+  /* ---------- Chuyển động ---------- */
+  /* Ba tầng (docs/design-system/motion.md): T1 phản hồi 100–200ms · T2 định hướng 200–350ms · T3 khoảnh khắc ≤ 1,2s.
+     Vào chậm hơn ra; chỉ animate transform/opacity. */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-standard: ease;
+  --ease-enter: cubic-bezier(0.05, 0.7, 0.1, 1); /* emphasized decelerate: phần tử đi vào */
+  --ease-exit: cubic-bezier(0.3, 0, 0.8, 0.15); /* emphasized accelerate: phần tử đi ra */
+  --dur-instant: 100ms; /* T1: checkbox, toggle */
+  --dur-fast: 140ms; /* T1: hover, nhấn */
+  --dur-base: 190ms; /* T1: chip, tab, tooltip */
+  --dur-slow: 240ms; /* T2: dropdown */
+  --dur-exit: 180ms; /* T2: dialog/sheet/trang đi ra */
+  --dur-enter: 280ms; /* T2: dialog/sheet/trang đi vào */
+  --dur-emphasis: 450ms; /* T3: hé lộ kết quả, thanh điểm */
+  --dur-celebrate: 900ms; /* T3: chúc mừng (chỉ sự kiện đã xác nhận) */
+  --dur-caret: 1s; /* con trỏ nhấp nháy của HUD */
+  --dur-spin: 900ms; /* vòng xoay báo "đang chạy" (AgentProgress); giảm chuyển động thì quay chậm gấp 3 */
+  --dur-ambient: 24s; /* chuyển động nền rất chậm (quầng sáng Hub) */
+  --dur-marquee: 42s; /* chữ chạy nền Hub, một vòng */
+  --stagger: 35ms; /* độ trễ giữa các phần tử trong danh sách, tối đa 6 phần tử */
+  --press-scale: 0.97; /* nút co lại khi nhấn */
+  --lift-hover: -2px; /* thẻ bấm được nhô lên khi hover */
+
+  /* ---------- Lớp chồng (z-index) ---------- */
+  --z-stage: 0;
+  --z-marquee: 1;
+  --z-content: 10;
+  --z-hud: 28;
+  --z-nav: 30;
+  --z-dock: 30;
+  --z-dropdown: 50;
+  --z-sheet: 60;
+  --z-dialog: 70;
+  --z-toast: 80;
+
+  /* ---------- Liquid Glass (dùng qua surfaces/glass.css hoặc primitive) ---------- */
+  --lg-blur-chrome: blur(12px) saturate(150%);
+  --lg-blur-tooltip: blur(12px) saturate(150%);
+  --lg-chrome-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.86), rgba(237, 245, 253, 0.72));
+  --lg-chrome-border: rgba(255, 255, 255, 0.88);
+  --lg-chrome-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.96), inset 0 -1px 1px rgba(21, 97, 161, 0.08),
+    0 12px 34px rgba(0, 28, 46, 0.13);
+  --lg-tooltip-bg: linear-gradient(155deg, rgba(255, 255, 255, 0.95), rgba(241, 247, 255, 0.9));
+  --lg-tooltip-border: rgba(255, 255, 255, 0.96);
+  --lg-tooltip-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1), 0 20px 44px rgba(0, 28, 46, 0.2), 0 4px 14px rgba(21, 97, 161, 0.12);
+  /* v1: panel nội dung trong module — kính đục (không blur) để chữ luôn dễ đọc */
+  --lg-panel-bg: linear-gradient(160deg, rgba(255, 255, 255, 0.95), rgba(246, 250, 255, 0.9));
+  --lg-panel-border: rgba(255, 255, 255, 0.9);
+  --lg-panel-shadow: inset 0 1px 0 rgba(255, 255, 255, 1), 0 12px 32px rgba(0, 28, 46, 0.1);
+
+  /* ---------- Nền Spatial ---------- */
+  --bg-spatial-immersive:
+    radial-gradient(circle at 86% 14%, var(--ai-coral-glow), transparent 36%),
+    radial-gradient(circle at 80% 76%, var(--ai-amber-glow), transparent 34%),
+    radial-gradient(circle at 14% 20%, rgba(34, 211, 238, 0.22), transparent 38%),
+    radial-gradient(circle at 50% 56%, rgba(255, 255, 255, 0.72), transparent 58%),
+    linear-gradient(
+      180deg,
+      var(--bg-cobalt-top) 0%,
+      var(--bg-cobalt-mid) 25%,
+      var(--bg-periwinkle) 54%,
+      var(--bg-cloud-low) 82%,
+      var(--bg-cloud-base) 100%
+    );
+  /* v1: dải cobalt sau nav và tiêu đề trang, nội dung nằm trên nền cloud */
+  --bg-spatial-workspace:
+    radial-gradient(circle at 88% 0%, var(--ai-coral-glow), transparent 32%),
+    radial-gradient(circle at 10% 0%, rgba(34, 211, 238, 0.18), transparent 34%),
+    linear-gradient(
+      180deg,
+      var(--bg-cobalt-top) 0px,
+      var(--bg-cobalt-mid) 140px,
+      var(--bg-periwinkle) 260px,
+      var(--bg-cloud-low) 420px,
+      var(--bg-cloud-base) 620px
+    );
+  /* v1: nền yên tĩnh cho Focus mode (làm bài, thi thử, phiên ôn) */
+  --bg-spatial-focus: linear-gradient(180deg, var(--bg-cloud-low) 0%, var(--bg-cloud-base) 45%);
+}

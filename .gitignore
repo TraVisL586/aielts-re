@@ -1,0 +1,24 @@
+# --- Node / Web ---
+node_modules/
+apps/web/dist/
+apps/web/playwright-report/
+apps/web/test-results/
+apps/web/.vite/
+*.tsbuildinfo
+
+# --- Local Env & Secrets ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+*.xlsx
+~$*
